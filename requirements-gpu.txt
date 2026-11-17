@@ -1,0 +1,6 @@
+# Pasang torch/torchvision terlebih dahulu dari indeks CUDA resmi.
+# python -m pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu126
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.4.213
+PyYAML>=6.0,<7

@@ -1,0 +1,21 @@
+{
+  "epoch": -1,
+  "date": "2026-11-16T14:30:13.756535+07:00",
+  "version": "8.4.213",
+  "train_metrics": {
+    "metrics/precision(B)": 0.85365,
+    "metrics/recall(B)": 0.92531,
+    "metrics/mAP50(B)": 0.95479,
+    "metrics/mAP50-95(B)": 0.74003,
+    "val/box_loss": 0.79947,
+    "val/cls_loss": 0.41763,
+    "val/l1_loss": 0.02543,
+    "fitness": 0.74003
+  },
+  "names": {
+    "0": "kurang masak",
+    "1": "masak",
+    "2": "terlalu masak"
+  },
+  "torch": "2.6.0+cu126"
+}

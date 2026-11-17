@@ -1,0 +1,27 @@
+{
+  "source": "C:\\Users\\reza\\Downloads\\capstone\\sawit_biometrik\\tbsyoutube.mp4",
+  "frames_read": 749,
+  "sampled_frames": 50,
+  "stride": 15,
+  "conf": 0.3,
+  "iou": 0.28,
+  "imgsz": 640,
+  "device": "cuda",
+  "models": {
+    "old": {
+      "weights": "C:\\Users\\reza\\Downloads\\capstone\\sawit_biometrik\\best.pt",
+      "sha256": "c90855ae389f13bb3f81aa736bb7586eb0fa757242395b4bf7e313155b215a1c",
+      "detections": 15,
+      "frames_with_detections": 15,
+      "passes_geometry": 4
+    },
+    "new": {
+      "weights": "C:\\Users\\reza\\Downloads\\capstone\\runs_local\\train_20261116T045532388228Z\\training\\weights\\best.pt",
+      "sha256": "fc3edb2a76b634196ea70e24c8868511a747435a096263580c9461e3e9cfa394",
+      "detections": 33,
+      "frames_with_detections": 33,
+      "passes_geometry": 0
+    }
+  },
+  "limitations": "Development video previously inspected. No independent ground truth. Counts are not precision, recall, or biometric accuracy. Predictions are raw detector outputs without tracking."
+}

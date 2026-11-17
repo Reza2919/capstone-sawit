@@ -1,0 +1,137 @@
+{
+  "source": "sawit_biometrik/tbsnew.mp4",
+  "frames": [
+    {
+      "frame": 0,
+      "seconds": 0.0,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 150,
+      "seconds": 4.9998194945848375,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 240,
+      "seconds": 7.99971119133574,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 300,
+      "seconds": 9.999638989169675,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 450,
+      "seconds": 14.999458483754513,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 600,
+      "seconds": 19.99927797833935,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 750,
+      "seconds": 24.999097472924188,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 810,
+      "seconds": 26.99902527075812,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 900,
+      "seconds": 29.998916967509025,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1050,
+      "seconds": 34.99873646209386,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1200,
+      "seconds": 39.9985559566787,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1350,
+      "seconds": 44.998375451263534,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1500,
+      "seconds": 49.998194945848375,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1650,
+      "seconds": 54.99801444043321,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1800,
+      "seconds": 59.99783393501805,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 1950,
+      "seconds": 64.99765342960289,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2100,
+      "seconds": 69.99747292418772,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2250,
+      "seconds": 74.99729241877256,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2400,
+      "seconds": 79.9971119133574,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2475,
+      "seconds": 82.49702166064982,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2550,
+      "seconds": 84.99693140794224,
+      "width": 832,
+      "height": 464
+    },
+    {
+      "frame": 2700,
+      "seconds": 89.99675090252707,
+      "width": 832,
+      "height": 464
+    }
+  ]
+}

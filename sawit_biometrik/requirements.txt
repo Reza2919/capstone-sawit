@@ -1,0 +1,11 @@
+ultralytics>=8.3        # pakai versi terbaru yang sudah mendukung YOLO26
+torch
+torchvision
+opencv-python
+scikit-image
+scikit-learn
+numpy
+pandas
+matplotlib
+
+lap>=0.5.12            # dependensi ByteTrack, hindari auto-install saat runtime

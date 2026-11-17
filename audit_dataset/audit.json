@@ -1,0 +1,72 @@
+{
+  "annotation_types": {
+    "test": {
+      "bbox": 314,
+      "polygon": 8
+    },
+    "train": {
+      "bbox": 6681,
+      "polygon": 93
+    },
+    "valid": {
+      "bbox": 648,
+      "polygon": 10
+    }
+  },
+  "source_video_groups_inferred_from_names": 566,
+  "groups_across_splits": 310,
+  "samples": [
+    {
+      "sample": 1,
+      "file": "train/images/42_-masak_mp4-7_jpg.rf.f75e63ec6a5140f492cb8f7fd4f4b13c.jpg"
+    },
+    {
+      "sample": 2,
+      "file": "train/images/115_-kurang-masak_mp4-2_jpg.rf.e715aa9631b30ed126284245ec6fee5c.jpg"
+    },
+    {
+      "sample": 3,
+      "file": "test/images/240_-kurang-masak_mp4-6_jpg.rf.8451b2df659a2ace129ad13cd40e1ab9.jpg"
+    },
+    {
+      "sample": 4,
+      "file": "train/images/66_-terlalu-masak_mp4-3_jpg.rf.0615511dc45428fab068b4a22c75311c.jpg"
+    },
+    {
+      "sample": 5,
+      "file": "train/images/145_-terlalu-masak_mp4-3_jpg.rf.13805ff199145d62f6d932acd27ac10b.jpg"
+    },
+    {
+      "sample": 6,
+      "file": "train/images/137_-terlalu-masak_mp4-2_jpg.rf.67f2a526fc9f6e1d9da79485600a3cb1.jpg"
+    },
+    {
+      "sample": 7,
+      "file": "train/images/133_-kurang-masak_mp4-3_jpg.rf.6576642b0586c1b04c34ee86a51b8524.jpg"
+    },
+    {
+      "sample": 8,
+      "file": "train/images/120_-masak_mp4-0_jpg.rf.5133c136b27755e0fdee39ce5aa47882.jpg"
+    },
+    {
+      "sample": 9,
+      "file": "train/images/64_-masak_mp4-0_jpg.rf.a9cd9e8f5297fd74162476e42808cc5d.jpg"
+    },
+    {
+      "sample": 10,
+      "file": "train/images/1_-terlalu-masak_mp4-3_jpg.rf.f818e08ae663c1be9cad0fe028de6b28.jpg"
+    },
+    {
+      "sample": 11,
+      "file": "train/images/98_-masak_mp4-3_jpg.rf.6e89b02647020fe0c6ef9558db416e73.jpg"
+    },
+    {
+      "sample": 12,
+      "file": "train/images/99_-masak_mp4-0_jpg.rf.e4bf30533c4558d8a4516334c52d350e.jpg"
+    }
+  ],
+  "limitations": [
+    "Video grouping inferred from filenames, not verified source metadata.",
+    "Visual sample is not an accuracy evaluation."
+  ]
+}

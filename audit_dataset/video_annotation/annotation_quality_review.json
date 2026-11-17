@@ -1,0 +1,17 @@
+{
+  "status": "provisional_pending_annotation_review",
+  "original_preserved": "annotations_tbsnew.json",
+  "review_copy": "annotations_tbsnew_review.json",
+  "frames_to_review": {
+    "150": "Periksa apakah kotak paling atas bagian tandan utama atau tandan berbeda.",
+    "240": "Periksa batas tandan utama dan kotak paling atas.",
+    "300": "Periksa batas tandan utama dan kotak paling atas.",
+    "450": "Periksa apakah kotak atas memecah satu tandan dan periksa tandan parsial kiri.",
+    "1500": "Ada tandan terlihat di tengah; anotasi asli kosong. Tambahkan kotak setelah pemeriksaan.",
+    "2100": "Periksa tandan parsial pada sisi kiri atas yang belum diberi kotak.",
+    "2250": "Periksa tandan parsial pada sisi kiri atas yang belum diberi kotak.",
+    "2550": "Periksa kotak paling atas: bagian tandan utama atau tandan berbeda.",
+    "2700": "Periksa kotak paling atas: bagian tandan utama atau tandan berbeda."
+  },
+  "rule": "Satu kotak untuk satu tandan fisik yang terlihat. Jangan memecah satu tandan menjadi ujung dan badan. Jika benar-benar tandan berbeda, beri kotak terpisah. Jika ragu, jangan tandai selesai. Periksa tandan parsial dan oklusi."
+}

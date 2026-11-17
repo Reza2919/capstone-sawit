@@ -1,0 +1,14 @@
+{
+  "images_expected": 441,
+  "precision": 0.853466725259748,
+  "recall": 0.9263581573393695,
+  "mAP50": 0.9548563920220277,
+  "mAP50_95": 0.7400462437786803,
+  "speed_ms": {
+    "preprocess": 0.8461657597930456,
+    "inference": 9.319114739346146,
+    "loss": 0.0030907026247613454,
+    "postprocess": 1.3008331065594119
+  },
+  "note": "Reproduction on existing provisional validation split, not independent field evaluation."
+}

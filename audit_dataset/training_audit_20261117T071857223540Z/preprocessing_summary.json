@@ -1,0 +1,14 @@
+{
+  "rect": {
+    "detections": 3,
+    "over90pct": 2
+  },
+  "square_letterbox": {
+    "detections": 2,
+    "over90pct": 1
+  },
+  "stretch_square": {
+    "detections": 4,
+    "over90pct": 1
+  }
+}

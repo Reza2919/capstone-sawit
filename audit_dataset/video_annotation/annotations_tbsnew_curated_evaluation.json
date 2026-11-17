@@ -1,0 +1,58 @@
+{
+  "reviewed_frames": 6,
+  "pending_frames": 16,
+  "iou": 0.5,
+  "evaluated_frames": [
+    150,
+    240,
+    300,
+    2400,
+    2475,
+    2700
+  ],
+  "annotation_source": "audit_dataset\\video_annotation\\annotations_tbsnew_curated.json",
+  "annotation_curation": {
+    "input": "annotations_tbsnew (1).json",
+    "method": "Assistant manual visual review of clean close-up frames; original preserved.",
+    "limitations": "Provisional outer-cluster convention. Botanical identity of dark/upper structures not verified by a domain expert. Previously viewed development video; not independent test. Exclusion of difficult frames changes the evaluated subset."
+  },
+  "results": [
+    {
+      "model": "old",
+      "geometry_filter": false,
+      "tp": 6,
+      "fp": 0,
+      "fn": 6,
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    {
+      "model": "old",
+      "geometry_filter": true,
+      "tp": 5,
+      "fp": 0,
+      "fn": 7,
+      "precision": 1.0,
+      "recall": 0.4166666666666667
+    },
+    {
+      "model": "new",
+      "geometry_filter": false,
+      "tp": 2,
+      "fp": 0,
+      "fn": 10,
+      "precision": 1.0,
+      "recall": 0.16666666666666666
+    },
+    {
+      "model": "new",
+      "geometry_filter": true,
+      "tp": 0,
+      "fp": 0,
+      "fn": 12,
+      "precision": null,
+      "recall": 0.0
+    }
+  ],
+  "note": "Development subset, class-agnostic, fixed confidence; not mAP, maturity accuracy, biometric accuracy or final independent evaluation."
+}

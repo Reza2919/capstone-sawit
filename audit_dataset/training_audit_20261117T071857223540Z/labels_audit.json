@@ -1,0 +1,405 @@
+{
+  "stats": {
+    "train": {
+      "images": 3335,
+      "empty_images": 0,
+      "objects": 6216,
+      "class_2": 1944,
+      "area_over_30pct": 3049,
+      "area_over_90pct": 31,
+      "class_0": 2791,
+      "class_1": 1481,
+      "converted_polygons": 89
+    },
+    "valid": {
+      "images": 441,
+      "empty_images": 0,
+      "objects": 773,
+      "class_2": 246,
+      "area_over_30pct": 433,
+      "area_over_90pct": 2,
+      "class_0": 295,
+      "class_1": 232,
+      "converted_polygons": 9
+    },
+    "test": {
+      "images": 418,
+      "empty_images": 0,
+      "objects": 765,
+      "class_2": 271,
+      "area_over_30pct": 397,
+      "area_over_90pct": 0,
+      "class_1": 172,
+      "class_0": 322,
+      "converted_polygons": 13
+    }
+  },
+  "invalid": [],
+  "conversion_mismatches": [],
+  "large_box_examples": [
+    {
+      "image": "train\\images\\train__32_-masak_mp4-1_jpg.rf.9d96ad02c83092d1ce94fdae390b4f8d.jpg",
+      "split": "train",
+      "box": [
+        0.50078125,
+        0.4828125,
+        0.9984375,
+        0.965625
+      ],
+      "area": 0.9641162109374999
+    },
+    {
+      "image": "train\\images\\train__32_-masak_mp4-1_jpg.rf.df62d79680a905de8b350233bd95b565.jpg",
+      "split": "train",
+      "box": [
+        0.5125,
+        0.4640625,
+        0.975,
+        0.928125
+      ],
+      "area": 0.904921875
+    },
+    {
+      "image": "train\\images\\train__12_-masak_mp4-9_jpg.rf.489c767b480997fc3ec67d20731be760.jpg",
+      "split": "train",
+      "box": [
+        0.51875,
+        0.5,
+        0.9625,
+        1.0
+      ],
+      "area": 0.9625
+    },
+    {
+      "image": "train\\images\\train__12_-masak_mp4-9_jpg.rf.cf637aa5052fa8447d971ef26f8b85cc.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.48359375,
+        1.0,
+        0.946875
+      ],
+      "area": 0.946875
+    },
+    {
+      "image": "train\\images\\train__12_-masak_mp4-9_jpg.rf.d4ba9c28509f069e429f47817773d521.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__63_-kurang-masak_mp4-1_jpg.rf.dfccbefdbd620aafd1ef151e3994347b.jpg",
+      "split": "train",
+      "box": [
+        0.503125,
+        0.50390625,
+        0.99375,
+        0.928125
+      ],
+      "area": 0.92232421875
+    },
+    {
+      "image": "train\\images\\valid__22_-terlalu-masak_mp4-2_jpg.rf.e7ad758e817d596ddbef718c5e64f1bb.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.54375,
+        1.0,
+        0.9125
+      ],
+      "area": 0.9125
+    },
+    {
+      "image": "train\\images\\valid__19_-kurang-masak_mp4-3_jpg.rf.95870434d467698dcd894e60c63b9a61.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__23_-masak_mp4-10_jpg.rf.55f9e8a9c8d5c0a09a41dbaeb6e9ace1.jpg",
+      "split": "train",
+      "box": [
+        0.4828125,
+        0.51640625,
+        0.9625,
+        0.9671875
+      ],
+      "area": 0.93091796875
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-3_jpg.rf.28eb2ac5ac18a4e20742250e01eabc29.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.4875,
+        1.0,
+        0.975
+      ],
+      "area": 0.975
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-3_jpg.rf.7c8083407d390c8d8dc0424eec7982a5.jpg",
+      "split": "train",
+      "box": [
+        0.4875,
+        0.5,
+        0.975,
+        1.0
+      ],
+      "area": 0.975
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-3_jpg.rf.7d2aa2cab49a6094da65136ccee36245.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5265625,
+        1.0,
+        0.946875
+      ],
+      "area": 0.946875
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-4_jpg.rf.753ec0239c69f5ef1b0ad21e4c4d3a89.jpg",
+      "split": "train",
+      "box": [
+        0.51015625,
+        0.5,
+        0.9796875,
+        1.0
+      ],
+      "area": 0.9796875
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-4_jpg.rf.9da6362a1c551c7570bc98484303d3ff.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5296875,
+        1.0,
+        0.940625
+      ],
+      "area": 0.940625
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-4_jpg.rf.f25e5f14c67ae6a84bdf7e3f159cc44f.jpg",
+      "split": "train",
+      "box": [
+        0.49609375,
+        0.5,
+        0.990625,
+        1.0
+      ],
+      "area": 0.990625
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-5_jpg.rf.00e98a518a937cf6f7175696d8a17244.jpg",
+      "split": "train",
+      "box": [
+        0.515625,
+        0.5,
+        0.96875,
+        1.0
+      ],
+      "area": 0.96875
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-5_jpg.rf.9b3c2a184c759f410e14a59b99ba5e16.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.48984375,
+        1.0,
+        0.9796875
+      ],
+      "area": 0.9796875
+    },
+    {
+      "image": "train\\images\\train__3_-masak_mp4-5_jpg.rf.e09e89d22c4912d05f626b91d0ea125f.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.515625,
+        1.0,
+        0.96875
+      ],
+      "area": 0.96875
+    },
+    {
+      "image": "train\\images\\train__6_-terlalu-masak_mp4-2_jpg.rf.66b65080473e747b2606df6a3e6303b4.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5296875,
+        1.0,
+        0.940625
+      ],
+      "area": 0.940625
+    },
+    {
+      "image": "train\\images\\train__6_-terlalu-masak_mp4-2_jpg.rf.718276c0c7e8a2b35de03117bd9b5248.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.4703125,
+        1.0,
+        0.91953125
+      ],
+      "area": 0.91953125
+    },
+    {
+      "image": "train\\images\\train__6_-terlalu-masak_mp4-2_jpg.rf.df60b998612378190ae187bc0d1f1148.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5234375,
+        1.0,
+        0.953125
+      ],
+      "area": 0.953125
+    },
+    {
+      "image": "train\\images\\train__36_-masak_mp4-3_jpg.rf.e450a4e80e8dbe13f85b017468deff71.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.46328125,
+        1.0,
+        0.925
+      ],
+      "area": 0.925
+    },
+    {
+      "image": "train\\images\\train__35_-masak_mp4-3_jpg.rf.82cda062ba079321e4c6b6a5069f1102.jpg",
+      "split": "train",
+      "box": [
+        0.53984375,
+        0.5,
+        0.91875,
+        1.0
+      ],
+      "area": 0.91875
+    },
+    {
+      "image": "train\\images\\valid__2_-terlalu-masak_mp4-1_jpg.rf.8e8297a8f5db16c63a93a8c0c93d1668.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__34_-masak_mp4-2_jpg.rf.2d7e8bd1ba9d02142bc99c2ea1954c28.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__34_-masak_mp4-2_jpg.rf.3f7aebc85955437f68888686360ba17f.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__34_-masak_mp4-2_jpg.rf.db79b19880f06bb33ce2f8b8082f9494.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "area": 1.0
+    },
+    {
+      "image": "train\\images\\train__34_-masak_mp4-3_jpg.rf.0f4f50663be98b2ec07703af4da4f925.jpg",
+      "split": "train",
+      "box": [
+        0.540625,
+        0.5,
+        0.91875,
+        1.0
+      ],
+      "area": 0.91875
+    },
+    {
+      "image": "train\\images\\train__74_-masak_mp4-1_jpg.rf.6136130acef99310c8d238339c958e05.jpg",
+      "split": "train",
+      "box": [
+        0.48984375,
+        0.5,
+        0.978125,
+        1.0
+      ],
+      "area": 0.978125
+    },
+    {
+      "image": "train\\images\\train__74_-masak_mp4-1_jpg.rf.d51d6ce96e661c9bb24145788b4965d4.jpg",
+      "split": "train",
+      "box": [
+        0.5,
+        0.49375,
+        1.0,
+        0.9875
+      ],
+      "area": 0.9875
+    },
+    {
+      "image": "train\\images\\train__40_-kurang-masak_mp4-6_jpg.rf.39cf36c8591abb7d25402c68fbdf94b5.jpg",
+      "split": "train",
+      "box": [
+        0.5359375,
+        0.5,
+        0.928125,
+        1.0
+      ],
+      "area": 0.928125
+    },
+    {
+      "image": "valid\\images\\train__17_-kurang-masak_mp4-0_jpg.rf.55b6587a48ffa3ee434fd95a6e4d2efe.jpg",
+      "split": "valid",
+      "box": [
+        0.4828125,
+        0.5,
+        0.965625,
+        1.0
+      ],
+      "area": 0.965625
+    },
+    {
+      "image": "valid\\images\\train__17_-kurang-masak_mp4-0_jpg.rf.e19846984fd0b9e04db6a57d1a80d674.jpg",
+      "split": "valid",
+      "box": [
+        0.53671875,
+        0.5,
+        0.9265625,
+        1.0
+      ],
+      "area": 0.9265625
+    }
+  ],
+  "note": "Large boxes are not automatically wrong; visually inspect image context. Pixel-level label quality is not established by numeric checks."
+}

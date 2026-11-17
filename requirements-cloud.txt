@@ -1,0 +1,12 @@
+# Install the CPU torch pair first; see scripts/setup_cloud.sh.
+torch==2.6.0
+torchvision==0.21.0
+ultralytics==8.4.213
+opencv-python
+scikit-image
+scikit-learn
+numpy
+pandas
+matplotlib
+PyYAML>=6.0,<7
+lap>=0.5.12
