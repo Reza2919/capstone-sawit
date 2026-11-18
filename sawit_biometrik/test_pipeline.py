@@ -1,13 +1,15 @@
 """Uji regresi dengan data sintetis; bukan evaluasi akurasi TBS."""
-from types import SimpleNamespace
-import torch
+import json
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
+import cv2
 import numpy as np
 import pandas as pd
+import torch
 
 from config import Config
 from evaluate import far_frr, make_template, pair_scores
@@ -94,6 +96,83 @@ class PipelineTests(unittest.TestCase):
                 writer.return_value.release.assert_called_once()
                 with np.load(cfg.out_log, allow_pickle=False) as data:
                     self.assertEqual(data["vec"].shape, (2, 515))
+
+    def test_photo_folder_retains_biometrics_and_matches_across_images(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            weights = root / "test.pt"
+            weights.touch()
+            first = root / "01.PNG"
+            second = root / "02.jpg"
+            image = np.zeros((160, 240, 3), dtype=np.uint8)
+            for path in (second, first):
+                self.assertTrue(cv2.imwrite(str(path), image))
+            (root / "03.jpg").write_text("bukan gambar")
+            (root / "notes.txt").touch()
+            cfg = Config(weights=str(weights), source=str(root), out_dir=tmp)
+            boxes = SimpleNamespace(
+                xyxy=torch.tensor([[10., 10., 60., 60.], [70., 10., 120., 60.],
+                                   [0., 0., 240., 160.]]),
+                cls=torch.tensor([0, 0, 0]),
+                conf=torch.tensor([.9, .85, .8]),
+            )
+            box_type = type("PhotoBoxes", (), {"__len__": lambda self: len(self.cls)})
+            wrapped = box_type()
+            wrapped.__dict__.update(boxes.__dict__)
+            embedding = np.zeros(512, dtype=np.float32)
+            embedding[0] = 1
+
+            with patch("main.YOLO") as model, \
+                 patch("fingerprint.models.resnet18"), \
+                 patch("fingerprint.FingerprintExtractor.deep_embedding",
+                       return_value=embedding) as deep_embedding:
+                model.return_value.predict.return_value = [
+                    SimpleNamespace(boxes=wrapped, names={0: "MASAK"})
+                ]
+                run(cfg)
+                model.return_value.track.assert_not_called()
+                self.assertEqual(model.return_value.predict.call_count, 2)
+                self.assertEqual(deep_embedding.call_count, 4)
+
+            report = json.loads((root / "photo_observations.json").read_text())
+            a, b, bad = report["images"]
+            self.assertEqual([row["source"] for row in (a, b, bad)],
+                             ["01.PNG", "02.jpg", "03.jpg"])
+            self.assertEqual(bad["status"], "decode_error")
+            a, b = a["observations"], b["observations"]
+            self.assertEqual((len(a), len(b)), (2, 2))
+            self.assertEqual(len({o["observation_id"] for o in a + b}), 4)
+            self.assertEqual(len({o["provisional_identity_id"] for o in a}), 2)
+            self.assertEqual([o["provisional_identity_id"] for o in a],
+                             [o["provisional_identity_id"] for o in b])
+            self.assertEqual([o["identity_assignment"] for o in b], ["matched"] * 2)
+            self.assertEqual(a[0]["grade"], "MATANG")
+            self.assertIsNone(a[0]["physical_roi_cm"])
+            self.assertEqual(len(a[0]["match_vector"]), 515)
+            self.assertEqual(len(a[0]["raw_features"]), 515)
+            self.assertEqual(a[0]["raw_features"][0], 1.0)
+            self.assertAlmostEqual(np.linalg.norm(a[0]["match_vector"]), 1.)
+
+    def test_single_photo_without_detections(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            weights = root / "test.pt"
+            weights.touch()
+            photo = root / "one.png"
+            self.assertTrue(cv2.imwrite(str(photo), np.zeros((20, 20, 3), dtype=np.uint8)))
+            cfg = Config(weights=str(weights), source=str(photo), out_dir=tmp)
+            with patch("main.YOLO") as model, patch("main.FingerprintExtractor") as extractor:
+                model.return_value.predict.return_value = [SimpleNamespace(boxes=None)]
+                run(cfg)
+                model.return_value.predict.assert_called_once()
+                model.return_value.track.assert_not_called()
+                extractor.return_value.extract.assert_not_called()
+
+            report = json.loads((root / "photo_observations.json").read_text())
+            self.assertEqual(report["images"], [{
+                "source": "one.png", "observations": [], "status": "processed",
+                "width_px": 20, "height_px": 20,
+            }])
 
     def test_registry_and_geometry(self):
         cfg = Config()

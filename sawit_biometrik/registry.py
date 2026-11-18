@@ -11,14 +11,15 @@ class PassportRegistry:
         self.cfg = cfg
         self.passports = []          # list of dict
 
-    def match(self, vec):
-        """Return (index_terbaik, skor) atau (None, 0.0) jika registry kosong."""
-        if not self.passports:
+    def match(self, vec, excluded=()):
+        """Return (index_terbaik, skor) atau (None, 0.0) tanpa kandidat."""
+        candidates = [i for i in range(len(self.passports)) if i not in excluded]
+        if not candidates:
             return None, 0.0
-        mat = np.stack([p["vec"] for p in self.passports])
+        mat = np.stack([self.passports[i]["vec"] for i in candidates])
         sims = mat @ vec             # vektor sudah L2-normalized -> dot = cosine
         i = int(np.argmax(sims))
-        return i, float(sims[i])
+        return candidates[i], float(sims[i])
 
     def similarity(self, idx, vec):
         return float(self.passports[idx]["vec"] @ vec)

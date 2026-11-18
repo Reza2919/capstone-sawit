@@ -5,6 +5,7 @@ Pakai:
 """
 import argparse
 import os
+from pathlib import Path
 
 import cv2
 import numpy as np
@@ -14,22 +15,34 @@ from config import Config
 from fingerprint import FingerprintExtractor
 from geometry import core_roi, filter_and_inset
 from hud import GOLD, GREEN, draw_hud
+from photos import PHOTO_EXTENSIONS, photo_paths, run_photos
 from registry import PassportRegistry
 
 
 def run(cfg: Config):
     # Jangan biarkan Ultralytics mengunduh model pengganti saat bobot custom hilang.
-    for label, path in (("Bobot model", cfg.weights), ("Video input", cfg.source)):
-        if not os.path.isfile(path):
-            raise FileNotFoundError(f"{label} tidak ditemukan: {os.path.abspath(path)}")
-    if cfg.log_every < 1:
+    if not os.path.isfile(cfg.weights):
+        raise FileNotFoundError(f"Bobot model tidak ditemukan: {os.path.abspath(cfg.weights)}")
+    source = Path(cfg.source)
+    is_photo = source.is_dir() or source.suffix.lower() in PHOTO_EXTENSIONS
+    if is_photo:
+        paths = photo_paths(source)
+    elif not source.is_file():
+        raise FileNotFoundError(f"Video input tidak ditemukan: {source.absolute()}")
+    elif cfg.log_every < 1:
         raise ValueError("log_every harus >= 1")
+
     os.makedirs(cfg.out_dir, exist_ok=True)
     print(f"[INFO] device = {cfg.device}")
-
     model = YOLO(cfg.weights)
     extractor = FingerprintExtractor(cfg)
     registry = PassportRegistry(cfg)
+    if is_photo:
+        return run_photos(cfg, paths, model, extractor, registry)
+    return run_video(cfg, model, extractor, registry)
+
+
+def run_video(cfg, model, extractor, registry):
     track_to_passport = {}                      # track_id -> index paspor
 
     cap = cv2.VideoCapture(cfg.source)
@@ -136,7 +149,8 @@ def run(cfg: Config):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--weights")
-    ap.add_argument("--source")
+    ap.add_argument("--source", help="File video, satu foto, atau folder foto")
+    ap.add_argument("--out-dir", help="Folder output")
     ap.add_argument("--threshold", type=float)
     ap.add_argument("--conf", type=float)
     ap.add_argument("--iou", type=float)
@@ -146,6 +160,10 @@ if __name__ == "__main__":
     cfg = Config()
     if a.weights: cfg.weights = a.weights
     if a.source: cfg.source = a.source
+    if a.out_dir:
+        cfg.out_dir = a.out_dir
+        for attr in ("out_video", "out_json", "out_log"):
+            setattr(cfg, attr, str(Path(a.out_dir) / Path(getattr(cfg, attr)).name))
     if a.threshold is not None: cfg.match_threshold = a.threshold
     if a.conf is not None: cfg.conf = a.conf
     if a.iou is not None: cfg.iou = a.iou
