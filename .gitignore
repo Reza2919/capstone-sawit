@@ -17,6 +17,7 @@ __pycache__/
 datasets/
 runs_local/
 runs/
+photo_observations.json
 *.pt
 *.onnx
 *.tflite

@@ -139,6 +139,14 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual([row["source"] for row in (a, b, bad)],
                              ["01.PNG", "02.jpg", "03.jpg"])
             self.assertEqual(bad["status"], "decode_error")
+            self.assertIsNone(bad["annotated_image"])
+            for source, record in zip((first, second), (a, b)):
+                render = cv2.imread(str(root / record["annotated_image"]))
+                self.assertIsNotNone(render)
+                self.assertEqual(render.shape, image.shape)
+                self.assertTrue(np.any(render[10, 35]))
+                self.assertFalse(np.any(render[-1, -1]))
+                np.testing.assert_array_equal(cv2.imread(str(source)), image)
             a, b = a["observations"], b["observations"]
             self.assertEqual((len(a), len(b)), (2, 2))
             self.assertEqual(len({o["observation_id"] for o in a + b}), 4)
@@ -148,6 +156,7 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual([o["identity_assignment"] for o in b], ["matched"] * 2)
             self.assertEqual(a[0]["grade"], "MATANG")
             self.assertIsNone(a[0]["physical_roi_cm"])
+            self.assertIsNone(a[0]["bio_uid"])
             self.assertEqual(len(a[0]["match_vector"]), 515)
             self.assertEqual(len(a[0]["raw_features"]), 515)
             self.assertEqual(a[0]["raw_features"][0], 1.0)
@@ -172,7 +181,11 @@ class PipelineTests(unittest.TestCase):
             self.assertEqual(report["images"], [{
                 "source": "one.png", "observations": [], "status": "processed",
                 "width_px": 20, "height_px": 20,
+                "annotated_image": f'photo_renders/{report["run_id"]}/000000.png',
             }])
+            annotated = cv2.imread(str(root / report["images"][0]["annotated_image"]))
+            np.testing.assert_array_equal(annotated, cv2.imread(str(photo)))
+
 
     def test_registry_and_geometry(self):
         cfg = Config()

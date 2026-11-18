@@ -64,7 +64,14 @@ meliputi JPG, JPEG, PNG, BMP, WEBP, TIF dan TIFF. Foto rusak dicatat dengan
 status `decode_error` jika ada foto lain yang bisa diproses. Folder kosong
 atau input yang seluruhnya gagal dibaca menghasilkan error.
 
-Mode foto menyimpan `photo_observations.json` di folder output. JSON versi 1
+Mode foto menyimpan `photo_observations.json` di folder output. Untuk setiap
+foto yang terbaca, `annotated_image` berisi path relatif ke PNG di
+`photo_renders/<run_id>/`. PNG menampilkan kotak deteksi yang lolos ekstraksi,
+outer/core RoI, grade dan confidence. Foto tanpa observasi tetap punya PNG.
+Foto dengan status `decode_error` memiliki `annotated_image: null`.
+Jika folder output digunakan lagi, JSON menunjuk ke hasil run terbaru.
+
+JSON versi 1
 memuat nama bobot, blok asal, nama dan ukuran foto, serta observasi dengan
 grade, confidence, kotak deteksi dan dual RoI dalam piksel. Setiap observasi
 berisi 515 nilai fitur mentah (AR, jumlah kontur, kontras GLCM, embedding)
@@ -76,6 +83,7 @@ Setiap deteksi yang lolos filter dan ekstraksi mendapat ID observasi. Tanpa
 ByteTrack, cosine similarity dan `--threshold` menentukan apakah observasi
 menggunakan ulang ID sementara dari foto sebelumnya atau mendapat ID baru.
 Satu ID sementara dapat dipakai sekali per foto. ID berlaku selama satu run.
+Kolom `bio_uid` bernilai `null` hingga modul identitas menetapkan ID persisten.
 Evaluasi re-identifikasi lintas sudut membutuhkan label ID tandan fisik yang
 sudah diverifikasi. Mode video tetap memakai ByteTrack dan menghasilkan MP4,
 JSON paspor, serta NPZ untuk evaluasi.
