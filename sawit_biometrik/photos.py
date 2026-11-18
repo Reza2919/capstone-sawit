@@ -6,6 +6,7 @@ from uuid import uuid4
 
 import cv2
 
+from fingerprint import FEATURE_SCHEMA_VERSION
 from geometry import core_roi, filter_and_inset
 from hud import CYAN, FONT, GOLD
 
@@ -96,7 +97,7 @@ def run_photos(cfg, paths, model, extractor, registry):
     run_id = str(uuid4())
     report = {
         "schema_version": 1,
-        "feature_schema_version": "tbs-resnet18-hybrid-v1",
+        "feature_schema_version": FEATURE_SCHEMA_VERSION,
         "run_id": run_id,
         "model_weights": Path(cfg.weights).name,
         "origin_block": cfg.origin_block,

@@ -87,3 +87,39 @@ Kolom `bio_uid` bernilai `null` hingga modul identitas menetapkan ID persisten.
 Evaluasi re-identifikasi lintas sudut membutuhkan label ID tandan fisik yang
 sudah diverifikasi. Mode video tetap memakai ByteTrack dan menghasilkan MP4,
 JSON paspor, serta NPZ untuk evaluasi.
+
+## Pencocokan video dengan referensi foto
+
+Isi `bio_uid` di salinan `photo_observations.json` untuk observasi yang ID
+tandan fisiknya sudah dipastikan. Beberapa foto dari tandan yang sama boleh
+memakai `bio_uid` yang sama. Observasi dengan `bio_uid: null` dilewati.
+
+```bash
+python sawit_biometrik/main.py --weights /path/best.pt --source /path/video.mp4 \
+  --photo-reference /path/referensi-berlabel.json --out-dir output/video
+```
+
+`video_photo_matches.json` memuat satu hasil per track ByteTrack. Vektor dari
+semua frame yang lolos ekstraksi dijumlahkan dan dinormalisasi, lalu dibandingkan
+dengan setiap vektor foto berlabel. Skor cosine tertinggi yang memenuhi
+`--threshold` menghasilkan `candidate` dengan `candidate_bio_uid`. Skor di bawah
+ambang atau track tanpa fitur menghasilkan `unknown`. MP4, JSON paspor lokal,
+dan NPZ tetap tersedia. Keputusan lintas foto–video hanya ada di JSON baru.
+Ambang bawaan masih perlu dikalibrasi dengan pasangan foto–video asli
+berlabel dan diuji pada data terpisah.
+
+Untuk mengevaluasi satu video, buat JSON label yang memetakan setiap
+`track_id` ke ID tandan fisik yang sudah dicek lewat video, misalnya
+`{"1": "TBS-001", "2": "TBS-999"}`. Untuk tandan di luar referensi, pakai ID
+fisiknya juga. Evaluator membandingkan ID itu dengan daftar ID di referensi.
+
+```bash
+python sawit_biometrik/evaluate_photo_video.py --matches output/video/video_photo_matches.json \
+  --labels /path/label-track.json --thresholds 0.70 0.80 0.90
+```
+
+Hasil memisahkan kecocokan benar, salah identitas, tandan referensi yang
+tertolak, tandan di luar referensi yang tertolak, dan penerimaan salah.
+Evaluasi ini mencakup track yang dihasilkan ByteTrack. Tandan yang sama
+sekali tidak terdeteksi perlu dihitung terpisah. Pilih ambang memakai
+video validasi dan laporkan hasilnya pada video uji yang terpisah.

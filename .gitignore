@@ -18,6 +18,7 @@ datasets/
 runs_local/
 runs/
 photo_observations.json
+video_photo_matches.json
 *.pt
 *.onnx
 *.tflite

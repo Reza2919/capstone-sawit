@@ -48,3 +48,4 @@ class Config:
     log_every: int = 5                       # simpan vektor tiap N frame
 
     device: str = "cuda" if torch.cuda.is_available() else "cpu"
+    photo_reference: str | None = None      # JSON observasi foto berlabel bio_uid

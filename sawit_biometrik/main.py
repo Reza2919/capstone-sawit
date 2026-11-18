@@ -5,6 +5,7 @@ Pakai:
 """
 import argparse
 import os
+from collections import defaultdict
 from pathlib import Path
 
 import cv2
@@ -15,6 +16,7 @@ from config import Config
 from fingerprint import FingerprintExtractor
 from geometry import core_roi, filter_and_inset
 from hud import GOLD, GREEN, draw_hud
+from photo_reference import export_track_matches, load_photo_reference
 from photos import PHOTO_EXTENSIONS, photo_paths, run_photos
 from registry import PassportRegistry
 
@@ -32,6 +34,17 @@ def run(cfg: Config):
     elif cfg.log_every < 1:
         raise ValueError("log_every harus >= 1")
 
+    reference = None
+    if cfg.photo_reference is not None:
+        if is_photo:
+            raise ValueError("--photo-reference hanya untuk input video")
+        reference_path = Path(cfg.photo_reference).resolve()
+        match_path = Path(cfg.out_dir) / "video_photo_matches.json"
+        outputs = (match_path, cfg.out_video, cfg.out_json, cfg.out_log)
+        if reference_path in {Path(path).resolve() for path in outputs}:
+            raise ValueError("Referensi foto harus berbeda dari file output video")
+        reference = load_photo_reference(reference_path)
+
     os.makedirs(cfg.out_dir, exist_ok=True)
     print(f"[INFO] device = {cfg.device}")
     model = YOLO(cfg.weights)
@@ -39,10 +52,11 @@ def run(cfg: Config):
     registry = PassportRegistry(cfg)
     if is_photo:
         return run_photos(cfg, paths, model, extractor, registry)
-    return run_video(cfg, model, extractor, registry)
+    return run_video(cfg, model, extractor, registry, reference)
 
 
-def run_video(cfg, model, extractor, registry):
+def run_video(cfg, model, extractor, registry, reference=None):
+    tracks = defaultdict(lambda: (np.zeros(515, dtype=np.float64), 0))
     track_to_passport = {}                      # track_id -> index paspor
 
     cap = cv2.VideoCapture(cfg.source)
@@ -78,6 +92,8 @@ def run_video(cfg, model, extractor, registry):
                 ids = boxes.id.int().cpu().tolist()
 
                 for box, c, tid in zip(xyxy, clses, ids):
+                    if reference is not None:
+                        total_vec, count = tracks[tid]
                     outer = filter_and_inset(box, W, H, cfg)
                     if outer is None:
                         continue
@@ -86,6 +102,8 @@ def run_video(cfg, model, extractor, registry):
                     if feat is None:
                         continue
                     raw, vec, (ar, d, g) = feat
+                    if reference is not None:
+                        tracks[tid] = (total_vec + vec, count + 1)
                     model_grade = str(res.names[c]).strip().upper()
                     grade = cfg.grade_aliases.get(model_grade, model_grade)
 
@@ -139,6 +157,10 @@ def run_video(cfg, model, extractor, registry):
         vec=np.stack(log["vec"]) if log["vec"] else np.empty((0, 515), dtype=np.float32),
         raw=np.stack(log["raw"]) if log["raw"] else np.empty((0, 515), dtype=np.float32),
     )
+    if reference is not None:
+        matches = Path(cfg.out_dir) / "video_photo_matches.json"
+        export_track_matches(matches, cfg, reference, tracks)
+        print(f"[DONE] pencocokan foto: {matches}")
     if not log["frame"]:
         print("[WARN] Tidak ada fingerprint tersimpan; evaluasi biometrik belum bisa dilakukan.")
     print(f"[DONE] video  : {cfg.out_video}")
@@ -151,13 +173,14 @@ if __name__ == "__main__":
     ap.add_argument("--weights")
     ap.add_argument("--source", help="File video, satu foto, atau folder foto")
     ap.add_argument("--out-dir", help="Folder output")
+    ap.add_argument("--photo-reference", help="JSON referensi foto berlabel bio_uid")
     ap.add_argument("--threshold", type=float)
     ap.add_argument("--conf", type=float)
     ap.add_argument("--iou", type=float)
     ap.add_argument("--block", help="origin block, mis. BLOK-A1")
     a = ap.parse_args()
 
-    cfg = Config()
+    cfg = Config(photo_reference=a.photo_reference)
     if a.weights: cfg.weights = a.weights
     if a.source: cfg.source = a.source
     if a.out_dir:

@@ -6,6 +6,8 @@ import torch.nn as nn
 from skimage.feature import graycomatrix, graycoprops
 from torchvision import models
 
+FEATURE_SCHEMA_VERSION = "tbs-resnet18-hybrid-v1"
+
 _MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 _STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
 

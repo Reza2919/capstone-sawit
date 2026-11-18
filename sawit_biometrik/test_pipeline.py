@@ -13,6 +13,8 @@ import torch
 
 from config import Config
 from evaluate import far_frr, make_template, pair_scores
+from evaluate_photo_video import evaluate as evaluate_photo_video
+from fingerprint import FEATURE_SCHEMA_VERSION
 from geometry import filter_and_inset
 from registry import PassportRegistry
 from main import run
@@ -186,6 +188,92 @@ class PipelineTests(unittest.TestCase):
             annotated = cv2.imread(str(root / report["images"][0]["annotated_image"]))
             np.testing.assert_array_equal(annotated, cv2.imread(str(photo)))
 
+
+    def test_video_matches_labelled_photo_references_per_track(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            weights, source = root / "test.pt", root / "test.mp4"
+            weights.touch()
+            source.touch()
+            reference = root / "photo_observations.json"
+            cfg = Config(weights=str(weights), source=str(source), out_dir=tmp,
+                         out_video=str(root / "render.mp4"), out_json=str(root / "db.json"),
+                         out_log=str(root / "vectors.npz"), photo_reference=str(reference),
+                         log_every=5)
+            a, b = np.eye(2, 515, dtype=np.float32)
+            report = {
+                "schema_version": 1, "feature_schema_version": FEATURE_SCHEMA_VERSION,
+                "images": [{"observations": [
+                    {"bio_uid": "TBS-001", "match_vector": a.tolist()},
+                    {"bio_uid": None, "provisional_identity_id": "temporary",
+                     "match_vector": b.tolist()},
+                ]}],
+            }
+            reference.write_text(json.dumps(report))
+            frame = np.zeros((480, 640, 3), dtype=np.uint8)
+
+            class Boxes:
+                xyxy = torch.tensor([[10., 10., 110., 110.], [150., 20., 250., 120.],
+                                     [0., 0., 640., 480.]])
+                cls = torch.tensor([0, 0, 0])
+                id = torch.tensor([1, 2, 3])
+
+                def __len__(self):
+                    return 3
+
+            def feat(vec):
+                return vec, vec, (1., 2., 3.)
+
+            with patch("main.YOLO") as model, patch("main.FingerprintExtractor") as extractor, \
+                 patch("main.cv2.VideoCapture") as capture, patch("main.cv2.VideoWriter"):
+                model.return_value.track.return_value = [
+                    SimpleNamespace(boxes=Boxes(), names={0: "MATANG"})
+                ]
+                capture.return_value.read.side_effect = [
+                    (True, frame.copy()), (True, frame.copy()), (False, None)
+                ]
+                capture.return_value.get.side_effect = [25., 640., 480., 2.]
+                extractor.return_value.extract.side_effect = [feat(a), feat(b)] * 2
+                run(cfg)
+
+            result = json.loads((root / "video_photo_matches.json").read_text())["tracks"]
+            self.assertEqual(result, [
+                {"track_id": 1, "feature_count": 2, "status": "candidate",
+                 "candidate_bio_uid": "TBS-001", "best_reference_bio_uid": "TBS-001",
+                 "cosine_score": 1.0},
+                {"track_id": 2, "feature_count": 2, "status": "unknown",
+                 "candidate_bio_uid": None, "best_reference_bio_uid": "TBS-001",
+                 "cosine_score": 0.0},
+                {"track_id": 3, "feature_count": 0, "status": "unknown",
+                 "candidate_bio_uid": None, "best_reference_bio_uid": None,
+                 "cosine_score": None},
+            ])
+            np.testing.assert_array_equal(np.load(cfg.out_log)["frame"], [0, 0])
+            self.assertEqual(json.loads(reference.read_text()), report)
+
+            report["images"][0]["observations"][0]["bio_uid"] = None
+            reference.write_text(json.dumps(report))
+            with patch("main.YOLO") as model:
+                with self.assertRaisesRegex(ValueError, "bio_uid terverifikasi"):
+                    run(cfg)
+                model.assert_not_called()
+
+    def test_photo_video_evaluation_reapplies_threshold(self):
+        report = {"reference_bio_uids": ["A", "B"], "tracks": [
+            {"track_id": 1, "best_reference_bio_uid": "A", "cosine_score": .95},
+            {"track_id": 2, "best_reference_bio_uid": "A", "cosine_score": .7},
+            {"track_id": 3, "best_reference_bio_uid": "B", "cosine_score": .9},
+            {"track_id": 4, "best_reference_bio_uid": None, "cosine_score": None},
+        ]}
+        labels = {"1": "A", "2": "C", "3": "A", "4": "D"}
+        self.assertEqual(evaluate_photo_video(report, labels, [.8, .65, 1.]), [
+            dict(threshold=.8, correct_match=1, wrong_match=1, missed_known=0,
+                 correct_unknown=2, false_accept=0),
+            dict(threshold=.65, correct_match=1, wrong_match=1, missed_known=0,
+                 correct_unknown=1, false_accept=1),
+            dict(threshold=1., correct_match=0, wrong_match=0, missed_known=2,
+                 correct_unknown=2, false_accept=0),
+        ])
 
     def test_registry_and_geometry(self):
         cfg = Config()
