@@ -1,0 +1,61 @@
+# Local Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local datasets, weights, training runs, generated output
+datasets/
+runs_local/
+runs/
+photo_observations.json
+video_photo_matches.json
+*.pt
+*.onnx
+*.tflite
+*.npz
+*.zip
+*.rar
+*.7z
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+*.cache
+sawit_biometrik/output*/
+sawit_biometrik/diagnostics*/
+audit_dataset/**/*.html
+
+# Original training notebook contains an embedded credential; keep local only.
+sawit_biometrik/training.ipynb
+
+# Machine-specific files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local enrollment photos and user identity mapping
+sawit_biometrik/foto_pendaftaran/
+
+# External datasets and local execution logs
+datasets_external/
+*.log
+
+# Generated reports, render previews, and report-building intermediates
+/laporan_akhir_reza_20261218/
+/report_clean.docx
+/report_clean.pdf
+/reza_report.pdf
+/template_review*.docx
+/template_review*.pdf
