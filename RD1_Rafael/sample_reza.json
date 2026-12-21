@@ -1,0 +1,36 @@
+[
+  {
+    "mode": "REGISTRATION",
+    "local_id": "TBS_001",
+    "gps": {
+      "latitude": -6.452140,
+      "longitude": 107.012350
+    },
+    "canopy_position": "POHON_01_UTARA",
+    "fingerprint": [0.8541, 0.1234, 0.9452, 0.4321, 0.6789],
+    "source_media": "foto_tbs_001.jpg",
+    "ripeness": "MATANG"
+  },
+  {
+    "mode": "REGISTRATION",
+    "local_id": "TBS_002",
+    "gps": {
+      "latitude": -6.452280,
+      "longitude": 107.012490
+    },
+    "canopy_position": "POHON_01_SELATAN",
+    "fingerprint": [0.7123, 0.3341, 0.8812, 0.5120, 0.6019],
+    "source_media": "foto_tbs_002.jpg",
+    "ripeness": "MENGKAL"
+  },
+  {
+    "mode": "MATCHING",
+    "local_id": "TBS_001",
+    "source_media": "video_drone_pass1.mp4",
+    "match_info": {
+      "candidate_id": "TBS_001",
+      "similarity_score": 0.914,
+      "verified": false
+    }
+  }
+]
