@@ -41,9 +41,10 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--annotations',type=Path,required=True)
     ap.add_argument('--comparison',type=Path,default=Path('audit_dataset/comparison_20261116T104604122433Z'))
+    ap.add_argument('--manifest',type=Path,default=Path('audit_dataset/video_annotation/frames.json'))
     args=ap.parse_args()
     raw=json.loads(args.annotations.read_text(encoding='utf-8'))
-    manifest=json.loads(Path('audit_dataset/video_annotation/frames.json').read_text(encoding='utf-8'))
+    manifest=json.loads(args.manifest.read_text(encoding='utf-8'))
     if raw.get('source')!=manifest['source'] or raw.get('coordinate_format')!='normalized_xyxy':
         raise ValueError('Source or coordinate format mismatch')
     dims={r['frame']:(r['width'],r['height']) for r in manifest['frames']}
@@ -68,6 +69,11 @@ def main():
     report=dict(reviewed_frames=len(annotations),pending_frames=len(dims)-len(annotations),iou=.5,
                 evaluated_frames=[a['frame'] for a in annotations],
                 annotation_source=str(args.annotations),
+                frame_manifest=str(args.manifest),
+                reviewer=raw.get('reviewer'),
+                ground_truth_boxes=sum(len(a['boxes']) for a in annotations),
+                detection_comparison=str(args.comparison),
+                detector_configuration={k:summary.get(k) for k in ('conf','iou','imgsz','device','models')},
                 annotation_curation=raw.get('curation'),
                 results=[evaluate(rows,annotations,dims,m,f) for m in ('old','new') for f in (False,True)],
                 note='Development subset, class-agnostic, fixed confidence; not mAP, maturity accuracy, biometric accuracy or final independent evaluation.')

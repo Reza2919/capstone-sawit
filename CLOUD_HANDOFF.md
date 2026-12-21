@@ -4,7 +4,11 @@
 
 Muhammad Reza Sugiarto, SC 1, Universitas Trisakti. Project: biometric oil-palm bunch traceability with Virtual RFID and a drone-mounted edge camera. The drone module will combine vision, distance, coordinates and offline storage. Reza's module should integrate with Rafael's database/Bio-UID and Haqi's backend/PWA. Yustianas supplies camera calibration, ranging and spatial coordinates.
 
-Latest scope decision: use photographs as input while retaining biometrics. Existing code still processes video; no photo pipeline has been built. Do not treat this as a detection-only project. The original proposal specifies 500 field images and 50 factory rotation videos; replacing factory videos also needs a methods update agreed with the team.
+Latest scope decision: use photographs as input while retaining biometrics. Photo/folder processing, explicit cropped-photo passport enrollment and video-reference matching are implemented. The capstone_local.py command runs local enrollment/reuse, unverified ripeness, complete video decoding verification, report and JSON export. Do not treat this as a detection-only project. The original proposal specifies 500 field images and 50 factory rotation videos; replacing factory videos also needs a methods update agreed with the team.
+
+## Latest scope restriction (2026-12-05)
+
+User requested no extra features and adherence to the agreed proposal. Further feature expansion/experiments are stopped. Default on-object video cards show only track/passport, available maturity prediction and identity score; diagnostic AR/contour/texture strip is hidden. Existing calculations and evidence are retained. The supplied proposal PDF describes YOLO26 `.embed()` for TA, while this capstone prototype uses ResNet18 hybrid. The user confirmed the active reference is a separate team capstone proposal, not that TA PDF. Obtain the team document before scope decisions; do not equate the methods or silently migrate the capstone.
 
 ## Implemented
 
@@ -30,7 +34,7 @@ No verified biometric accuracy, Raspberry Pi throughput, INT8 deployment, physic
 
 ## Next useful implementation
 
-1. Add photo and image-folder processing reusing YOLO and biometric extraction. Keep the video prototype available. Separate observation IDs from persistent identity, without ByteTrack for independent photographs.
+1. Current priority is local capstone usability and evidence; defer external Haqi/Rafael connection tests at user request. Photo enrollment and video matching exist. Keep observation IDs distinct from local passport IDs and production Bio-UID. See README for current commands.
 2. Keep ROI physical size unavailable unless camera calibration and measured range are supplied. Resizing pixels is not physical 10 cm normalization.
 3. Define an editable JSON contract for detections, features, provenance, feature-schema version and optional measured location/range to integrate with Rafael/Haqi. UUIDv5 is deterministic only for identical inputs; do not hash changing observations and claim robust identity persistence. Matching needs to decide whether an existing identity applies.
 4. Collect field-photo data and verified physical IDs using RENCANA_DATA_LAPANGAN.md. Agree object boundaries with a knowledgeable annotator. Keep independent final test data.

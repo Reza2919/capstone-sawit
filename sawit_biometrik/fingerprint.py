@@ -7,6 +7,11 @@ from skimage.feature import graycomatrix, graycoprops
 from torchvision import models
 
 FEATURE_SCHEMA_VERSION = "tbs-resnet18-hybrid-v1"
+FEATURE_SCHEMA_V2 = "tbs-resnet18-hybrid-v2-default-transform"
+
+def feature_schema_version(cfg):
+    return FEATURE_SCHEMA_V2 if cfg.feature_preprocessing == "resnet_default" else FEATURE_SCHEMA_VERSION
+
 
 _MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
 _STD = np.array([0.229, 0.224, 0.225], dtype=np.float32)
@@ -16,6 +21,7 @@ class FingerprintExtractor:
     def __init__(self, cfg):
         self.cfg = cfg
         self.device = cfg.device
+        self.transform = models.ResNet18_Weights.DEFAULT.transforms() if cfg.feature_preprocessing == "resnet_default" else None
         net = models.resnet18(weights=models.ResNet18_Weights.DEFAULT)
         net.fc = nn.Identity()                       # buang layer FC -> output 512-D
         self.net = net.eval().to(self.device)
@@ -65,8 +71,13 @@ class FingerprintExtractor:
     @torch.no_grad()
     def deep_embedding(self, crop_bgr):
         rgb = cv2.cvtColor(cv2.resize(crop_bgr, (224, 224)), cv2.COLOR_BGR2RGB)
-        x = (rgb.astype(np.float32) / 255.0 - _MEAN) / _STD
-        x = torch.from_numpy(x).permute(2, 0, 1).unsqueeze(0).to(self.device)
+        if self.transform is None:
+            x = (rgb.astype(np.float32) / 255.0 - _MEAN) / _STD
+            x = torch.from_numpy(x).permute(2, 0, 1).unsqueeze(0).to(self.device)
+        else:
+            # Preserve aspect ratio before the standard crop. Do not pre-resize to square.
+            rgb = cv2.cvtColor(crop_bgr, cv2.COLOR_BGR2RGB)
+            x = self.transform(torch.from_numpy(rgb.copy()).permute(2, 0, 1)).unsqueeze(0).to(self.device)
         emb = self.net(x).squeeze(0).cpu().numpy()
         return emb / (np.linalg.norm(emb) + 1e-9)    # L2 normalize
 

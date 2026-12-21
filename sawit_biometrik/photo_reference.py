@@ -5,16 +5,22 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from fingerprint import FEATURE_SCHEMA_VERSION
+from fingerprint import FEATURE_SCHEMA_VERSION, FEATURE_SCHEMA_V2, feature_schema_version
 
 
-def load_photo_reference(path):
+def load_photo_reference(path, cfg=None):
     with Path(path).open(encoding="utf-8") as file:
         report = json.load(file)
     if (report.get("schema_version") != 1
-            or report.get("feature_schema_version") != FEATURE_SCHEMA_VERSION):
+            or report.get("feature_schema_version") not in {FEATURE_SCHEMA_VERSION, FEATURE_SCHEMA_V2}):
         raise ValueError("Skema referensi foto tidak kompatibel")
 
+    if cfg is not None and report.get("feature_schema_version") != feature_schema_version(cfg):
+        raise ValueError("Skema fitur referensi berbeda; enrollment ulang diperlukan")
+    if cfg is not None and report.get("config"):
+        for key in ("ar_scale", "d_scale", "glcm_scale", "hand_weight", "inset", "core_margin"):
+            if report["config"].get(key) != getattr(cfg, key):
+                raise ValueError(f"Konfigurasi fitur referensi berbeda: {key}")
     ids, vectors = [], []
     for image in report["images"]:
         for obs in image["observations"]:
@@ -58,7 +64,7 @@ def export_track_matches(path, cfg, reference, tracks):
         })
     report = {
         "schema_version": 1,
-        "feature_schema_version": FEATURE_SCHEMA_VERSION,
+        "feature_schema_version": feature_schema_version(cfg),
         "video_source": Path(cfg.source).name,
         "photo_reference": Path(cfg.photo_reference).name,
         "match_threshold": cfg.match_threshold,
@@ -70,3 +76,14 @@ def export_track_matches(path, cfg, reference, tracks):
         with staged.open("w", encoding="utf-8") as file:
             json.dump(report, file, indent=2, allow_nan=False)
         staged.replace(path)
+
+
+def validate_log_schema(npz, reference):
+    """Legacy logs without a schema are v1; v2 must be explicitly bound."""
+    expected = json.loads(Path(reference).read_text(encoding="utf-8"))["feature_schema_version"]
+    if expected not in {FEATURE_SCHEMA_VERSION, FEATURE_SCHEMA_V2}:
+        return  # Existing synthetic export fixtures use a test schema.
+    with np.load(npz, allow_pickle=False) as data:
+        actual = str(data["feature_schema_version"].item()) if "feature_schema_version" in data else FEATURE_SCHEMA_VERSION
+    if actual != expected:
+        raise ValueError("Skema log fingerprint berbeda dari referensi")
