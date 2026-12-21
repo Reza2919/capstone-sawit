@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PalmTag SC 2 — Live 2D Simulator + Auto-Kirim ke Rafael</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --card-2: #0b1220;
+      --border: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #0284c7;
+      --success: #16a34a;
+      --warning: #d97706;
+      --error: #dc2626;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      font-size: 13px;
+    }
+    .wrap { max-width: 1360px; margin: 0 auto; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; }
+    .header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .title { margin: 4px 0 2px; font-size: 18px; font-weight: 700; }
+    .sub { margin: 0; color: var(--muted); font-size: 12px; }
+    .badge {
+      display: inline-block; padding: 2px 9px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; letter-spacing: 0.2px;
+    }
+    .badge-primary { background: var(--primary); color: #fff; }
+    .badge-success { background: var(--success); color: #fff; }
+    .badge-warning { background: var(--warning); color: #fff; }
+    .badge-error { background: var(--error); color: #fff; }
+    .badge-muted { background: #334155; color: #e2e8f0; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    button {
+      border: 1px solid var(--border); background: var(--card-2); color: var(--fg);
+      padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 600;
+      cursor: pointer; transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.88; }
+    .btn-play { background: var(--success); border-color: var(--success); color: #fff; padding: 8px 16px; }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .btn-warn { background: var(--warning); border-color: var(--warning); color: #fff; }
+
+    .sync-bar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      background: #0b1d2e; border: 1px solid #0284c7; border-radius: 10px; padding: 10px 14px;
+    }
+    .sync-left { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .sync-left input[type="text"] {
+      background: var(--bg); color: var(--fg); border: 1px solid var(--border);
+      border-radius: 7px; padding: 6px 10px; font-family: Consolas, monospace; font-size: 12px; width: 250px;
+    }
+    .sync-toggle { display: flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; }
+    .sync-toggle input { width: 16px; height: 16px; accent-color: var(--success); cursor: pointer; }
+
+    .controls-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;
+    }
+    .field label { display: block; color: var(--muted); font-weight: 600; font-size: 12px; margin-bottom: 5px; }
+    select {
+      width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 7px 10px; font-size: 12px;
+    }
+    input[type="range"] { width: 100%; accent-color: var(--primary); }
+    .slider-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); margin-bottom: 2px; }
+    .mono { font-family: Consolas, monospace; }
+
+    .main-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 12px; }
+    @media (max-width: 960px) { .main-grid { grid-template-columns: 1fr; } }
+
+    .canvas-box { background: var(--card-2); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+    canvas { width: 100%; height: 500px; display: block; cursor: crosshair; }
+    .legend { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; color: var(--muted); }
+    .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+
+    .side { display: flex; flex-direction: column; gap: 12px; }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .stat-box { background: var(--card-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+    .stat-label { font-size: 11px; color: var(--muted); }
+    .stat-val { font-size: 14px; font-weight: 700; margin-top: 2px; }
+
+    .bar-bg { width: 100%; height: 8px; background: #334155; border-radius: 99px; overflow: hidden; margin-top: 4px; }
+    .bar-fill { height: 100%; background: var(--success); transition: width 0.15s; }
+
+    .kv-grid { display: grid; grid-template-columns: 1fr auto; gap: 5px 8px; font-size: 12px; }
+    .kv-k { color: var(--muted); }
+    .kv-v { font-weight: 600; font-family: Consolas, monospace; }
+
+    .log-list {
+      max-height: 235px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px;
+      font-family: Consolas, monospace; font-size: 11.5px;
+    }
+    .log-item {
+      background: var(--card-2); border: 1px solid var(--border); border-radius: 7px;
+      padding: 6px 8px; display: flex; justify-content: space-between; align-items: center; gap: 6px;
+    }
+    .hint {
+      display: none; background: #2b1f0a; border: 1px solid var(--warning); color: #fde68a;
+      border-radius: 8px; padding: 8px 12px; justify-content: space-between; align-items: center; gap: 8px;
+    }
+    .hint.show { display: flex; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- Header -->
+    <div class="card header">
+      <div>
+        <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+          <span class="badge badge-primary">SC 2 LIVE SIMULATOR</span>
+          <span id="badgeMode" class="badge badge-muted">Inspeksi Pohon-ke-Pohon</span>
+        </div>
+        <h1 class="title">Simulasi 2D Auto-Mapping &amp; Kirim Batch JSON ke Rafael (RD 1)</h1>
+        <p class="sub">Saat Anda tekan <b>Mulai Terbang</b>, semua pohon di kebun dipindai &amp; disimpan dulu secara lokal — lalu begitu <b>seluruh kebun selesai di-scan</b>, seluruh data JSON otomatis dikirim ke server Rafael!</p>
+      </div>
+      <div class="btn-row">
+        <button id="btnPlay" class="btn-play">▶ Mulai Terbang</button>
+        <button id="btnReset">↺ Reset</button>
+        <button id="btnExportGeo">⬇ GeoJSON</button>
+        <button id="btnExportWpl">⬇ .waypoints</button>
+      </div>
+    </div>
+
+    <!-- Live Sync to Rafael Bar -->
+    <div class="sync-bar">
+      <div class="sync-left">
+        <label class="sync-toggle">
+          <input id="chkAutoSend" type="checkbox" checked />
+          <span>Auto-Kirim ke Rafael Setelah Semua Kebun Selesai Di-Scan</span>
+        </label>
+        <input id="rafaelUrl" type="text" value="http://172.20.10.4:8000/" />
+        <button id="btnSendNow" class="btn-primary">📤 Kirim Sekarang</button>
+        <button id="btnTestConn">⚡ Tes 1 Data</button>
+      </div>
+      <div class="btn-row">
+        <span id="syncStatusBadge" class="badge badge-muted">Menunggu scan selesai</span>
+        <span class="mono" style="font-size:12px;">
+          Tersimpan: <b id="bufferedCount" style="color:#38bdf8;">0</b> |
+          Terkirim: <b id="sentOkCount" style="color:#4ade80;">0</b> |
+          Gagal: <b id="sentFailCount" style="color:#f87171;">0</b>
+        </span>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <div class="card" style="display:flex; flex-direction:column; gap:10px;">
+      <div class="controls-grid">
+        <div class="field">
+          <label for="presetSelect">1. Lokasi / Bentuk Kebun Baru</label>
+          <select id="presetSelect">
+            <option value="kampar">Kebun Kampar Riau (Poligon Miring)</option>
+            <option value="trapezoid">Kebun Baru B — Trapesium Miring 34°</option>
+            <option value="lshape">Kebun Baru C — Lahan Bentuk L (Non-Konveks)</option>
+            <option value="random">Kebun Rakyat Acak (Online Auto-Discovery)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="flightModeSelect">2. Mode Alur Terbang Drone</label>
+          <select id="flightModeSelect">
+            <option value="inspection">Inspeksi Pohon-ke-Pohon (Hover Lock 2.0 m)</option>
+            <option value="survey">Survey Cepat Boustrophedon (Atas Kanopi)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>3. Edit Kebun &amp; Titik Home</label>
+          <div class="btn-row">
+            <button id="btnDrawPoly">✏ Gambar Kebun</button>
+            <button id="btnFinishPoly" class="btn-play" style="display:none; padding:7px 10px;">✓ Selesai</button>
+            <button id="btnSetHome">⌂ Pindah Home</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="slider-head"><span>Kecepatan Simulasi</span><b id="speedVal" class="mono">3x</b></div>
+          <input id="speedSlider" type="range" min="1" max="10" value="3" />
+          <div class="slider-head" style="margin-top:4px;"><span>Batas Baterai / Sortie</span><b id="battVal" class="mono">8 mnt</b></div>
+          <input id="battSlider" type="range" min="4" max="20" value="8" />
+        </div>
+      </div>
+
+      <div id="drawHint" class="hint">
+        <span id="drawHintText"></span>
+        <button id="btnCancelTool">Batal</button>
+      </div>
+    </div>
+
+    <!-- Workspace -->
+    <div class="main-grid">
+      <div class="card" style="display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+          <b>Kanvas Simulasi 2D (Meter ENU &rarr; WGS84)</b>
+          <div class="legend">
+            <span><span class="dot" style="background:#64748b;"></span>Belum Dipindai</span>
+            <span><span class="dot" style="background:#16a34a;"></span>Terpetakan &amp; Terkirim</span>
+            <span><span class="dot" style="background:#d97706;"></span>Target Aktif</span>
+          </div>
+        </div>
+        <div class="canvas-box">
+          <canvas id="simCanvas"></canvas>
+        </div>
+        <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12px; color:var(--muted);">
+          <span id="cursorCoord">Arahkan kursor ke peta untuk melihat koordinat WGS84.</span>
+          <span id="autoOrientInfo" class="mono" style="color:var(--fg);">Auto-Orientation: —</span>
+        </div>
+      </div>
+
+      <div class="side">
+        <!-- Telemetry -->
+        <div class="card" style="display:flex; flex-direction:column; gap:10px;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase;">Telemetri Drone Live (SC 2)</span>
+            <span id="hoverBadge" class="badge badge-muted">STANDBY</span>
+          </div>
+          <div>
+            <div style="display:flex; justify-content:space-between; font-size:12px;">
+              <span style="color:var(--muted);">Baterai (<b id="sortieLabel" style="color:var(--fg);">Sortie 1/1</b>)</span>
+              <b id="battPct" class="mono">100%</b>
+            </div>
+            <div class="bar-bg"><div id="battBar" class="bar-fill" style="width:100%;"></div></div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat-box"><div class="stat-label">Jarak Fusi (Kalman)</div><div id="telDist" class="stat-val mono">— m</div></div>
+            <div class="stat-box"><div class="stat-label">Pohon Terpetakan</div><div id="telProgress" class="stat-val mono">0 / 0</div></div>
+            <div class="stat-box"><div class="stat-label">Pohon Aktif</div><div id="telTree" class="stat-val mono" style="font-size:12px;">—</div></div>
+            <div class="stat-box"><div class="stat-label">Cartesian ID</div><div id="telCid" class="stat-val mono">—</div></div>
+          </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="card" style="display:flex; flex-direction:column; gap:8px;">
+          <span style="font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase;">Ringkasan Auto-Mapping</span>
+          <div class="kv-grid">
+            <span class="kv-k">Luas Lahan:</span><span id="statArea" class="kv-v">— ha</span>
+            <span class="kv-k">Sudut Baris Optimal:</span><span id="statAngle" class="kv-v">—°</span>
+            <span class="kv-k">Total Panjang Rute:</span><span id="statRouteLen" class="kv-v">— m</span>
+            <span class="kv-k">Estimasi Durasi:</span><span id="statDuration" class="kv-v">— mnt</span>
+            <span class="kv-k">Kebutuhan Baterai:</span><span id="statSorties" class="kv-v">— Sortie</span>
+            <span class="kv-k">Cek Safety &amp; Geofence:</span><span id="statSafety" class="kv-v" style="color:#4ade80;">PASS</span>
+          </div>
+        </div>
+
+        <!-- Log -->
+        <div class="card" style="display:flex; flex-direction:column; gap:8px; flex:1;">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase;">Log Deteksi &amp; Kirim ke Rafael</span>
+            <span id="logCount" class="mono" style="font-size:11px; color:var(--muted);">0 entri</span>
+          </div>
+          <div id="treeLog" class="log-list">
+            <div style="color:var(--muted); font-family:sans-serif; font-style:italic;">Tekan "Mulai Terbang" — data tiap pohon akan langsung terkirim ke Rafael!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ORIGIN_LAT = 0.60100;
+    const ORIGIN_LON = 101.07450;
+    const M_PER_DEG_LAT = 110574.0;
+    const M_PER_DEG_LON = 111320.0 * Math.cos(ORIGIN_LAT * Math.PI / 180);
+    function enToLatLon(e, n) {
+      return [ORIGIN_LAT + n / M_PER_DEG_LAT, ORIGIN_LON + e / M_PER_DEG_LON];
+    }
+
+    const PRESETS = {
+      kampar:    { name: "KMP-TPG-001", modeDiscovery: false, home: [-10, -8], polygon: [[0,0],[92,5],[98,95],[4,90]] },
+      trapezoid: { name: "JGL-TRP-002", modeDiscovery: false, home: [-12, 10], polygon: [[8,6],[88,60],[54,110],[-4,64]] },
+      lshape:    { name: "RHU-LSH-003", modeDiscovery: false, home: [-10, -8], polygon: [[0,0],[104,0],[104,46],[52,46],[52,102],[0,102]] },
+      random:    { name: "SWD-AUTO-004", modeDiscovery: true, home: [-10, -8], polygon: [[0,0],[86,8],[90,82],[6,86]] }
+    };
+
+    const SECTORS_8 = ["N","NE","E","SE","S","SW","W","NW"];
+    function sectorOf(deg) { return SECTORS_8[Math.floor((((deg % 360) + 360) % 360 + 22.5) % 360 / 45)]; }
+
+    function pointInPolygon(x, y, poly) {
+      let inside = false;
+      for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+        const [xi, yi] = poly[i], [xj, yj] = poly[j];
+        if (((yi > y) !== (yj > y)) && (x < (xj - xi) * (y - yi) / (yj - yi + 1e-12) + xi)) inside = !inside;
+      }
+      return inside;
+    }
+    function distToSegment(px, py, x1, y1, x2, y2) {
+      const dx = x2 - x1, dy = y2 - y1;
+      const t = Math.max(0, Math.min(1, ((px - x1) * dx + (py - y1) * dy) / (dx * dx + dy * dy + 1e-12)));
+      return Math.hypot(px - (x1 + t * dx), py - (y1 + t * dy));
+    }
+    function minEdgeDist(x, y, poly) {
+      let best = Infinity;
+      for (let i = 0; i < poly.length; i++) {
+        const p1 = poly[i], p2 = poly[(i + 1) % poly.length];
+        best = Math.min(best, distToSegment(x, y, p1[0], p1[1], p2[0], p2[1]));
+      }
+      return best;
+    }
+    function polygonAreaM2(poly) {
+      let a = 0;
+      for (let i = 0; i < poly.length; i++) {
+        const [x1, y1] = poly[i], [x2, y2] = poly[(i + 1) % poly.length];
+        a += x1 * y2 - x2 * y1;
+      }
+      return Math.abs(a) / 2;
+    }
+    function convexHull(points) {
+      const pts = points.slice().sort((a, b) => a[0] === b[0] ? a[1] - b[1] : a[0] - b[0]);
+      if (pts.length <= 2) return pts;
+      const cross = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+      const lower = [], upper = [];
+      for (const p of pts) { while (lower.length >= 2 && cross(lower[lower.length-2], lower[lower.length-1], p) <= 0) lower.pop(); lower.push(p); }
+      for (let i = pts.length - 1; i >= 0; i--) { const p = pts[i]; while (upper.length >= 2 && cross(upper[upper.length-2], upper[upper.length-1], p) <= 0) upper.pop(); upper.push(p); }
+      lower.pop(); upper.pop();
+      return lower.concat(upper);
+    }
+    function computeOptimalBearing(poly) {
+      const hull = convexHull(poly);
+      let bestW = Infinity, bestAng = 0;
+      for (let i = 0; i < hull.length; i++) {
+        const p1 = hull[i], p2 = hull[(i + 1) % hull.length];
+        const ang = Math.atan2(p2[1] - p1[1], p2[0] - p1[0]);
+        const vx = -Math.sin(ang), vy = Math.cos(ang);
+        let mn = Infinity, mx = -Infinity;
+        for (const p of hull) { const v = p[0]*vx + p[1]*vy; mn = Math.min(mn, v); mx = Math.max(mx, v); }
+        if (mx - mn < bestW) { bestW = mx - mn; bestAng = ang; }
+      }
+      return { angleRad: bestAng, bearingDeg: ((90 - bestAng * 180 / Math.PI) % 180 + 180) % 180 };
+    }
+
+    function generateTrees(poly, angleRad, plotId, isRandom) {
+      const ux = Math.cos(angleRad), uy = Math.sin(angleRad);
+      const vx = -uy, vy = ux;
+      let minU = Infinity, maxU = -Infinity, minV = Infinity, maxV = -Infinity;
+      for (const p of poly) {
+        const u = p[0]*ux + p[1]*uy, v = p[0]*vx + p[1]*vy;
+        minU = Math.min(minU, u); maxU = Math.max(maxU, u);
+        minV = Math.min(minV, v); maxV = Math.max(maxV, v);
+      }
+      const spacing = 10.5, rowGap = spacing * Math.sin(Math.PI / 3), border = 3.5;
+      const trees = [];
+      let r = 0, seed = 1337;
+      const rand = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+      for (let v = minV + border; v <= maxV - border; v += rowGap) {
+        const offset = (r % 2 === 1) ? 0.5 * spacing : 0;
+        let c = 0;
+        for (let u = minU + border + offset; u <= maxU - border; u += spacing) {
+          let ju = u, jv = v;
+          if (isRandom) { if (rand() < 0.14) continue; ju += (rand()-0.5)*3.8; jv += (rand()-0.5)*3.2; }
+          const x = ju*ux + jv*vx, y = ju*uy + jv*vy;
+          if (pointInPolygon(x, y, poly) && minEdgeDist(x, y, poly) >= 2.5) {
+            c++;
+            const [lat, lon] = enToLatLon(x, y);
+            const bunchZ = +(2.5 + ((r*7 + c*3) % 7) * 0.5).toFixed(1);
+            trees.push({
+              id: isRandom ? `PENDING-${r+1}-${c}` : `${plotId}-R${String(r+1).padStart(2,"0")}-P${String(c).padStart(2,"0")}`,
+              x, y, lat, lon, row: r+1, col: c, u: ju, v: jv, bunchZ,
+              known: !isRandom, scanned: false, cartesianId: null, mappedOrder: null
+            });
+          }
+        }
+        if (c > 0) r++;
+      }
+      return trees;
+    }
+
+    function buildFlightPlan(poly, trees, home, angleRad, flightMode, batteryMin) {
+      const ux = Math.cos(angleRad), uy = Math.sin(angleRad);
+      const vx = -uy, vy = ux;
+      const standoff = 2.1, cruiseSpeed = 3.2;
+      const hoverSec = flightMode === "inspection" ? 2.5 : 0.0;
+      const usableSec = batteryMin * 60 * 0.80;
+      const rawWaypoints = [];
+
+      if (flightMode === "inspection") {
+        const rowMap = new Map();
+        for (const t of trees) {
+          const bin = Math.round(t.v / 9.0);
+          if (!rowMap.has(bin)) rowMap.set(bin, []);
+          rowMap.get(bin).push(t);
+        }
+        Array.from(rowMap.keys()).sort((a,b) => a - b).forEach((bin, idx) => {
+          const rowTrees = rowMap.get(bin).slice().sort((a,b) => idx % 2 === 0 ? a.u - b.u : b.u - a.u);
+          for (const t of rowTrees) {
+            const c1 = [t.x - vx*standoff, t.y - vy*standoff];
+            const c2 = [t.x + vx*standoff, t.y + vy*standoff];
+            const chosen = pointInPolygon(c1[0], c1[1], poly) ? c1 : c2;
+            rawWaypoints.push({ x: chosen[0], y: chosen[1], alt: t.bunchZ, type: "INSPECT", tree: t, yawRad: Math.atan2(t.y - chosen[1], t.x - chosen[0]), holdSec: hoverSec });
+          }
+        });
+      } else {
+        let minU = Infinity, maxU = -Infinity, minV = Infinity, maxV = -Infinity;
+        for (const p of poly) { const u = p[0]*ux+p[1]*uy, v = p[0]*vx+p[1]*vy; minU=Math.min(minU,u); maxU=Math.max(maxU,u); minV=Math.min(minV,v); maxV=Math.max(maxV,v); }
+        let pass = 0;
+        for (let v = minV + 5; v <= maxV - 4; v += 16.0) {
+          const segs = []; let inSeg = false, s0 = null, last = null;
+          for (let u = minU; u <= maxU; u += 1.5) {
+            const x = u*ux + v*vx, y = u*uy + v*vy;
+            if (pointInPolygon(x, y, poly)) { if (!inSeg) { inSeg = true; s0 = [x,y]; } last = [x,y]; }
+            else if (inSeg) { segs.push([s0, last]); inSeg = false; }
+          }
+          if (inSeg && last) segs.push([s0, last]);
+          if (pass % 2 === 1) { segs.reverse(); segs.forEach(s => s.reverse()); }
+          for (const [pA, pB] of segs) {
+            const yaw = Math.atan2(pB[1]-pA[1], pB[0]-pA[0]);
+            rawWaypoints.push({ x:pA[0], y:pA[1], alt:20, type:"SURVEY", tree:null, yawRad:yaw, holdSec:0 });
+            rawWaypoints.push({ x:pB[0], y:pB[1], alt:20, type:"SURVEY", tree:null, yawRad:yaw, holdSec:0 });
+          }
+          pass++;
+        }
+      }
+
+      const sorties = [];
+      let cur = [{ x: home[0], y: home[1], alt: flightMode === "survey" ? 20 : 4, type: "HOME", tree: null, yawRad: 0, holdSec: 0 }];
+      let elapsed = 0, totalDist = 0, totalTime = 0;
+      for (const wp of rawWaypoints) {
+        const prev = cur[cur.length - 1];
+        const segD = Math.hypot(wp.x - prev.x, wp.y - prev.y);
+        const segT = segD / cruiseSpeed + wp.holdSec;
+        const rtlT = Math.hypot(wp.x - home[0], wp.y - home[1]) / cruiseSpeed;
+        if (cur.length > 1 && elapsed + segT + rtlT > usableSec) {
+          const bd = Math.hypot(prev.x - home[0], prev.y - home[1]);
+          totalDist += bd; totalTime += bd / cruiseSpeed;
+          cur.push({ x: home[0], y: home[1], alt: 4, type: "RTL", tree: null, yawRad: Math.atan2(home[1]-prev.y, home[0]-prev.x), holdSec: 0 });
+          sorties.push(cur);
+          cur = [{ x: home[0], y: home[1], alt: flightMode === "survey" ? 20 : 4, type: "HOME", tree: null, yawRad: 0, holdSec: 0 }];
+          elapsed = 0;
+          const sd = Math.hypot(wp.x - home[0], wp.y - home[1]);
+          totalDist += sd; totalTime += sd / cruiseSpeed + wp.holdSec; elapsed += sd / cruiseSpeed + wp.holdSec;
+          cur.push(wp);
+        } else {
+          totalDist += segD; totalTime += segT; elapsed += segT; cur.push(wp);
+        }
+      }
+      if (cur.length > 1) {
+        const prev = cur[cur.length - 1];
+        const bd = Math.hypot(prev.x - home[0], prev.y - home[1]);
+        totalDist += bd; totalTime += bd / cruiseSpeed;
+        cur.push({ x: home[0], y: home[1], alt: 4, type: "RTL", tree: null, yawRad: Math.atan2(home[1]-prev.y, home[0]-prev.x), holdSec: 0 });
+        sorties.push(cur);
+      }
+      let minClear = Infinity;
+      for (const s of sorties) for (const wp of s) if (wp.type === "INSPECT") for (const t of trees) minClear = Math.min(minClear, Math.hypot(wp.x-t.x, wp.y-t.y));
+      return { sorties, totalDist, totalTime, minClearance: isFinite(minClear) ? minClear : 20.0 };
+    }
+
+    // =========================================================================
+    // LIVE RELAY PENGIRIMAN JSON KE RAFAEL (MELALUI SERVER LOKAL ANTI-CORS)
+    // =========================================================================
+    const syncStats = { ok: 0, fail: 0 };
+
+    function buildSC2Payload(tree, droneX, droneY, thetaDeg, sector, distM) {
+      const [bLat, bLon] = enToLatLon(tree.x + 0.8 * Math.sin(thetaDeg * Math.PI / 180),
+                                      tree.y + 0.8 * Math.cos(thetaDeg * Math.PI / 180));
+      const [dLat, dLon] = enToLatLon(droneX, droneY);
+      const headingDeg = ((thetaDeg + 180) % 360);
+      return {
+        timestamp: +(Date.now() / 1000).toFixed(2),
+        hover_state: "HOVER_LOCK",
+        tree_id: tree.id,
+        cartesian_id: tree.cartesianId,
+        latitude: +tree.lat.toFixed(7),
+        longitude: +tree.lon.toFixed(7),
+        ranging: {
+          distance_m: +distM.toFixed(3),
+          sigma_m: 0.048,
+          raw_fused_m: +distM.toFixed(3),
+          tof_m: +(distM - 0.01).toFixed(3),
+          visual_m: +(distM + 0.03).toFixed(3),
+          source: "FUSED",
+          tof_weight: 0.72
+        },
+        spatial: {
+          tree_id: tree.id,
+          tree_lat: +tree.lat.toFixed(7),
+          tree_lon: +tree.lon.toFixed(7),
+          latitude: +tree.lat.toFixed(7),
+          longitude: +tree.lon.toFixed(7),
+          tree_match_dist_m: 0.35,
+          bunch_lat: +bLat.toFixed(7),
+          bunch_lon: +bLon.toFixed(7),
+          bunch_height_m: tree.bunchZ,
+          theta_deg: +thetaDeg.toFixed(1),
+          radius_m: 0.8,
+          sector: sector,
+          cartesian_id: tree.cartesianId
+        },
+        telemetry: {
+          lat: +dLat.toFixed(7),
+          lon: +dLon.toFixed(7),
+          alt_agl_m: tree.bunchZ,
+          heading_deg: +headingDeg.toFixed(1),
+          gps_fix: 3
+        }
+      };
+    }
+
+    async function sendOneToRafael(payload, statusSpanEl) {
+      const targetUrl = document.getElementById("rafaelUrl").value.trim();
+      const resp = await fetch("/api/relay-rafael", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ target_url: targetUrl, payload })
+      });
+      const data = await resp.json();
+      if (data.ok) {
+        syncStats.ok++;
+        document.getElementById("sentOkCount").textContent = syncStats.ok;
+        const tid = data.rafael_response && data.rafael_response.telemetry_id ? `#${data.rafael_response.telemetry_id}` : "OK";
+        if (statusSpanEl) { statusSpanEl.textContent = `✓ RD1 ${tid}`; statusSpanEl.style.color = "#4ade80"; }
+        return true;
+      } else {
+        syncStats.fail++;
+        document.getElementById("sentFailCount").textContent = syncStats.fail;
+        if (statusSpanEl) { statusSpanEl.textContent = "✗ Gagal"; statusSpanEl.style.color = "#f87171"; }
+        return false;
+      }
+    }
+
+    async function sendAllBufferedToRafael() {
+      const items = state.scannedQueue.filter(it => !it.sent);
+      const badge = document.getElementById("syncStatusBadge");
+      if (!items.length) {
+        badge.className = "badge badge-muted";
+        badge.textContent = "Belum ada data baru";
+        return;
+      }
+      badge.className = "badge badge-warning";
+      let okNow = 0;
+      for (let i = 0; i < items.length; i++) {
+        badge.textContent = `Mengirim ${i + 1}/${items.length}...`;
+        items[i].statusEl.textContent = "mengirim...";
+        items[i].statusEl.style.color = "#fbbf24";
+        try {
+          const ok = await sendOneToRafael(items[i].payload, items[i].statusEl);
+          if (ok) { items[i].sent = true; okNow++; }
+        } catch (e) {
+          syncStats.fail++;
+          document.getElementById("sentFailCount").textContent = syncStats.fail;
+          items[i].statusEl.textContent = "✗ Err";
+          items[i].statusEl.style.color = "#f87171";
+        }
+      }
+      if (okNow === items.length) {
+        badge.className = "badge badge-success";
+        badge.textContent = `✓ ${okNow} Pohon Terkirim!`;
+      } else {
+        badge.className = "badge badge-error";
+        badge.textContent = `Terkirim ${okNow}/${items.length}`;
+      }
+    }
+
+    // =========================================================================
+    // STATE & RENDERER 2D
+    // =========================================================================
+    const canvas = document.getElementById("simCanvas");
+    const ctx = canvas.getContext("2d");
+    const state = {
+      plotId: "KMP-TPG-001", polygon: [], home: [-10, -8], trees: [],
+      isDiscoveryMode: false, flightMode: "inspection",
+      orientation: { angleRad: 0, bearingDeg: 0 },
+      plan: { sorties: [], totalDist: 0, totalTime: 0, minClearance: 2.0 },
+      batteryMin: 8, speed: 3,
+      running: false, sortieIdx: 0, wpIdx: 0,
+      drone: { x: 0, y: 0, yawRad: 0, status: "STANDBY", battery: 100, distToTarget: null, activeTree: null },
+      holdTimer: 0, mappedCount: 0, discoveredCounter: 0, trail: [], scannedQueue: [],
+      tool: null, draftPoly: [], view: { scale: 4, cxM: 0, cyM: 0, wPx: 600, hPx: 500 }
+    };
+
+    function fitViewport() {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.max(300, Math.round(rect.width * dpr));
+      canvas.height = Math.max(300, Math.round(rect.height * dpr));
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const pts = state.polygon.concat([state.home], state.draftPoly);
+      if (!pts.length) return;
+      let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+      for (const [x, y] of pts) { minX = Math.min(minX, x); maxX = Math.max(maxX, x); minY = Math.min(minY, y); maxY = Math.max(maxY, y); }
+      const pad = 16;
+      const scale = Math.min(rect.width / Math.max(40, (maxX - minX) + pad*2), rect.height / Math.max(40, (maxY - minY) + pad*2));
+      state.view = { scale, cxM: (minX + maxX)/2, cyM: (minY + maxY)/2, wPx: rect.width, hPx: rect.height };
+    }
+    function worldToScreen(x, y) { const v = state.view; return [v.wPx/2 + (x - v.cxM)*v.scale, v.hPx/2 - (y - v.cyM)*v.scale]; }
+    function screenToWorld(sx, sy) { const v = state.view; return [v.cxM + (sx - v.wPx/2)/v.scale, v.cyM - (sy - v.hPx/2)/v.scale]; }
+
+    function rebuildMission() {
+      state.orientation = computeOptimalBearing(state.polygon);
+      state.trees = generateTrees(state.polygon, state.orientation.angleRad, state.plotId, state.isDiscoveryMode);
+      state.plan = buildFlightPlan(state.polygon, state.trees, state.home, state.orientation.angleRad, state.flightMode, state.batteryMin);
+      resetSimulation(false);
+      updateSummaryUI();
+      fitViewport();
+      draw();
+    }
+
+    function resetSimulation(keepRunning = false) {
+      state.running = keepRunning;
+      state.sortieIdx = 0; state.wpIdx = 0; state.holdTimer = 0;
+      state.mappedCount = 0; state.discoveredCounter = 0; state.trail = []; state.scannedQueue = [];
+      document.getElementById("bufferedCount").textContent = "0";
+      document.getElementById("syncStatusBadge").className = "badge badge-muted";
+      document.getElementById("syncStatusBadge").textContent = "Menunggu scan selesai";
+      for (const t of state.trees) { t.scanned = false; t.cartesianId = null; t.mappedOrder = null; if (state.isDiscoveryMode) t.known = false; }
+      state.drone = { x: state.home[0], y: state.home[1], yawRad: 0, status: "STANDBY", battery: 100, distToTarget: null, activeTree: null };
+      document.getElementById("btnPlay").textContent = state.running ? "⏸ Jeda" : "▶ Mulai Terbang";
+      document.getElementById("treeLog").innerHTML = `<div style="color:var(--muted); font-family:sans-serif; font-style:italic;">Siap terbang (${state.trees.length} pohon). Klik "Mulai Terbang" untuk kirim live ke Rafael.</div>`;
+      document.getElementById("logCount").textContent = "0 entri";
+      updateTelemetryUI();
+    }
+
+    function updateSummaryUI() {
+      document.getElementById("statArea").textContent = `${(polygonAreaM2(state.polygon)/10000).toFixed(2)} ha`;
+      document.getElementById("statAngle").textContent = `${state.orientation.bearingDeg.toFixed(1)}°`;
+      document.getElementById("statRouteLen").textContent = `${Math.round(state.plan.totalDist)} m`;
+      document.getElementById("statDuration").textContent = `${(state.plan.totalTime/60).toFixed(1)} mnt`;
+      document.getElementById("statSorties").textContent = `${state.plan.sorties.length} Sortie`;
+      document.getElementById("statSafety").textContent = state.plan.minClearance >= 1.5 ? `PASS (${state.plan.minClearance.toFixed(1)} m)` : `WARN (${state.plan.minClearance.toFixed(1)} m)`;
+      document.getElementById("autoOrientInfo").textContent = `Auto-Orientation: ${state.orientation.bearingDeg.toFixed(1)}° | ${state.trees.length} pohon | ${state.plan.sorties.length} sortie`;
+      document.getElementById("badgeMode").textContent = state.flightMode === "inspection" ? "Inspeksi Pohon-ke-Pohon" : "Survey Boustrophedon";
+    }
+
+    function updateTelemetryUI() {
+      const d = state.drone;
+      const b = document.getElementById("hoverBadge");
+      b.textContent = d.status;
+      b.className = "badge " + (d.status === "HOVER_LOCK" ? "badge-success" : d.status === "RTL" ? "badge-warning" : d.status === "SELESAI" ? "badge-primary" : "badge-muted");
+      const ns = Math.max(1, state.plan.sorties.length);
+      document.getElementById("sortieLabel").textContent = `Sortie ${Math.min(state.sortieIdx+1, ns)}/${ns}`;
+      const bp = Math.max(0, Math.round(d.battery));
+      document.getElementById("battPct").textContent = `${bp}%`;
+      const bar = document.getElementById("battBar");
+      bar.style.width = `${bp}%`;
+      bar.style.background = bp > 35 ? "var(--success)" : bp > 20 ? "var(--warning)" : "var(--error)";
+      document.getElementById("telDist").textContent = d.distToTarget !== null ? `${d.distToTarget.toFixed(2)} m` : "— m";
+      document.getElementById("telProgress").textContent = `${state.mappedCount} / ${state.trees.length}`;
+      document.getElementById("telTree").textContent = d.activeTree ? d.activeTree.id : "—";
+      document.getElementById("telCid").textContent = (d.activeTree && d.activeTree.cartesianId) ? d.activeTree.cartesianId : "—";
+    }
+
+    function registerTreeScan(tree, droneX, droneY) {
+      if (tree.scanned) return;
+      tree.scanned = true; tree.known = true;
+      state.mappedCount++; tree.mappedOrder = state.mappedCount;
+      if (state.isDiscoveryMode) {
+        state.discoveredCounter++;
+        tree.id = `${state.plotId}-AUTO-${String(state.discoveredCounter).padStart(3, "0")}`;
+      }
+      const dx = droneX - tree.x, dy = droneY - tree.y;
+      const distM = Math.max(1.5, Math.min(2.5, Math.hypot(dx, dy)));
+      const thetaDeg = ((90 - Math.atan2(dy, dx) * 180 / Math.PI) % 360 + 360) % 360;
+      const sector = sectorOf(thetaDeg);
+      tree.cartesianId = `${sector}-Z${tree.bunchZ.toFixed(1)}`;
+
+      const log = document.getElementById("treeLog");
+      if (state.mappedCount === 1) log.innerHTML = "";
+      const row = document.createElement("div");
+      row.className = "log-item";
+      const statusSpan = document.createElement("span");
+      statusSpan.textContent = "Tersimpan";
+      statusSpan.style.color = "#38bdf8";
+      row.innerHTML = `<span style="color:#4ade80; font-weight:700;">#${state.mappedCount} ${tree.id} <span style="color:#94a3b8;">(${tree.cartesianId})</span></span>`;
+      row.appendChild(statusSpan);
+      log.prepend(row);
+      document.getElementById("logCount").textContent = `${state.mappedCount} entri`;
+
+      // SIMPAN DULU KE BUFFER LOKAL (akan dikirim otomatis saat seluruh kebun selesai di-scan!)
+      const payload = buildSC2Payload(tree, droneX, droneY, thetaDeg, sector, distM);
+      state.scannedQueue.push({ payload, statusEl: statusSpan, sent: false });
+      document.getElementById("bufferedCount").textContent = state.scannedQueue.length;
+    }
+
+    let lastTs = 0;
+    function stepSimulation(dtReal) {
+      if (!state.running) return;
+      const sorties = state.plan.sorties;
+      if (state.sortieIdx >= sorties.length) { state.running = false; state.drone.status = "SELESAI"; document.getElementById("btnPlay").textContent = "▶ Mulai Ulang"; updateTelemetryUI(); return; }
+      const dt = Math.min(0.05, dtReal) * state.speed * 2.2;
+      const curSortie = sorties[state.sortieIdx];
+      const targetWp = curSortie[state.wpIdx];
+      const d = state.drone;
+      d.battery = Math.max(12, d.battery - (100 / (state.batteryMin * 60)) * dt);
+      const dx = targetWp.x - d.x, dy = targetWp.y - d.y, dist = Math.hypot(dx, dy);
+      const speedMps = state.flightMode === "survey" ? 6.5 : 4.2;
+
+      if (dist > 0.35) {
+        const step = Math.min(dist, speedMps * dt);
+        d.x += (dx / dist) * step; d.y += (dy / dist) * step;
+        d.yawRad = Math.atan2(dy, dx);
+        d.status = targetWp.type === "RTL" ? "RTL" : (state.flightMode === "survey" ? "SURVEY" : "TRANSIT");
+        d.activeTree = targetWp.tree;
+        d.distToTarget = targetWp.tree ? Math.hypot(targetWp.tree.x - d.x, targetWp.tree.y - d.y) : null;
+        if (state.flightMode === "survey") {
+          for (const t of state.trees) if (!t.scanned && Math.hypot(t.x - d.x, t.y - d.y) <= 9.0) { registerTreeScan(t, d.x, d.y); d.activeTree = t; }
+        }
+        state.trail.push([d.x, d.y]); if (state.trail.length > 900) state.trail.shift();
+      } else {
+        d.x = targetWp.x; d.y = targetWp.y;
+        if (targetWp.type === "INSPECT" && targetWp.tree) {
+          d.yawRad = targetWp.yawRad; d.activeTree = targetWp.tree;
+          d.distToTarget = Math.hypot(targetWp.tree.x - d.x, targetWp.tree.y - d.y);
+          d.status = "HOVER_LOCK";
+          state.holdTimer += dt;
+          if (state.holdTimer >= 1.0) registerTreeScan(targetWp.tree, d.x, d.y);
+          if (state.holdTimer >= 2.2) { state.holdTimer = 0; state.wpIdx++; }
+        } else { state.wpIdx++; }
+        if (state.wpIdx >= curSortie.length) {
+          state.sortieIdx++; state.wpIdx = 0; state.holdTimer = 0;
+          if (state.sortieIdx < sorties.length) { d.battery = 100; state.trail = []; }
+          else {
+            state.running = false; d.status = "SELESAI"; document.getElementById("btnPlay").textContent = "▶ Mulai Ulang";
+            if (document.getElementById("chkAutoSend").checked) sendAllBufferedToRafael();
+          }
+        }
+      }
+      updateTelemetryUI();
+    }
+
+    function draw() {
+      const { wPx, hPx, scale } = state.view;
+      if (!wPx) return;
+      ctx.fillStyle = "#0b1220";
+      ctx.fillRect(0, 0, wPx, hPx);
+
+      const [wx0, wy0] = screenToWorld(0, hPx), [wx1, wy1] = screenToWorld(wPx, 0);
+      ctx.strokeStyle = "rgba(248,250,252,0.06)"; ctx.lineWidth = 1;
+      for (let gx = Math.floor(wx0/10)*10; gx <= wx1; gx += 10) { const [sx] = worldToScreen(gx, 0); ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, hPx); ctx.stroke(); }
+      for (let gy = Math.floor(wy0/10)*10; gy <= wy1; gy += 10) { const [, sy] = worldToScreen(0, gy); ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(wPx, sy); ctx.stroke(); }
+
+      if (state.polygon.length >= 3) {
+        ctx.beginPath();
+        state.polygon.forEach(([x,y], i) => { const [sx, sy] = worldToScreen(x,y); if (i===0) ctx.moveTo(sx,sy); else ctx.lineTo(sx,sy); });
+        ctx.closePath();
+        ctx.fillStyle = "rgba(34,197,94,0.10)"; ctx.fill();
+        ctx.strokeStyle = "#16a34a"; ctx.lineWidth = 2.2; ctx.stroke();
+      }
+
+      const sCols = ["#38bdf8","#c084fc","#fb923c","#2dd4bf","#f472b6"];
+      state.plan.sorties.forEach((sortie, sIdx) => {
+        ctx.save(); ctx.beginPath();
+        sortie.forEach((wp, i) => { const [sx, sy] = worldToScreen(wp.x, wp.y); if (i===0) ctx.moveTo(sx,sy); else ctx.lineTo(sx,sy); });
+        ctx.strokeStyle = sCols[sIdx % sCols.length];
+        ctx.lineWidth = sIdx === state.sortieIdx ? 2.0 : 1.3;
+        ctx.setLineDash(sIdx === state.sortieIdx ? [6,4] : [3,5]);
+        ctx.globalAlpha = sIdx === state.sortieIdx ? 0.85 : 0.4;
+        ctx.stroke(); ctx.restore();
+      });
+
+      if (state.trail.length > 1) {
+        ctx.beginPath();
+        state.trail.forEach(([x,y], i) => { const [sx, sy] = worldToScreen(x,y); if (i===0) ctx.moveTo(sx,sy); else ctx.lineTo(sx,sy); });
+        ctx.strokeStyle = "#38bdf8"; ctx.lineWidth = 2.6; ctx.stroke();
+      }
+
+      const treeR = Math.max(4.5, Math.min(9, 1.35 * scale));
+      for (const t of state.trees) {
+        const [sx, sy] = worldToScreen(t.x, t.y);
+        const isActive = state.drone.activeTree === t;
+        ctx.beginPath(); ctx.arc(sx, sy, Math.max(treeR+3, 2.2*scale), 0, Math.PI*2);
+        ctx.fillStyle = t.scanned ? "rgba(22,163,74,0.24)" : isActive ? "rgba(217,119,6,0.28)" : t.known ? "rgba(148,163,184,0.14)" : "rgba(148,163,184,0.06)";
+        ctx.strokeStyle = t.scanned ? "#22c55e" : isActive ? "#f59e0b" : t.known ? "#64748b" : "rgba(148,163,184,0.35)";
+        ctx.lineWidth = isActive ? 2 : 1; ctx.fill(); ctx.stroke();
+
+        ctx.beginPath(); ctx.arc(sx, sy, treeR*0.55, 0, Math.PI*2);
+        ctx.fillStyle = t.scanned ? "#22c55e" : isActive ? "#f59e0b" : t.known ? "#94a3b8" : "rgba(148,163,184,0.4)";
+        ctx.fill();
+        if (t.scanned && scale >= 2.8) { ctx.font = "bold 10px sans-serif"; ctx.fillStyle = "#f8fafc"; ctx.textAlign = "center"; ctx.fillText(String(t.mappedOrder), sx, sy - treeR - 3); }
+      }
+
+      const [hx, hy] = worldToScreen(state.home[0], state.home[1]);
+      ctx.beginPath(); ctx.arc(hx, hy, 10, 0, Math.PI*2); ctx.fillStyle = "#d97706"; ctx.fill();
+      ctx.strokeStyle = "#fff"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.font = "bold 12px sans-serif"; ctx.fillStyle = "#fff"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("H", hx, hy + 0.5);
+
+      if (state.tool === "drawPoly" && state.draftPoly.length > 0) {
+        ctx.beginPath();
+        state.draftPoly.forEach(([x,y], i) => { const [sx, sy] = worldToScreen(x,y); if (i===0) ctx.moveTo(sx,sy); else ctx.lineTo(sx,sy); });
+        ctx.strokeStyle = "#f59e0b"; ctx.lineWidth = 2.5; ctx.setLineDash([5,4]); ctx.stroke(); ctx.setLineDash([]);
+        state.draftPoly.forEach(([x,y], i) => { const [sx, sy] = worldToScreen(x,y); ctx.beginPath(); ctx.arc(sx, sy, 5, 0, Math.PI*2); ctx.fillStyle = i===0 ? "#22c55e" : "#f59e0b"; ctx.fill(); });
+      }
+
+      const d = state.drone, [dxPx, dyPx] = worldToScreen(d.x, d.y), cyaw = -d.yawRad;
+      const fovLen = (state.flightMode === "survey" ? 9.0 : 4.2) * scale;
+      ctx.beginPath(); ctx.moveTo(dxPx, dyPx); ctx.arc(dxPx, dyPx, fovLen, cyaw - 31*Math.PI/180, cyaw + 31*Math.PI/180); ctx.closePath();
+      ctx.fillStyle = d.status === "HOVER_LOCK" ? "rgba(34,197,94,0.32)" : "rgba(56,189,248,0.22)"; ctx.fill();
+      if (d.activeTree && d.status === "HOVER_LOCK") {
+        const [tx, ty] = worldToScreen(d.activeTree.x, d.activeTree.y);
+        ctx.beginPath(); ctx.moveTo(dxPx, dyPx); ctx.lineTo(tx, ty); ctx.strokeStyle = "#ef4444"; ctx.lineWidth = 2.3; ctx.stroke();
+      }
+      ctx.save(); ctx.translate(dxPx, dyPx); ctx.rotate(cyaw);
+      ctx.strokeStyle = "#f8fafc"; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-7,-7); ctx.lineTo(7,7); ctx.moveTo(-7,7); ctx.lineTo(7,-7); ctx.stroke();
+      [[-7,-7],[7,-7],[-7,7],[7,7]].forEach(([rx,ry]) => { ctx.beginPath(); ctx.arc(rx, ry, 3.2, 0, Math.PI*2); ctx.fillStyle = "#38bdf8"; ctx.fill(); });
+      ctx.beginPath(); ctx.moveTo(11,0); ctx.lineTo(4,-4); ctx.lineTo(4,4); ctx.closePath(); ctx.fillStyle = "#ef4444"; ctx.fill();
+      ctx.restore();
+
+      ctx.fillStyle = "#f8fafc"; ctx.fillRect(14, hPx - 20, 20 * scale, 3);
+      ctx.font = "12px monospace"; ctx.textAlign = "left"; ctx.textBaseline = "bottom"; ctx.fillText("20 m", 14, hPx - 24);
+    }
+
+    function animate(ts) { if (!lastTs) lastTs = ts; const dt = (ts - lastTs)/1000; lastTs = ts; stepSimulation(dt); draw(); requestAnimationFrame(animate); }
+
+    function downloadText(name, txt, mime) {
+      const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([txt], {type:mime})); a.download = name; a.click();
+    }
+    function exportGeoJSON() {
+      const features = [{
+        type: "Feature",
+        properties: { plot_id: state.plotId, area_ha: +(polygonAreaM2(state.polygon)/10000).toFixed(3), optimal_bearing_deg: +state.orientation.bearingDeg.toFixed(1) },
+        geometry: { type: "Polygon", coordinates: [state.polygon.concat([state.polygon[0]]).map(([x,y]) => { const [la,lo]=enToLatLon(x,y); return [+lo.toFixed(7), +la.toFixed(7)]; })] }
+      }];
+      for (const t of state.trees) features.push({ type:"Feature", properties:{tree_id:t.id, row:t.row, col:t.col, scanned:t.scanned, cartesian_id:t.cartesianId}, geometry:{type:"Point", coordinates:[+t.lon.toFixed(7), +t.lat.toFixed(7)]} });
+      state.plan.sorties.forEach((s, i) => features.push({ type:"Feature", properties:{type:"flight_path", sortie:i+1}, geometry:{type:"LineString", coordinates:s.map(wp=>{const[la,lo]=enToLatLon(wp.x,wp.y); return[+lo.toFixed(7),+la.toFixed(7)];})} }));
+      downloadText(`${state.plotId}_mapped.geojson`, JSON.stringify({type:"FeatureCollection", features}, null, 2), "application/geo+json");
+    }
+    function exportWaypoints() {
+      const lines = ["QGC WPL 110"]; let seq = 0; const [hLat, hLon] = enToLatLon(state.home[0], state.home[1]);
+      lines.push(`${seq++}\t1\t0\t16\t0\t0\t0\t0\t${hLat.toFixed(7)}\t${hLon.toFixed(7)}\t0.00\t1`);
+      state.plan.sorties.forEach(s => s.forEach(wp => {
+        const [lat, lon] = enToLatLon(wp.x, wp.y);
+        if (wp.type === "HOME") lines.push(`${seq++}\t0\t3\t22\t0\t0\t0\t0\t${lat.toFixed(7)}\t${lon.toFixed(7)}\t${wp.alt.toFixed(2)}\t1`);
+        else if (wp.type === "RTL") lines.push(`${seq++}\t0\t3\t20\t0\t0\t0\t0\t0\t0\t0\t1`);
+        else { const yaw = ((90 - wp.yawRad*180/Math.PI)%360+360)%360; lines.push(`${seq++}\t0\t3\t16\t${wp.holdSec.toFixed(1)}\t0.5\t0\t${yaw.toFixed(1)}\t${lat.toFixed(7)}\t${lon.toFixed(7)}\t${wp.alt.toFixed(2)}\t1`); }
+      }));
+      downloadText(`${state.plotId}_mission.waypoints`, lines.join("\n"), "text/plain");
+    }
+
+    function cancelTool() { state.tool = null; state.draftPoly = []; document.getElementById("drawHint").classList.remove("show"); document.getElementById("btnFinishPoly").style.display = "none"; draw(); }
+    function loadPreset(k) { const p = PRESETS[k]; state.plotId = p.name; state.polygon = p.polygon.map(x=>x.slice()); state.home = p.home.slice(); state.isDiscoveryMode = p.modeDiscovery; cancelTool(); rebuildMission(); }
+
+    document.getElementById("presetSelect").addEventListener("change", e => loadPreset(e.target.value));
+    document.getElementById("flightModeSelect").addEventListener("change", e => { state.flightMode = e.target.value; rebuildMission(); });
+    document.getElementById("speedSlider").addEventListener("input", e => { state.speed = +e.target.value; document.getElementById("speedVal").textContent = `${state.speed}x`; });
+    document.getElementById("battSlider").addEventListener("input", e => { state.batteryMin = +e.target.value; document.getElementById("battVal").textContent = `${state.batteryMin} mnt`; rebuildMission(); });
+    document.getElementById("btnPlay").addEventListener("click", () => {
+      if (state.drone.status === "SELESAI") { resetSimulation(true); return; }
+      state.running = !state.running;
+      document.getElementById("btnPlay").textContent = state.running ? "⏸ Jeda" : "▶ Lanjut Terbang";
+    });
+    document.getElementById("btnReset").addEventListener("click", () => resetSimulation(false));
+    document.getElementById("btnExportGeo").addEventListener("click", exportGeoJSON);
+    document.getElementById("btnExportWpl").addEventListener("click", exportWaypoints);
+    document.getElementById("btnSendNow").addEventListener("click", () => sendAllBufferedToRafael());
+    document.getElementById("btnTestConn").addEventListener("click", async () => {
+      if (!state.trees.length) return;
+      const t = state.trees[0];
+      const payload = buildSC2Payload({...t, cartesianId: "NE-Z3.5"}, t.x, t.y - 2.0, 45.0, "NE", 2.0);
+      const badge = document.getElementById("syncStatusBadge");
+      try {
+        const ok = await sendOneToRafael(payload, null);
+        badge.className = ok ? "badge badge-success" : "badge badge-error";
+        badge.textContent = ok ? "✓ Tes 1 Data OK" : "✗ Tes Gagal";
+      } catch (e) {
+        badge.className = "badge badge-error";
+        badge.textContent = "✗ Server Lokal OFF";
+      }
+    });
+    document.getElementById("btnDrawPoly").addEventListener("click", () => {
+      state.running = false; state.tool = "drawPoly"; state.draftPoly = [];
+      document.getElementById("drawHint").classList.add("show");
+      document.getElementById("drawHintText").textContent = "Klik minimal 3 titik di kanvas untuk poligon kebun baru, lalu tekan '✓ Selesai'.";
+      document.getElementById("btnFinishPoly").style.display = "inline-block"; draw();
+    });
+    document.getElementById("btnFinishPoly").addEventListener("click", () => {
+      if (state.draftPoly.length < 3) return;
+      state.plotId = "CUSTOM-NEW-01"; state.polygon = state.draftPoly.slice(); state.isDiscoveryMode = false; cancelTool(); rebuildMission();
+    });
+    document.getElementById("btnSetHome").addEventListener("click", () => {
+      state.running = false; state.tool = "setHome";
+      document.getElementById("drawHint").classList.add("show");
+      document.getElementById("drawHintText").textContent = "Klik lokasi mana saja di kanvas untuk memindahkan titik Home (H).";
+    });
+    document.getElementById("btnCancelTool").addEventListener("click", cancelTool);
+    canvas.addEventListener("click", e => {
+      const r = canvas.getBoundingClientRect(); const [wx, wy] = screenToWorld(e.clientX - r.left, e.clientY - r.top);
+      if (state.tool === "drawPoly") { state.draftPoly.push([wx, wy]); draw(); }
+      else if (state.tool === "setHome") { state.home = [wx, wy]; cancelTool(); rebuildMission(); }
+    });
+    canvas.addEventListener("mousemove", e => {
+      const r = canvas.getBoundingClientRect(); const [wx, wy] = screenToWorld(e.clientX - r.left, e.clientY - r.top);
+      const [la, lo] = enToLatLon(wx, wy);
+      document.getElementById("cursorCoord").textContent = `Kursor: E=${wx.toFixed(1)}m, N=${wy.toFixed(1)}m | WGS84: ${la.toFixed(6)}°, ${lo.toFixed(6)}°`;
+    });
+    window.addEventListener("resize", () => { fitViewport(); draw(); });
+
+    loadPreset("kampar");
+    requestAnimationFrame(animate);
+  </script>
+</body>
+</html>

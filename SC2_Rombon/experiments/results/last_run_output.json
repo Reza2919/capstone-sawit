@@ -1,0 +1,4006 @@
+[
+  {
+    "timestamp": 0.0,
+    "bbox": {
+      "x1": 748.8858627873419,
+      "y1": 530.1330713944537,
+      "x2": 892.4013109648712,
+      "y2": 707.7490475967776,
+      "confidence": 0.908947825522242,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.8010269238856225,
+      "sigma_m": 0.5740285878911137,
+      "raw_fused_m": 3.8010269238856225,
+      "tof_m": null,
+      "visual_m": 3.8010269238856225,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.601036529122867,
+      "bunch_lon": 101.07454655773766,
+      "bunch_height_m": 3.2131420888465327,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.257588967342835,
+      "theta_deg": 46.97019674111658,
+      "radius_m": 0.8,
+      "x_m": 0.5847990808156863,
+      "y_m": 0.5459029539003507,
+      "z_m": 3.2131420888465327,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.3452742,
+      "lat": 0.6010606045511521,
+      "lon": 101.07457217482886,
+      "alt_agl_m": 3.3008161788878634,
+      "heading_deg": 226.9432459639724,
+      "pitch_deg": 0.008328650288023529,
+      "roll_deg": 0.10286567247341406,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.8010269238856225
+    }
+  },
+  {
+    "timestamp": 0.1,
+    "bbox": {
+      "x1": 745.067619910911,
+      "y1": 524.6194221756416,
+      "x2": 893.0042661251492,
+      "y2": 708.3264038922091,
+      "confidence": 0.8905627224025388,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.7382997637822606,
+      "sigma_m": 0.4021434842819282,
+      "raw_fused_m": 3.6812475290987607,
+      "tof_m": null,
+      "visual_m": 3.6812475290987607,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010389592840956,
+      "bunch_lon": 101.07455152045326,
+      "bunch_height_m": 3.343835219900042,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6591433257885413,
+      "theta_deg": 44.29582339717206,
+      "radius_m": 0.8,
+      "x_m": 0.5586904902532881,
+      "y_m": 0.5725949144906376,
+      "z_m": 3.343835219900042,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.445274,
+      "lat": 0.6010637998503587,
+      "lon": 101.07457559755414,
+      "alt_agl_m": 3.4518855537612096,
+      "heading_deg": 224.33653389276077,
+      "pitch_deg": -0.3993127712123246,
+      "roll_deg": 0.013282074620270532,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.7382997637822606
+    }
+  },
+  {
+    "timestamp": 0.2,
+    "bbox": {
+      "x1": 748.462300139347,
+      "y1": 526.1064657873735,
+      "x2": 894.4684170735899,
+      "y2": 704.0783872676293,
+      "confidence": 0.8931164499836551,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.746377920141676,
+      "sigma_m": 0.3407182574750854,
+      "raw_fused_m": 3.764085045488525,
+      "tof_m": null,
+      "visual_m": 3.764085045488525,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.601038522446647,
+      "bunch_lon": 101.07454767260072,
+      "bunch_height_m": 3.538374656124144,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.018427730466006,
+      "theta_deg": 43.709893944830185,
+      "radius_m": 0.8,
+      "x_m": 0.5528057953004148,
+      "y_m": 0.578278265787567,
+      "z_m": 3.538374656124144,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.5452743,
+      "lat": 0.6010636600113594,
+      "lon": 101.07457153884137,
+      "alt_agl_m": 3.6685013141698155,
+      "heading_deg": 223.64789564366004,
+      "pitch_deg": -0.7839579439727323,
+      "roll_deg": 0.18310759620372388,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.746377920141676
+    }
+  },
+  {
+    "timestamp": 0.30000000000000004,
+    "bbox": {
+      "x1": 749.6517134151267,
+      "y1": 522.2487915700935,
+      "x2": 894.9872519807803,
+      "y2": 705.5331218223945,
+      "confidence": 0.9102856563976667,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.7367711608570593,
+      "sigma_m": 0.3147561370230804,
+      "raw_fused_m": 3.71810647207542,
+      "tof_m": null,
+      "visual_m": 3.71810647207542,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010388802217981,
+      "bunch_lon": 101.0745506452491,
+      "bunch_height_m": 3.4670553657974037,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.733497041337107,
+      "theta_deg": 41.14478463893215,
+      "radius_m": 0.8,
+      "x_m": 0.5263712478077461,
+      "y_m": 0.6024394654081988,
+      "z_m": 3.4670553657974037,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.6452742,
+      "lat": 0.6010650147870038,
+      "lon": 101.07457332292863,
+      "alt_agl_m": 3.5226757809149323,
+      "heading_deg": 221.04654137605456,
+      "pitch_deg": 0.2776518427793943,
+      "roll_deg": 0.19814628362330577,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.7367711608570593
+    }
+  },
+  {
+    "timestamp": 0.4,
+    "bbox": {
+      "x1": 749.0104692716021,
+      "y1": 523.0831516166654,
+      "x2": 890.80286749634,
+      "y2": 711.9815412544287,
+      "confidence": 0.8767758556086555,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.724692972327545,
+      "sigma_m": 0.3061766278377481,
+      "raw_fused_m": 3.7016068574936467,
+      "tof_m": null,
+      "visual_m": 3.7016068574936467,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010375725420508,
+      "bunch_lon": 101.07454195170934,
+      "bunch_height_m": 3.274199369545035,
+      "tree_id": null,
+      "tree_lat": 0.6010324783562526,
+      "tree_lon": 101.07453684833314,
+      "tree_match_dist_m": 4.59916224876024,
+      "theta_deg": 45.24246139416476,
+      "radius_m": 0.8,
+      "x_m": 0.5680741918400255,
+      "y_m": 0.5632865279458599,
+      "z_m": 3.274199369545035,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.7452743,
+      "lat": 0.6010619305680596,
+      "lon": 101.07456634984528,
+      "alt_agl_m": 3.3471263525819452,
+      "heading_deg": 225.24665102971605,
+      "pitch_deg": 0.16893562507354848,
+      "roll_deg": 0.22048695546732128,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.7246929723275448
+    }
+  },
+  {
+    "timestamp": 0.5,
+    "bbox": {
+      "x1": 746.998804711516,
+      "y1": 521.8154796894972,
+      "x2": 893.5635998965478,
+      "y2": 709.0563658836289,
+      "confidence": 0.9868414916965035,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.7032552182430916,
+      "sigma_m": 0.30377474929181913,
+      "raw_fused_m": 3.6624597643005554,
+      "tof_m": null,
+      "visual_m": 3.6624597643005554,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010403027815764,
+      "bunch_lon": 101.07454621701524,
+      "bunch_height_m": 3.3405284228215515,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.043198303293717,
+      "theta_deg": 48.05431501086656,
+      "radius_m": 0.8,
+      "x_m": 0.5950230488556694,
+      "y_m": 0.5347406580114361,
+      "z_m": 3.3405284228215515,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.8452742,
+      "lat": 0.6010632966440583,
+      "lon": 101.07457162845373,
+      "alt_agl_m": 3.4130979174031832,
+      "heading_deg": 228.0423441042885,
+      "pitch_deg": 0.0887857540714249,
+      "roll_deg": 0.23564494769549066,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.7032552182430916
+    }
+  },
+  {
+    "timestamp": 0.6,
+    "bbox": {
+      "x1": 746.9159960667126,
+      "y1": 525.3962157916558,
+      "x2": 895.1695737525964,
+      "y2": 710.8694158130307,
+      "confidence": 0.8371632201434703,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.685355267799702,
+      "sigma_m": 0.30296651487699977,
+      "raw_fused_m": 3.6597423763363213,
+      "tof_m": null,
+      "visual_m": 3.6597423763363213,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010431550915011,
+      "bunch_lon": 101.07454401075235,
+      "bunch_height_m": 3.388737936469818,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.085261171134509,
+      "theta_deg": 45.999327626337845,
+      "radius_m": 0.8,
+      "x_m": 0.575465318703931,
+      "y_m": 0.5557334495682108,
+      "z_m": 3.388737936469818,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241122.945274,
+      "lat": 0.60106693067893,
+      "lon": 101.0745684768333,
+      "alt_agl_m": 3.4774512186475017,
+      "heading_deg": 225.9543625802318,
+      "pitch_deg": -0.04472977646404822,
+      "roll_deg": -0.5971357579206652,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.685355267799702
+    }
+  },
+  {
+    "timestamp": 0.7,
+    "bbox": {
+      "x1": 745.1752963522505,
+      "y1": 521.6400001361767,
+      "x2": 900.1289874583484,
+      "y2": 713.4820571585293,
+      "confidence": 0.8222157579414542,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.6272833970861207,
+      "sigma_m": 0.2977264521574273,
+      "raw_fused_m": 3.519795577058512,
+      "tof_m": null,
+      "visual_m": 3.519795577058512,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010396299801896,
+      "bunch_lon": 101.0745484779206,
+      "bunch_height_m": 3.5681984916532126,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.8714200329639175,
+      "theta_deg": 43.19489755449956,
+      "radius_m": 0.8,
+      "x_m": 0.547585748237369,
+      "y_m": 0.5832236692104674,
+      "z_m": 3.5681984916532126,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.0452743,
+      "lat": 0.6010642022948843,
+      "lon": 101.0745713940379,
+      "alt_agl_m": 3.6700322847885465,
+      "heading_deg": 223.08285841484715,
+      "pitch_deg": -0.27159835078178585,
+      "roll_deg": -0.05015327240341443,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.6272833970861207
+    }
+  },
+  {
+    "timestamp": 0.7999999999999999,
+    "bbox": {
+      "x1": 742.2665228184953,
+      "y1": 523.857024591594,
+      "x2": 892.9670184465958,
+      "y2": 707.5495151809264,
+      "confidence": 0.8730945190833356,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.6208110422897737,
+      "sigma_m": 0.29546747717415695,
+      "raw_fused_m": 3.646832878321598,
+      "tof_m": null,
+      "visual_m": 3.646832878321598,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010429607695867,
+      "bunch_lon": 101.07454637303562,
+      "bunch_height_m": 3.5262195590215364,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.8769722119448824,
+      "theta_deg": 49.45017217578953,
+      "radius_m": 0.8,
+      "x_m": 0.607872703517038,
+      "y_m": 0.5200872775976041,
+      "z_m": 3.5262195590215364,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.1452742,
+      "lat": 0.601064828607761,
+      "lon": 101.07457176471586,
+      "alt_agl_m": 3.649435731987799,
+      "heading_deg": 229.55080511426158,
+      "pitch_deg": -0.6777625208029177,
+      "roll_deg": -0.00287329332463435,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.6208110422897737
+    }
+  },
+  {
+    "timestamp": 0.8999999999999999,
+    "bbox": {
+      "x1": 744.9350019309812,
+      "y1": 514.1897058974259,
+      "x2": 897.0856166842375,
+      "y2": 713.4198138401695,
+      "confidence": 0.8495305901786622,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.568487185058607,
+      "sigma_m": 0.28781325092256027,
+      "raw_fused_m": 3.4823017446135953,
+      "tof_m": null,
+      "visual_m": 3.4823017446135953,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010413673867416,
+      "bunch_lon": 101.07455130695325,
+      "bunch_height_m": 3.284430186801643,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.5117198037141764,
+      "theta_deg": 47.174968140256055,
+      "radius_m": 0.8,
+      "x_m": 0.5867463635872467,
+      "y_m": 0.5438094379625481,
+      "z_m": 3.284430186801643,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.2452743,
+      "lat": 0.6010639002429161,
+      "lon": 101.07457546093639,
+      "alt_agl_m": 3.447385801525845,
+      "heading_deg": 227.13268494421905,
+      "pitch_deg": -1.3864498299869596,
+      "roll_deg": -0.23787939859591467,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.5684871850586068
+    }
+  },
+  {
+    "timestamp": 0.9999999999999999,
+    "bbox": {
+      "x1": 745.7095629658622,
+      "y1": 512.7633852959311,
+      "x2": 899.8131183267315,
+      "y2": 717.4400931612469,
+      "confidence": 0.8833541554622533,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.5077518622913866,
+      "sigma_m": 0.27888327838660404,
+      "raw_fused_m": 3.411710474346878,
+      "tof_m": null,
+      "visual_m": 3.411710474346878,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010392470907446,
+      "bunch_lon": 101.0745516093705,
+      "bunch_height_m": 3.528458654585283,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6316382663016857,
+      "theta_deg": 45.25260577827572,
+      "radius_m": 0.8,
+      "x_m": 0.5681739144507618,
+      "y_m": 0.56318593993254,
+      "z_m": 3.528458654585283,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.3452742,
+      "lat": 0.6010622180234796,
+      "lon": 101.07457463627154,
+      "alt_agl_m": 3.547556063312155,
+      "heading_deg": 225.13633780846752,
+      "pitch_deg": 0.9291682170247745,
+      "roll_deg": -0.5050411713101788,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.5077518622913866
+    }
+  },
+  {
+    "timestamp": 1.0999999999999999,
+    "bbox": {
+      "x1": 743.3263515704645,
+      "y1": 514.2851219671957,
+      "x2": 901.5664349451098,
+      "y2": 716.2953901036853,
+      "confidence": 0.8652906104618937,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.4569017238366273,
+      "sigma_m": 0.2705444857099209,
+      "raw_fused_m": 3.39354108973638,
+      "tof_m": null,
+      "visual_m": 3.39354108973638,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010398895016705,
+      "bunch_lon": 101.07455345461281,
+      "bunch_height_m": 3.302788328135375,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.429621658034937,
+      "theta_deg": 43.4031050811102,
+      "radius_m": 0.8,
+      "x_m": 0.5497015085619441,
+      "y_m": 0.5812299471678339,
+      "z_m": 3.302788328135375,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.445274,
+      "lat": 0.6010632608921318,
+      "lon": 101.07457541411269,
+      "alt_agl_m": 3.3674903125911007,
+      "heading_deg": 223.29995996340406,
+      "pitch_deg": 0.21678482017984688,
+      "roll_deg": -0.2811293146756013,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.4569017238366273
+    }
+  },
+  {
+    "timestamp": 1.2,
+    "bbox": {
+      "x1": 740.39691642731,
+      "y1": 518.6163432708929,
+      "x2": 896.0749330555187,
+      "y2": 714.8432181619029,
+      "confidence": 0.9320389311647945,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.4388336728953495,
+      "sigma_m": 0.26471548847601944,
+      "raw_fused_m": 3.4720104300105867,
+      "tof_m": null,
+      "visual_m": 3.4720104300105867,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010418685031576,
+      "bunch_lon": 101.07454805029776,
+      "bunch_height_m": 3.472907354588928,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.765363283074479,
+      "theta_deg": 43.343186154716136,
+      "radius_m": 0.8,
+      "x_m": 0.5490933679429865,
+      "y_m": 0.5818044974740467,
+      "z_m": 3.472907354588928,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.5452743,
+      "lat": 0.6010651511064454,
+      "lon": 101.0745698710994,
+      "alt_agl_m": 3.5222263449917506,
+      "heading_deg": 223.41793499666338,
+      "pitch_deg": 0.5259648314721712,
+      "roll_deg": 0.4934892440220069,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.4388336728953495
+    }
+  },
+  {
+    "timestamp": 1.3,
+    "bbox": {
+      "x1": 739.8923324280768,
+      "y1": 513.6181255003967,
+      "x2": 902.4517443838058,
+      "y2": 716.9661611288957,
+      "confidence": 0.8274019028534415,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.3918325949677577,
+      "sigma_m": 0.25650536780481153,
+      "raw_fused_m": 3.3378587358654666,
+      "tof_m": null,
+      "visual_m": 3.3378587358654666,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010401786384683,
+      "bunch_lon": 101.07455058366001,
+      "bunch_height_m": 3.4575885464656197,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.657713796493791,
+      "theta_deg": 49.13306999375533,
+      "radius_m": 0.8,
+      "x_m": 0.6049849973823507,
+      "y_m": 0.5234435527755379,
+      "z_m": 3.4575885464656197,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.6452742,
+      "lat": 0.6010608399009222,
+      "lon": 101.07457430853698,
+      "alt_agl_m": 3.5301117522959533,
+      "heading_deg": 229.0837133146467,
+      "pitch_deg": 0.09343011535557474,
+      "roll_deg": -0.2477102437371346,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.3918325949677577
+    }
+  },
+  {
+    "timestamp": 1.4000000000000001,
+    "bbox": {
+      "x1": 741.7699345943739,
+      "y1": 517.416007876649,
+      "x2": 897.9524805268702,
+      "y2": 711.8646750844104,
+      "confidence": 0.846200212383408,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.3893778952176175,
+      "sigma_m": 0.25198946713556336,
+      "raw_fused_m": 3.482393894734863,
+      "tof_m": null,
+      "visual_m": 3.482393894734863,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010375459524336,
+      "bunch_lon": 101.07454755932739,
+      "bunch_height_m": 3.5109199728000835,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.09422527525247,
+      "theta_deg": 42.90364219684869,
+      "radius_m": 0.8,
+      "x_m": 0.5446139472880448,
+      "y_m": 0.5859997000164204,
+      "z_m": 3.5109199728000835,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.7452743,
+      "lat": 0.601060648652227,
+      "lon": 101.07456889475218,
+      "alt_agl_m": 3.6357151691398495,
+      "heading_deg": 222.9098975678067,
+      "pitch_deg": -0.7914381962006543,
+      "roll_deg": -0.3940822758800424,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.3893778952176175
+    }
+  },
+  {
+    "timestamp": 1.5000000000000002,
+    "bbox": {
+      "x1": 743.5150546970576,
+      "y1": 519.4973780377663,
+      "x2": 897.5768671251977,
+      "y2": 717.9454864759249,
+      "confidence": 0.99,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.3861169115088727,
+      "sigma_m": 0.2473661701341653,
+      "raw_fused_m": 3.4692783348034295,
+      "tof_m": null,
+      "visual_m": 3.4692783348034295,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010359042110813,
+      "bunch_lon": 101.07454406686632,
+      "bunch_height_m": 3.4706175930738286,
+      "tree_id": null,
+      "tree_lat": 0.6010306984003295,
+      "tree_lon": 101.0745390758817,
+      "tree_match_dist_m": 4.513517431315789,
+      "theta_deg": 43.98375413792695,
+      "radius_m": 0.8,
+      "x_m": 0.5555635025673833,
+      "y_m": 0.5756293899854846,
+      "z_m": 3.4706175930738286,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.8452742,
+      "lat": 0.6010585833014142,
+      "lon": 101.07456582945626,
+      "alt_agl_m": 3.5297851224903964,
+      "heading_deg": 223.95841217329283,
+      "pitch_deg": 0.45322822681360114,
+      "roll_deg": -1.1441413659298107,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.3861169115088727
+    }
+  },
+  {
+    "timestamp": 1.6000000000000003,
+    "bbox": {
+      "x1": 736.7669178009377,
+      "y1": 510.6424348243725,
+      "x2": 902.7674610518133,
+      "y2": 718.6336643300772,
+      "confidence": 0.8773622567194976,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.338832935417564,
+      "sigma_m": 0.2396611988672905,
+      "raw_fused_m": 3.2659860069785305,
+      "tof_m": null,
+      "visual_m": 3.2659860069785305,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010437358082329,
+      "bunch_lon": 101.07454826369275,
+      "bunch_height_m": 3.4630697756659603,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.641285836218926,
+      "theta_deg": 45.69544721211366,
+      "radius_m": 0.8,
+      "x_m": 0.5725097876563341,
+      "y_m": 0.5587777223885176,
+      "z_m": 3.4630697756659603,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241123.945274,
+      "lat": 0.6010654542370756,
+      "lon": 101.0745703811194,
+      "alt_agl_m": 3.5174524605701363,
+      "heading_deg": 225.7059895364376,
+      "pitch_deg": 0.3709838075906893,
+      "roll_deg": -0.71039914537656,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.3388329354175639
+    }
+  },
+  {
+    "timestamp": 1.7000000000000004,
+    "bbox": {
+      "x1": 738.3375162404003,
+      "y1": 508.8489100408737,
+      "x2": 899.0572222391321,
+      "y2": 716.5880072532142,
+      "confidence": 0.780245249668746,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.3135527658118753,
+      "sigma_m": 0.23409780437497593,
+      "raw_fused_m": 3.3195514497595653,
+      "tof_m": null,
+      "visual_m": 3.3195514497595653,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010401882006432,
+      "bunch_lon": 101.07454807579838,
+      "bunch_height_m": 3.4177434440399215,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.871316706985312,
+      "theta_deg": 43.73276223714208,
+      "radius_m": 0.8,
+      "x_m": 0.553036557729239,
+      "y_m": 0.5780575800168996,
+      "z_m": 3.4177434440399215,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.0452743,
+      "lat": 0.6010624906560833,
+      "lon": 101.07456926467711,
+      "alt_agl_m": 3.531575566957566,
+      "heading_deg": 223.78668716099693,
+      "pitch_deg": -0.7029203584375379,
+      "roll_deg": 0.4449722208475114,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.3135527658118753
+    }
+  },
+  {
+    "timestamp": 1.8000000000000005,
+    "bbox": {
+      "x1": 742.6027369386962,
+      "y1": 515.2958884688011,
+      "x2": 901.1848040529813,
+      "y2": 718.3453365528148,
+      "confidence": 0.8606293475553379,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.305963934655677,
+      "sigma_m": 0.23017329007650986,
+      "raw_fused_m": 3.380996449298846,
+      "tof_m": null,
+      "visual_m": 3.380996449298846,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010346381954116,
+      "bunch_lon": 101.07455071831211,
+      "bunch_height_m": 3.347031377098937,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.053652510501433,
+      "theta_deg": 44.39992541331628,
+      "radius_m": 0.8,
+      "x_m": 0.559729928339388,
+      "y_m": 0.5715788723537494,
+      "z_m": 3.347031377098937,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.1452742,
+      "lat": 0.6010566389979879,
+      "lon": 101.07457211967018,
+      "alt_agl_m": 3.46547376561153,
+      "heading_deg": 224.31991228072167,
+      "pitch_deg": -0.6132553623888104,
+      "roll_deg": -0.08045441254235158,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.305963934655677
+    }
+  },
+  {
+    "timestamp": 1.9000000000000006,
+    "bbox": {
+      "x1": 739.2225653740655,
+      "y1": 515.2856224201535,
+      "x2": 903.381244726244,
+      "y2": 719.6011744025687,
+      "confidence": 0.9433643127165923,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.2876810411282698,
+      "sigma_m": 0.2257322610283778,
+      "raw_fused_m": 3.313702124132864,
+      "tof_m": null,
+      "visual_m": 3.313702124132864,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010440961640793,
+      "bunch_lon": 101.07454760955935,
+      "bunch_height_m": 3.4035894850999555,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6939829425212882,
+      "theta_deg": 48.96956911023028,
+      "radius_m": 0.8,
+      "x_m": 0.6034888225854141,
+      "y_m": 0.5251678217622159,
+      "z_m": 3.4035894850999555,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.2452743,
+      "lat": 0.60106421535827,
+      "lon": 101.07457054639812,
+      "alt_agl_m": 3.5280950403368094,
+      "heading_deg": 228.91617624546703,
+      "pitch_deg": -0.6927932607082228,
+      "roll_deg": 1.4697722304804577,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.2876810411282698
+    }
+  },
+  {
+    "timestamp": 2.0000000000000004,
+    "bbox": {
+      "x1": 730.1980611419868,
+      "y1": 506.223490206336,
+      "x2": 906.7838647609997,
+      "y2": 719.4005316480692,
+      "confidence": 0.886225506057026,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.2337474131938087,
+      "sigma_m": 0.21923275073937556,
+      "raw_fused_m": 3.126624891089239,
+      "tof_m": null,
+      "visual_m": 3.126624891089239,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010411691006098,
+      "bunch_lon": 101.07454699613471,
+      "bunch_height_m": 3.5332505135101333,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.915399839073016,
+      "theta_deg": 46.866431568918415,
+      "radius_m": 0.8,
+      "x_m": 0.5838094681042779,
+      "y_m": 0.5469611548837816,
+      "z_m": 3.5332505135101333,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.3452742,
+      "lat": 0.6010617778519891,
+      "lon": 101.07456885975196,
+      "alt_agl_m": 3.590116969289628,
+      "heading_deg": 226.931554633537,
+      "pitch_deg": 0.2675866042883708,
+      "roll_deg": -0.600200659132483,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.2337474131938087
+    }
+  },
+  {
+    "timestamp": 2.1000000000000005,
+    "bbox": {
+      "x1": 737.6660776205399,
+      "y1": 511.02642236743515,
+      "x2": 905.3372621628716,
+      "y2": 725.5784572431639,
+      "confidence": 0.8796207977826745,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.205122326794143,
+      "sigma_m": 0.2150041466930752,
+      "raw_fused_m": 3.198789078509628,
+      "tof_m": null,
+      "visual_m": 3.198789078509628,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010397895080628,
+      "bunch_lon": 101.07454640533798,
+      "bunch_height_m": 3.2540983474924374,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.060926869106313,
+      "theta_deg": 50.11243711994598,
+      "radius_m": 0.8,
+      "x_m": 0.6138434978984743,
+      "y_m": 0.5130264711374706,
+      "z_m": 3.2540983474924374,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.445274,
+      "lat": 0.6010589568550266,
+      "lon": 101.07456919732127,
+      "alt_agl_m": 3.304836666407791,
+      "heading_deg": 230.0480083554406,
+      "pitch_deg": 0.6007359186251672,
+      "roll_deg": -0.6046101178580434,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.205122326794143
+    }
+  },
+  {
+    "timestamp": 2.2000000000000006,
+    "bbox": {
+      "x1": 732.8979308925801,
+      "y1": 504.20971972131883,
+      "x2": 917.6162285851342,
+      "y2": 724.5272431693106,
+      "confidence": 0.8359340228844483,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.141358697439574,
+      "sigma_m": 0.20883897027351545,
+      "raw_fused_m": 3.0059943228138652,
+      "tof_m": null,
+      "visual_m": 3.0059943228138652,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010386415865053,
+      "bunch_lon": 101.0745510342847,
+      "bunch_height_m": 3.397421355494987,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.724079497375436,
+      "theta_deg": 45.47568359221037,
+      "radius_m": 0.8,
+      "x_m": 0.5703623344570095,
+      "y_m": 0.5609695245133647,
+      "z_m": 3.397421355494987,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.5452743,
+      "lat": 0.6010592032693288,
+      "lon": 101.07457179262664,
+      "alt_agl_m": 3.459684432990556,
+      "heading_deg": 225.25345832107527,
+      "pitch_deg": 0.24755006164558419,
+      "roll_deg": 0.21481775328015265,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.141358697439574
+    }
+  },
+  {
+    "timestamp": 2.3000000000000007,
+    "bbox": {
+      "x1": 737.2228280621756,
+      "y1": 511.71781404483875,
+      "x2": 912.0692002958192,
+      "y2": 725.9008645299486,
+      "confidence": 0.9625112191774284,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.1155618896079043,
+      "sigma_m": 0.20570972819147987,
+      "raw_fused_m": 3.1356249379614054,
+      "tof_m": null,
+      "visual_m": 3.1356249379614054,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.60103917524972,
+      "bunch_lon": 101.07455503662324,
+      "bunch_height_m": 3.3182447844589347,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.358875489986633,
+      "theta_deg": 44.01884713102078,
+      "radius_m": 0.8,
+      "x_m": 0.5559159645892321,
+      "y_m": 0.5752890059047049,
+      "z_m": 3.3182447844589347,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.6452742,
+      "lat": 0.6010601018804441,
+      "lon": 101.0745751064773,
+      "alt_agl_m": 3.364191735560827,
+      "heading_deg": 223.82429531533933,
+      "pitch_deg": 0.7240225972357609,
+      "roll_deg": 0.7755816606661305,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.1155618896079043
+    }
+  },
+  {
+    "timestamp": 2.400000000000001,
+    "bbox": {
+      "x1": 735.6091691351287,
+      "y1": 502.90351438626135,
+      "x2": 913.3767449280339,
+      "y2": 730.0043858239268,
+      "confidence": 0.8262331981977673,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.0725553995115127,
+      "sigma_m": 0.20170392100608608,
+      "raw_fused_m": 3.0196856713960996,
+      "tof_m": null,
+      "visual_m": 3.0196856713960996,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010395667672501,
+      "bunch_lon": 101.0745548754203,
+      "bunch_height_m": 3.203074419114869,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.340869232784955,
+      "theta_deg": 45.65962116793901,
+      "radius_m": 0.8,
+      "x_m": 0.5721602818682848,
+      "y_m": 0.5591355934408083,
+      "z_m": 3.203074419114869,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.7452743,
+      "lat": 0.6010596122696444,
+      "lon": 101.07457525160333,
+      "alt_agl_m": 3.3228617128802536,
+      "heading_deg": 225.46982806087138,
+      "pitch_deg": -0.7008656042059789,
+      "roll_deg": -0.2302251815369068,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.0725553995115127
+    }
+  },
+  {
+    "timestamp": 2.500000000000001,
+    "bbox": {
+      "x1": 726.0060408548078,
+      "y1": 500.28489582397725,
+      "x2": 906.5182288706486,
+      "y2": 727.9191213916727,
+      "confidence": 0.9657056704901948,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 3.0321181549353184,
+      "sigma_m": 0.198209273566553,
+      "raw_fused_m": 2.993660806981071,
+      "tof_m": null,
+      "visual_m": 2.993660806981071,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010388184009872,
+      "bunch_lon": 101.07454696053077,
+      "bunch_height_m": 3.487104098953482,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 4.0667826557785896,
+      "theta_deg": 46.475455907167145,
+      "radius_m": 0.8,
+      "x_m": 0.5800635443322524,
+      "y_m": 0.5509321959521927,
+      "z_m": 3.487104098953482,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241124.8452742,
+      "lat": 0.6010583221098924,
+      "lon": 101.07456737187498,
+      "alt_agl_m": 3.539670762403708,
+      "heading_deg": 226.63397204181857,
+      "pitch_deg": 0.42549674509158936,
+      "roll_deg": -0.4968319104233605,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 1.0321181549353184
+    }
+  },
+  {
+    "timestamp": 2.700000000000001,
+    "bbox": {
+      "x1": 730.4998145009334,
+      "y1": 501.87081741580016,
+      "x2": 910.6891404574487,
+      "y2": 731.4732234362277,
+      "confidence": 0.9007615082628403,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.847931004574828,
+      "sigma_m": 0.06212887780688665,
+      "raw_fused_m": 2.8391099679161544,
+      "tof_m": 2.8360932941122385,
+      "visual_m": 2.983079695675076,
+      "source": "FUSED",
+      "tof_weight": 0.9794765109435911
+    },
+    "spatial": {
+      "bunch_lat": 0.6010448210676993,
+      "bunch_lon": 101.07455002624191,
+      "bunch_height_m": 3.325492422661281,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.421088142191756,
+      "theta_deg": 49.10034435589648,
+      "radius_m": 0.8,
+      "x_m": 0.6046859233925498,
+      "y_m": 0.5237890167337412,
+      "z_m": 3.325492422661281,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.0452743,
+      "lat": 0.6010622705642629,
+      "lon": 101.07457002326821,
+      "alt_agl_m": 3.4643637027536145,
+      "heading_deg": 229.07558075178196,
+      "pitch_deg": -1.1170008045079933,
+      "roll_deg": 0.6861692666023027,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.8479310045748281
+    }
+  },
+  {
+    "timestamp": 2.800000000000001,
+    "bbox": {
+      "x1": 726.9260436451443,
+      "y1": 499.46888957937796,
+      "x2": 915.0042908942165,
+      "y2": 730.5701000523352,
+      "confidence": 0.8942312191895869,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.867151420308498,
+      "sigma_m": 0.04825482177493002,
+      "raw_fused_m": 2.9197860613969002,
+      "tof_m": 2.9199952184940243,
+      "visual_m": 2.910643419134328,
+      "source": "FUSED",
+      "tof_weight": 0.9776345611064389
+    },
+    "spatial": {
+      "bunch_lat": 0.601037333077778,
+      "bunch_lon": 101.07455896008021,
+      "bunch_height_m": 3.415481683653317,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.2235255817699953,
+      "theta_deg": 47.70254051181712,
+      "radius_m": 0.8,
+      "x_m": 0.5917287486604076,
+      "y_m": 0.5383837739092703,
+      "z_m": 3.415481683653317,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.1452742,
+      "lat": 0.6010553927767116,
+      "lon": 101.07457867999751,
+      "alt_agl_m": 3.477679494987175,
+      "heading_deg": 227.66192510294243,
+      "pitch_deg": 0.3035987690509255,
+      "roll_deg": -0.1892657684457195,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.867151420308498
+    }
+  },
+  {
+    "timestamp": 2.9000000000000012,
+    "bbox": {
+      "x1": 725.9216048842297,
+      "y1": 499.58113340818664,
+      "x2": 914.6900614084949,
+      "y2": 728.3575834060183,
+      "confidence": 0.9113301114502478,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.8365280145351086,
+      "sigma_m": 0.0597507308047818,
+      "raw_fused_m": 2.919374629511043,
+      "tof_m": null,
+      "visual_m": 2.919374629511043,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010385531939302,
+      "bunch_lon": 101.07455347578363,
+      "bunch_height_m": 3.5474147315044453,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.530644192654721,
+      "theta_deg": 45.75745956557944,
+      "radius_m": 0.8,
+      "x_m": 0.5731142283766663,
+      "y_m": 0.5581577565816125,
+      "z_m": 3.5474147315044453,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.2452743,
+      "lat": 0.6010570919769812,
+      "lon": 101.07457237703451,
+      "alt_agl_m": 3.558673351329215,
+      "heading_deg": 225.74390951302033,
+      "pitch_deg": 1.2582184576857343,
+      "roll_deg": 0.4234733754276886,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.8365280145351086
+    }
+  },
+  {
+    "timestamp": 3.0000000000000013,
+    "bbox": {
+      "x1": 735.2588186667057,
+      "y1": 497.78302500912906,
+      "x2": 914.6699459533769,
+      "y2": 735.819180647016,
+      "confidence": 0.952313072902897,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.8085051388934685,
+      "sigma_m": 0.07586934083090945,
+      "raw_fused_m": 2.932311330682483,
+      "tof_m": null,
+      "visual_m": 2.932311330682483,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010396352754255,
+      "bunch_lon": 101.07455119862351,
+      "bunch_height_m": 3.370813640612793,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6355897527800107,
+      "theta_deg": 43.09960284106387,
+      "radius_m": 0.8,
+      "x_m": 0.5466149699006647,
+      "y_m": 0.584133610298616,
+      "z_m": 3.370813640612793,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.3452742,
+      "lat": 0.6010588382150162,
+      "lon": 101.07456905016582,
+      "alt_agl_m": 3.4652370014478158,
+      "heading_deg": 222.88979786382612,
+      "pitch_deg": -0.2527043539449537,
+      "roll_deg": -0.33692086373645735,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.8085051388934685
+    }
+  },
+  {
+    "timestamp": 3.1000000000000014,
+    "bbox": {
+      "x1": 726.2209900986701,
+      "y1": 499.76553120559737,
+      "x2": 917.8151327601463,
+      "y2": 734.5448202641537,
+      "confidence": 0.8039043032491384,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.8483508034743594,
+      "sigma_m": 0.04783446555620431,
+      "raw_fused_m": 2.8716561847981477,
+      "tof_m": 2.8718331841682194,
+      "visual_m": 2.8610354642771614,
+      "source": "FUSED",
+      "tof_weight": 0.9836077086776207
+    },
+    "spatial": {
+      "bunch_lat": 0.601045593458213,
+      "bunch_lon": 101.07455278573846,
+      "bunch_height_m": 3.4500958099095107,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.106141236641016,
+      "theta_deg": 45.97116916144955,
+      "radius_m": 0.8,
+      "x_m": 0.5751921296108411,
+      "y_m": 0.5560161994346436,
+      "z_m": 3.4500958099095107,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.445274,
+      "lat": 0.6010641389871703,
+      "lon": 101.07457182477434,
+      "alt_agl_m": 3.5043424900967963,
+      "heading_deg": 225.88676255958464,
+      "pitch_deg": 0.548649527390801,
+      "roll_deg": 0.9311405808014609,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.8483508034743594
+    }
+  },
+  {
+    "timestamp": 3.2000000000000015,
+    "bbox": {
+      "x1": 716.8216647927326,
+      "y1": 500.74678379104813,
+      "x2": 912.759100325827,
+      "y2": 735.814530997,
+      "confidence": 0.8773646164042587,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.833119880128848,
+      "sigma_m": 0.05971511437956519,
+      "raw_fused_m": 2.826115222759826,
+      "tof_m": null,
+      "visual_m": 2.826115222759826,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010417392292088,
+      "bunch_lon": 101.07455628847431,
+      "bunch_height_m": 3.4635607572999363,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.060454907511155,
+      "theta_deg": 44.46940065477827,
+      "radius_m": 0.8,
+      "x_m": 0.5604225970475659,
+      "y_m": 0.5708997396377594,
+      "z_m": 3.4635607572999363,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.5452743,
+      "lat": 0.6010606630980563,
+      "lon": 101.07457475432959,
+      "alt_agl_m": 3.546561109483266,
+      "heading_deg": 224.68861065121175,
+      "pitch_deg": 0.03599583436260869,
+      "roll_deg": -0.44307395175235936,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.833119880128848
+    }
+  },
+  {
+    "timestamp": 3.3000000000000016,
+    "bbox": {
+      "x1": 721.144230863109,
+      "y1": 491.46790997335404,
+      "x2": 914.1797042071431,
+      "y2": 729.4857314566445,
+      "confidence": 0.930982997764016,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.8183896280040877,
+      "sigma_m": 0.07390937108714436,
+      "raw_fused_m": 2.831070261522954,
+      "tof_m": null,
+      "visual_m": 2.831070261522954,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010375885951186,
+      "bunch_lon": 101.07455775728043,
+      "bunch_height_m": 3.292299439507919,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.288332807157391,
+      "theta_deg": 45.41169000877585,
+      "radius_m": 0.8,
+      "x_m": 0.5697354326843168,
+      "y_m": 0.5616062114542665,
+      "z_m": 3.292299439507919,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.6452742,
+      "lat": 0.6010561128898237,
+      "lon": 101.07457643331928,
+      "alt_agl_m": 3.3581365433777908,
+      "heading_deg": 225.51180244332528,
+      "pitch_deg": 0.05339064368777038,
+      "roll_deg": -0.34312845041867857,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.8183896280040877
+    }
+  },
+  {
+    "timestamp": 3.4000000000000017,
+    "bbox": {
+      "x1": 720.9434742227513,
+      "y1": 490.8809418089972,
+      "x2": 919.3727675044477,
+      "y2": 738.3972432564485,
+      "confidence": 0.810073078706525,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.763369564333065,
+      "sigma_m": 0.05979053952437665,
+      "raw_fused_m": 2.7332458577679017,
+      "tof_m": 2.733049905752534,
+      "visual_m": 2.738361504060536,
+      "source": "FUSED",
+      "tof_weight": 0.9631086531764983
+    },
+    "spatial": {
+      "bunch_lat": 0.6010383002229429,
+      "bunch_lon": 101.07455679647632,
+      "bunch_height_m": 3.3814935738459697,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.29774976699839,
+      "theta_deg": 44.1169165275752,
+      "radius_m": 0.8,
+      "x_m": 0.5568998339226227,
+      "y_m": 0.5743366390688961,
+      "z_m": 3.3814935738459697,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.7452743,
+      "lat": 0.6010568890265215,
+      "lon": 101.07457469888529,
+      "alt_agl_m": 3.475449253090341,
+      "heading_deg": 224.11011232638828,
+      "pitch_deg": -0.33472371560320185,
+      "roll_deg": 0.12753403674947014,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.7633695643330651
+    }
+  },
+  {
+    "timestamp": 3.5000000000000018,
+    "bbox": {
+      "x1": 722.1295412265322,
+      "y1": 495.1173629171741,
+      "x2": 914.12070478937,
+      "y2": 743.3953588260721,
+      "confidence": 0.8795558758707267,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.7486129519855997,
+      "sigma_m": 0.053966528619300916,
+      "raw_fused_m": 2.758618242436847,
+      "tof_m": 2.7578699688425976,
+      "visual_m": 2.778236645055666,
+      "source": "FUSED",
+      "tof_weight": 0.963259906210472
+    },
+    "spatial": {
+      "bunch_lat": 0.601045462927822,
+      "bunch_lon": 101.07455275721958,
+      "bunch_height_m": 3.422669300269061,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.1126016353592316,
+      "theta_deg": 44.558867358569614,
+      "radius_m": 0.8,
+      "x_m": 0.5613133668690451,
+      "y_m": 0.5700239505267624,
+      "z_m": 3.422669300269061,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241125.8452742,
+      "lat": 0.6010638173445693,
+      "lon": 101.07457070834643,
+      "alt_agl_m": 3.5242329774361942,
+      "heading_deg": 224.63865335233194,
+      "pitch_deg": -0.3014472907777551,
+      "roll_deg": 0.2596052858744242,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.7486129519855997
+    }
+  },
+  {
+    "timestamp": 3.700000000000002,
+    "bbox": {
+      "x1": 720.4401706003372,
+      "y1": 494.9650191868318,
+      "x2": 923.5962801763499,
+      "y2": 734.4895202213454,
+      "confidence": 0.9396603581013174,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.707336968366322,
+      "sigma_m": 0.07946406260523314,
+      "raw_fused_m": 2.747760492956994,
+      "tof_m": null,
+      "visual_m": 2.747760492956994,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010415886345924,
+      "bunch_lon": 101.07455732478616,
+      "bunch_height_m": 3.314311657532327,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.989440399356578,
+      "theta_deg": 47.07889706967603,
+      "radius_m": 0.8,
+      "x_m": 0.5858337031838629,
+      "y_m": 0.5447925038157939,
+      "z_m": 3.314311657532327,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.0452743,
+      "lat": 0.6010588719655974,
+      "lon": 101.0745757878563,
+      "alt_agl_m": 3.4195860802979925,
+      "heading_deg": 226.99383530501308,
+      "pitch_deg": -0.5679881557398118,
+      "roll_deg": -0.165790970597855,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.707336968366322
+    }
+  },
+  {
+    "timestamp": 3.800000000000002,
+    "bbox": {
+      "x1": 724.0271741293539,
+      "y1": 492.68244603139755,
+      "x2": 922.2641310813711,
+      "y2": 740.5702861814749,
+      "confidence": 0.8122203849258999,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.7008214681197855,
+      "sigma_m": 0.06607736081592794,
+      "raw_fused_m": 2.7132200924664334,
+      "tof_m": 2.712000487662509,
+      "visual_m": 2.7376293118873876,
+      "source": "FUSED",
+      "tof_weight": 0.9524127680137314
+    },
+    "spatial": {
+      "bunch_lat": 0.6010388789739861,
+      "bunch_lon": 101.07455645209183,
+      "bunch_height_m": 3.5347400410158754,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.2757232939295022,
+      "theta_deg": 41.98319218666461,
+      "radius_m": 0.8,
+      "x_m": 0.5351300598286458,
+      "y_m": 0.5946728672705608,
+      "z_m": 3.5347400410158754,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.1452742,
+      "lat": 0.6010577049008116,
+      "lon": 101.07457328051358,
+      "alt_agl_m": 3.6292019056267604,
+      "heading_deg": 221.85029923229976,
+      "pitch_deg": -0.27073013282614206,
+      "roll_deg": -0.16247408179805675,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.7008214681197855
+    }
+  },
+  {
+    "timestamp": 3.900000000000002,
+    "bbox": {
+      "x1": 720.8158105951152,
+      "y1": 490.76279666666056,
+      "x2": 924.1941164575874,
+      "y2": 744.1696940578663,
+      "confidence": 0.9151606673103957,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.7441036657879043,
+      "sigma_m": 0.05265399655432922,
+      "raw_fused_m": 2.7899932324383463,
+      "tof_m": 2.7935936776064847,
+      "visual_m": 2.673214077884339,
+      "source": "FUSED",
+      "tof_weight": 0.9700909026409082
+    },
+    "spatial": {
+      "bunch_lat": 0.6010431810641845,
+      "bunch_lon": 101.07455689402633,
+      "bunch_height_m": 3.4274103310679984,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.9001503111413354,
+      "theta_deg": 42.200380501406926,
+      "radius_m": 0.8,
+      "x_m": 0.5373804071945996,
+      "y_m": 0.5926401082979167,
+      "z_m": 3.4274103310679984,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.2452743,
+      "lat": 0.6010622256620859,
+      "lon": 101.0745740505245,
+      "alt_agl_m": 3.5462092080301306,
+      "heading_deg": 222.09431600403093,
+      "pitch_deg": -0.7225386430334396,
+      "roll_deg": -0.26874077214773356,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.7441036657879043
+    }
+  },
+  {
+    "timestamp": 4.000000000000002,
+    "bbox": {
+      "x1": 716.3119968536853,
+      "y1": 486.7769148564811,
+      "x2": 918.4792675246325,
+      "y2": 744.0231013036494,
+      "confidence": 0.8817815926582376,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.678443023798107,
+      "sigma_m": 0.05077412662913396,
+      "raw_fused_m": 2.5826873374984474,
+      "tof_m": 2.5792714238696504,
+      "visual_m": 2.6607294149371095,
+      "source": "FUSED",
+      "tof_weight": 0.9580653342412021
+    },
+    "spatial": {
+      "bunch_lat": 0.6010390730903201,
+      "bunch_lon": 101.07455706614098,
+      "bunch_height_m": 3.518856712797492,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.211061934960214,
+      "theta_deg": 46.80891713599419,
+      "radius_m": 0.8,
+      "x_m": 0.5832601255795326,
+      "y_m": 0.5475469166281076,
+      "z_m": 3.518856712797492,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.3452742,
+      "lat": 0.6010562675939308,
+      "lon": 101.07457526783777,
+      "alt_agl_m": 3.5969390886878174,
+      "heading_deg": 226.9189937320947,
+      "pitch_deg": 0.015588330953442182,
+      "roll_deg": -0.26060645890372847,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.6784430237981072
+    }
+  },
+  {
+    "timestamp": 4.100000000000001,
+    "bbox": {
+      "x1": 715.6803322486445,
+      "y1": 489.49422199135637,
+      "x2": 915.6774939515656,
+      "y2": 746.9760315555692,
+      "confidence": 0.9179994806067295,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.660122583576496,
+      "sigma_m": 0.06227886380332604,
+      "raw_fused_m": 2.6732875024753415,
+      "tof_m": null,
+      "visual_m": 2.6732875024753415,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010403491254008,
+      "bunch_lon": 101.07455729049478,
+      "bunch_height_m": 3.5393196064095314,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.0915441788741207,
+      "theta_deg": 45.125264245098606,
+      "radius_m": 0.8,
+      "x_m": 0.566920815095939,
+      "y_m": 0.5644473309450194,
+      "z_m": 3.5393196064095314,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.445274,
+      "lat": 0.6010579639343644,
+      "lon": 101.07457485973208,
+      "alt_agl_m": 3.6231100924269497,
+      "heading_deg": 225.30857141539695,
+      "pitch_deg": 0.010575371016327401,
+      "roll_deg": 0.5275849191849395,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.6601225835764959
+    }
+  },
+  {
+    "timestamp": 4.200000000000001,
+    "bbox": {
+      "x1": 716.6491188447621,
+      "y1": 478.8582705587313,
+      "x2": 930.336439344926,
+      "y2": 751.8682742016551,
+      "confidence": 0.8322561435453992,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.636372012921654,
+      "sigma_m": 0.07555973656904151,
+      "raw_fused_m": 2.512027014658748,
+      "tof_m": null,
+      "visual_m": 2.512027014658748,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010402236182889,
+      "bunch_lon": 101.07455630125641,
+      "bunch_height_m": 3.249668800315478,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.1775988931906105,
+      "theta_deg": 44.703469527981895,
+      "radius_m": 0.8,
+      "x_m": 0.5627501950082789,
+      "y_m": 0.5686055029791253,
+      "z_m": 3.249668800315478,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.5452743,
+      "lat": 0.601057811514735,
+      "lon": 101.07457358456546,
+      "alt_agl_m": 3.352597158371913,
+      "heading_deg": 224.5558684708738,
+      "pitch_deg": -0.5054204698949375,
+      "roll_deg": 0.26500005073960436,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.6363720129216541
+    }
+  },
+  {
+    "timestamp": 4.300000000000001,
+    "bbox": {
+      "x1": 712.7636403765616,
+      "y1": 476.52810072885325,
+      "x2": 933.4033914425934,
+      "y2": 748.0081271531006,
+      "confidence": 0.8811781535445542,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.565113126795814,
+      "sigma_m": 0.07245750387115008,
+      "raw_fused_m": 2.4818970888499168,
+      "tof_m": 2.482166910382989,
+      "visual_m": 2.4794299179401973,
+      "source": "FUSED",
+      "tof_weight": 0.9014167781929503
+    },
+    "spatial": {
+      "bunch_lat": 0.6010435323913704,
+      "bunch_lon": 101.07456052467393,
+      "bunch_height_m": 3.3128515467999646,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.5880107320152463,
+      "theta_deg": 46.08774316985409,
+      "radius_m": 0.8,
+      "x_m": 0.5763222090074693,
+      "y_m": 0.554844763339036,
+      "z_m": 3.3128515467999646,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.6452742,
+      "lat": 0.6010602469765491,
+      "lon": 101.0745777720536,
+      "alt_agl_m": 3.3931046534816276,
+      "heading_deg": 225.95815623531846,
+      "pitch_deg": -0.1575969006204921,
+      "roll_deg": -0.21991804465908008,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.565113126795814
+    }
+  },
+  {
+    "timestamp": 4.4,
+    "bbox": {
+      "x1": 710.9370725069879,
+      "y1": 476.9987382971297,
+      "x2": 929.9032990363123,
+      "y2": 754.1031012372704,
+      "confidence": 0.9319603578769793,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.5312555544418767,
+      "sigma_m": 0.06990265869948918,
+      "raw_fused_m": 2.5235210189296504,
+      "tof_m": 2.530116757203788,
+      "visual_m": 2.4634993698605245,
+      "source": "FUSED",
+      "tof_weight": 0.9009907392472273
+    },
+    "spatial": {
+      "bunch_lat": 0.6010421507278698,
+      "bunch_lon": 101.07455801027226,
+      "bunch_height_m": 3.580737054904236,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.8922174190152963,
+      "theta_deg": 44.67476547308013,
+      "radius_m": 0.8,
+      "x_m": 0.5624652642637942,
+      "y_m": 0.5688873583554659,
+      "z_m": 3.580737054904236,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "TOO_FAR",
+    "telemetry": {
+      "timestamp": 1797241126.7452743,
+      "lat": 0.6010590690354642,
+      "lon": 101.07457463866126,
+      "alt_agl_m": 3.6445604894590615,
+      "heading_deg": 224.6572599620799,
+      "pitch_deg": 0.33363460039860565,
+      "roll_deg": -0.70923825620557,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.5312555544418767
+    }
+  },
+  {
+    "timestamp": 4.5,
+    "bbox": {
+      "x1": 707.356165391394,
+      "y1": 479.17647621854456,
+      "x2": 931.3611566326805,
+      "y2": 755.3164851784878,
+      "confidence": 0.8178620379958234,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.4893141404249888,
+      "sigma_m": 0.06824792280490306,
+      "raw_fused_m": 2.4662714666794354,
+      "tof_m": 2.469298828519351,
+      "visual_m": 2.439928377014642,
+      "source": "FUSED",
+      "tof_weight": 0.896924913141688
+    },
+    "spatial": {
+      "bunch_lat": 0.6010426000571049,
+      "bunch_lon": 101.07455716824497,
+      "bunch_height_m": 3.4952271658742444,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.924121275318176,
+      "theta_deg": 45.05534208736498,
+      "radius_m": 0.8,
+      "x_m": 0.5662315574610381,
+      "y_m": 0.5651387646722238,
+      "z_m": 3.4952271658742444,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241126.8452742,
+      "lat": 0.601059152232083,
+      "lon": 101.07457363170799,
+      "alt_agl_m": 3.550715113736131,
+      "heading_deg": 225.08300172234584,
+      "pitch_deg": 0.592508877146517,
+      "roll_deg": 0.6327532243691739,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.4893141404249888
+    }
+  },
+  {
+    "timestamp": 4.6,
+    "bbox": {
+      "x1": 706.6342545370763,
+      "y1": 475.87063376014584,
+      "x2": 935.88455880844,
+      "y2": 754.2330451863239,
+      "confidence": 0.8336701689326194,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.44540373220805,
+      "sigma_m": 0.049374249367473935,
+      "raw_fused_m": 2.438729795227553,
+      "tof_m": 2.43985657673065,
+      "visual_m": 2.4016564852394113,
+      "source": "FUSED",
+      "tof_weight": 0.9705031726598048
+    },
+    "spatial": {
+      "bunch_lat": 0.6010402405302724,
+      "bunch_lon": 101.07455961168019,
+      "bunch_height_m": 3.631434217541795,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.9282934295823737,
+      "theta_deg": 46.767783655122685,
+      "radius_m": 0.8,
+      "x_m": 0.5828668833405816,
+      "y_m": 0.5479655064918201,
+      "z_m": 3.631434217541795,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241126.945274,
+      "lat": 0.6010560013802796,
+      "lon": 101.07457627079805,
+      "alt_agl_m": 3.7279358934481115,
+      "heading_deg": 226.714872702011,
+      "pitch_deg": -0.4103294704275633,
+      "roll_deg": -0.37801010480193314,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.44540373220804996
+    }
+  },
+  {
+    "timestamp": 4.699999999999999,
+    "bbox": {
+      "x1": 710.0357071014545,
+      "y1": 474.4036251395681,
+      "x2": 928.7901444265311,
+      "y2": 759.3971192123547,
+      "confidence": 0.9795124111443808,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.41144444409993,
+      "sigma_m": 0.05892662334351349,
+      "raw_fused_m": 2.4288080310700018,
+      "tof_m": null,
+      "visual_m": 2.4288080310700018,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010396127824787,
+      "bunch_lon": 101.07455576464679,
+      "bunch_height_m": 3.310183639754646,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.2672040715951285,
+      "theta_deg": 46.25498097538821,
+      "radius_m": 0.8,
+      "x_m": 0.5779392604934204,
+      "y_m": 0.5531602039014722,
+      "z_m": 3.310183639754646,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.0452743,
+      "lat": 0.6010553094232004,
+      "lon": 101.0745720643161,
+      "alt_agl_m": 3.408158140991968,
+      "heading_deg": 226.27946799491667,
+      "pitch_deg": -0.37347808698576374,
+      "roll_deg": -0.452915122880479,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.4114444440999301
+    }
+  },
+  {
+    "timestamp": 4.799999999999999,
+    "bbox": {
+      "x1": 708.0321079027824,
+      "y1": 475.9808339764561,
+      "x2": 937.2704000829275,
+      "y2": 760.1619855549515,
+      "confidence": 0.8092625700993747,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.3853098703433546,
+      "sigma_m": 0.0458312365881887,
+      "raw_fused_m": 2.390895817579405,
+      "tof_m": 2.391272279423833,
+      "visual_m": 2.3776429391632283,
+      "source": "FUSED",
+      "tof_weight": 0.97237857172616
+    },
+    "spatial": {
+      "bunch_lat": 0.6010436027991473,
+      "bunch_lon": 101.07455685033288,
+      "bunch_height_m": 3.5921985727483143,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.87525853224941,
+      "theta_deg": 45.02934140873373,
+      "radius_m": 0.8,
+      "x_m": 0.5659750406369773,
+      "y_m": 0.5653956609101028,
+      "z_m": 3.5921985727483143,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.1452742,
+      "lat": 0.6010594803069651,
+      "lon": 101.07457265031965,
+      "alt_agl_m": 3.6832342233441033,
+      "heading_deg": 224.91618520884475,
+      "pitch_deg": -0.17217405621257473,
+      "roll_deg": -0.8018911654274776,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.3853098703433546
+    }
+  },
+  {
+    "timestamp": 4.899999999999999,
+    "bbox": {
+      "x1": 700.7493592898178,
+      "y1": 468.7949708102928,
+      "x2": 937.3987586620194,
+      "y2": 760.8332871565266,
+      "confidence": 0.9704675248509925,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.3345629748925956,
+      "sigma_m": 0.04725085658256377,
+      "raw_fused_m": 2.2930560794299173,
+      "tof_m": 2.2920602552309215,
+      "visual_m": 2.3083486025827744,
+      "source": "FUSED",
+      "tof_weight": 0.9388627846960366
+    },
+    "spatial": {
+      "bunch_lat": 0.6010371484305593,
+      "bunch_lon": 101.07455715741617,
+      "bunch_height_m": 3.5810825304560527,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.367676333184466,
+      "theta_deg": 45.71188386017002,
+      "radius_m": 0.8,
+      "x_m": 0.5726700626880369,
+      "y_m": 0.5586134614390168,
+      "z_m": 3.5810825304560527,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.2452743,
+      "lat": 0.6010525189768037,
+      "lon": 101.07457281355502,
+      "alt_agl_m": 3.6673290882939824,
+      "heading_deg": 225.75110344263584,
+      "pitch_deg": -0.19494581569638492,
+      "roll_deg": -0.14207457053102465,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.33456297489259557
+    }
+  },
+  {
+    "timestamp": 4.999999999999998,
+    "bbox": {
+      "x1": 697.936216740277,
+      "y1": 468.33229634013054,
+      "x2": 946.0367524691972,
+      "y2": 762.476840466656,
+      "confidence": 0.8225684675429868,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.3246176080495213,
+      "sigma_m": 0.045391036675037286,
+      "raw_fused_m": 2.363038490754835,
+      "tof_m": 2.3685250455788958,
+      "visual_m": 2.2442122826748285,
+      "source": "FUSED",
+      "tof_weight": 0.9558649112457209
+    },
+    "spatial": {
+      "bunch_lat": 0.6010402514849461,
+      "bunch_lon": 101.07455339307295,
+      "bunch_height_m": 3.680661677771337,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.41045858840054,
+      "theta_deg": 47.69415728620106,
+      "radius_m": 0.8,
+      "x_m": 0.591649968764725,
+      "y_m": 0.5384703468722304,
+      "z_m": 3.680661677771337,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.3452742,
+      "lat": 0.6010550142479254,
+      "lon": 101.0745695043581,
+      "alt_agl_m": 3.7443232365567454,
+      "heading_deg": 227.61028594984927,
+      "pitch_deg": 0.36193795352796915,
+      "roll_deg": -0.010553286853285784,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.32461760804952133
+    }
+  },
+  {
+    "timestamp": 5.099999999999998,
+    "bbox": {
+      "x1": 701.3925321353742,
+      "y1": 461.18456265834084,
+      "x2": 943.081292300417,
+      "y2": 767.2042417138545,
+      "confidence": 0.8680685265837702,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.2619146341590217,
+      "sigma_m": 0.04974338619246661,
+      "raw_fused_m": 2.161361128851004,
+      "tof_m": 2.154367514739283,
+      "visual_m": 2.231303769558852,
+      "source": "FUSED",
+      "tof_weight": 0.9090985891096153
+    },
+    "spatial": {
+      "bunch_lat": 0.6010426607097242,
+      "bunch_lon": 101.0745556130104,
+      "bunch_height_m": 3.4448539490097025,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.047451509371706,
+      "theta_deg": 45.0054803817045,
+      "radius_m": 0.8,
+      "x_m": 0.5657395305711214,
+      "y_m": 0.5656313141518663,
+      "z_m": 3.4448539490097025,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.445274,
+      "lat": 0.6010577624187551,
+      "lon": 101.07457060796024,
+      "alt_agl_m": 3.5454369612110144,
+      "heading_deg": 224.91048566992623,
+      "pitch_deg": -0.5718182498514912,
+      "roll_deg": 0.41032535336292836,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.2619146341590217
+    }
+  },
+  {
+    "timestamp": 5.1999999999999975,
+    "bbox": {
+      "x1": 692.5391048887723,
+      "y1": 467.44996456333007,
+      "x2": 944.2697661363293,
+      "y2": 764.9531296066149,
+      "confidence": 0.9233812326783023,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.230908005906067,
+      "sigma_m": 0.05136325139088347,
+      "raw_fused_m": 2.2454450579520016,
+      "tof_m": 2.2478338820034787,
+      "visual_m": 2.215074584747355,
+      "source": "FUSED",
+      "tof_weight": 0.9270795086719805
+    },
+    "spatial": {
+      "bunch_lat": 0.6010472439110656,
+      "bunch_lon": 101.07455493761512,
+      "bunch_height_m": 3.5816238720561238,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.7852848826745973,
+      "theta_deg": 39.85107852818271,
+      "radius_m": 0.8,
+      "x_m": 0.5126354887611271,
+      "y_m": 0.61417005435192,
+      "z_m": 3.5816238720561238,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.5452743,
+      "lat": 0.6010634219839732,
+      "lon": 101.07456836118597,
+      "alt_agl_m": 3.664052729945209,
+      "heading_deg": 219.9183686613298,
+      "pitch_deg": -0.05106385709048054,
+      "roll_deg": -0.5099924267611631,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.23090800590606708
+    }
+  },
+  {
+    "timestamp": 5.299999999999997,
+    "bbox": {
+      "x1": 698.280438445562,
+      "y1": 460.9065109917934,
+      "x2": 944.1802090975709,
+      "y2": 769.8143086182531,
+      "confidence": 0.8906538390632208,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.184053510077905,
+      "sigma_m": 0.0513428617922839,
+      "raw_fused_m": 2.165642685969649,
+      "tof_m": 2.1630550101244777,
+      "visual_m": 2.20188692050479,
+      "source": "FUSED",
+      "tof_weight": 0.9333621287279347
+    },
+    "spatial": {
+      "bunch_lat": 0.6010414667329967,
+      "bunch_lon": 101.07455570813698,
+      "bunch_height_m": 3.3002712131860155,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.1265975809497912,
+      "theta_deg": 42.46326063571723,
+      "radius_m": 0.8,
+      "x_m": 0.54009384773336,
+      "y_m": 0.59016831128126,
+      "z_m": 3.3002712131860155,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.6452742,
+      "lat": 0.6010566933027405,
+      "lon": 101.0745695499349,
+      "alt_agl_m": 3.420289051090389,
+      "heading_deg": 222.4113268027017,
+      "pitch_deg": -1.0300907830072386,
+      "roll_deg": -0.04518222053386464,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.18405351007790482
+    }
+  },
+  {
+    "timestamp": 5.399999999999997,
+    "bbox": {
+      "x1": 693.9405103902028,
+      "y1": 453.82739898698355,
+      "x2": 943.624592508978,
+      "y2": 778.278455473682,
+      "confidence": 0.7859094076700202,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.14330468843551,
+      "sigma_m": 0.05196714434942958,
+      "raw_fused_m": 2.1393801371922834,
+      "tof_m": 2.140096330532096,
+      "visual_m": 2.1308868584117118,
+      "source": "FUSED",
+      "tof_weight": 0.922232965098237
+    },
+    "spatial": {
+      "bunch_lat": 0.6010447350776992,
+      "bunch_lon": 101.07455714540234,
+      "bunch_height_m": 3.409871088101602,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.7720450316977296,
+      "theta_deg": 48.842708016897234,
+      "radius_m": 0.8,
+      "x_m": 0.6023245471929926,
+      "y_m": 0.5265027443886275,
+      "z_m": 3.409871088101602,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.7452743,
+      "lat": 0.6010580756686607,
+      "lon": 101.07457231999827,
+      "alt_agl_m": 3.508108689728848,
+      "heading_deg": 228.89408322526475,
+      "pitch_deg": -0.4633015182271831,
+      "roll_deg": -0.678399360143729,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.14330468843551003
+    }
+  },
+  {
+    "timestamp": 5.4999999999999964,
+    "bbox": {
+      "x1": 685.3503330260903,
+      "y1": 456.53391713026247,
+      "x2": 950.8464603291297,
+      "y2": 771.0985225813279,
+      "confidence": 0.8541014505857459,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0879902451965187,
+      "sigma_m": 0.04597722582556354,
+      "raw_fused_m": 2.071273322612122,
+      "tof_m": 2.0700740306215173,
+      "visual_m": 2.0977837117100675,
+      "source": "FUSED",
+      "tof_weight": 0.9567193867453047
+    },
+    "spatial": {
+      "bunch_lat": 0.6010429606649347,
+      "bunch_lon": 101.07455876271517,
+      "bunch_height_m": 3.298779345622977,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.7693788223907183,
+      "theta_deg": 46.03251843349136,
+      "radius_m": 0.8,
+      "x_m": 0.575787152329794,
+      "y_m": 0.555399995689545,
+      "z_m": 3.298779345622977,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241127.8452742,
+      "lat": 0.601056690357546,
+      "lon": 101.07457291337276,
+      "alt_agl_m": 3.3840678420636996,
+      "heading_deg": 226.11366539786954,
+      "pitch_deg": -0.22586617585157365,
+      "roll_deg": -0.5345111648873244,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.08799024519651866
+    }
+  },
+  {
+    "timestamp": 5.599999999999996,
+    "bbox": {
+      "x1": 687.2760302800173,
+      "y1": 450.1423823814823,
+      "x2": 952.4843600124439,
+      "y2": 772.4134203756241,
+      "confidence": 0.9363100560987824,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0793075082075596,
+      "sigma_m": 0.04342242944263948,
+      "raw_fused_m": 2.1254112534238416,
+      "tof_m": 2.1278138020378066,
+      "visual_m": 2.0752501404733934,
+      "source": "FUSED",
+      "tof_weight": 0.9542925941142639
+    },
+    "spatial": {
+      "bunch_lat": 0.6010480889219837,
+      "bunch_lon": 101.07454992071402,
+      "bunch_height_m": 3.472910026618036,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.2457296426883984,
+      "theta_deg": 44.766121005003924,
+      "radius_m": 0.8,
+      "x_m": 0.5633716140974692,
+      "y_m": 0.5679898101455804,
+      "z_m": 3.472910026618036,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241127.945274,
+      "lat": 0.6010620823135797,
+      "lon": 101.07456371495455,
+      "alt_agl_m": 3.5257704025668843,
+      "heading_deg": 224.77248588480037,
+      "pitch_deg": 0.5232114478237047,
+      "roll_deg": -0.37533203127072534,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.07930750820755961
+    }
+  },
+  {
+    "timestamp": 5.799999999999995,
+    "bbox": {
+      "x1": 685.7827915257201,
+      "y1": 450.43931910345367,
+      "x2": 955.4522614000348,
+      "y2": 782.3248978276966,
+      "confidence": 0.8499147408272164,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9709833387349909,
+      "sigma_m": 0.05882995242100194,
+      "raw_fused_m": 1.8695321114799928,
+      "tof_m": 1.844446207830999,
+      "visual_m": 2.0283876058456656,
+      "source": "FUSED",
+      "tof_weight": 0.8636201316302193
+    },
+    "spatial": {
+      "bunch_lat": 0.6010458765123894,
+      "bunch_lon": 101.07456004881145,
+      "bunch_height_m": 3.4815944042087392,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.44094032658173,
+      "theta_deg": 43.008800283968185,
+      "radius_m": 0.8,
+      "x_m": 0.5456885468056194,
+      "y_m": 0.5849991537473976,
+      "z_m": 3.4815944042087392,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.1452742,
+      "lat": 0.6010595748268746,
+      "lon": 101.07457273537788,
+      "alt_agl_m": 3.5648495056552476,
+      "heading_deg": 222.98282354325102,
+      "pitch_deg": -0.07459458047738513,
+      "roll_deg": 0.3418776143452343,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.029016661265009125
+    }
+  },
+  {
+    "timestamp": 5.899999999999995,
+    "bbox": {
+      "x1": 689.3391010515757,
+      "y1": 456.25865592394086,
+      "x2": 956.5039575246954,
+      "y2": 785.5364363104303,
+      "confidence": 0.8894118983349536,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.963160799857421,
+      "sigma_m": 0.06091058907917137,
+      "raw_fused_m": 2.0361379028008084,
+      "tof_m": 2.0348274382135685,
+      "visual_m": 2.045958057901103,
+      "source": "FUSED",
+      "tof_weight": 0.882264903120588
+    },
+    "spatial": {
+      "bunch_lat": 0.6010473797786489,
+      "bunch_lon": 101.07455423083941,
+      "bunch_height_m": 3.5992152016617367,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.8569752183121464,
+      "theta_deg": 43.49533091636658,
+      "radius_m": 0.8,
+      "x_m": 0.5506363696084927,
+      "y_m": 0.5803443705804162,
+      "z_m": 3.5992152016617367,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.2452743,
+      "lat": 0.6010609218918149,
+      "lon": 101.07456698107592,
+      "alt_agl_m": 3.6867406757344554,
+      "heading_deg": 223.37422414811178,
+      "pitch_deg": -0.0110962388268494,
+      "roll_deg": 0.6206224071432721,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.03683920014257902
+    }
+  },
+  {
+    "timestamp": 5.999999999999995,
+    "bbox": {
+      "x1": 684.0976405716682,
+      "y1": 443.91464252221533,
+      "x2": 957.5999264084185,
+      "y2": 788.4639777977626,
+      "confidence": 0.7946464747997899,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9576458893398436,
+      "sigma_m": 0.05972498582846676,
+      "raw_fused_m": 2.005669459755553,
+      "tof_m": 2.009025932015632,
+      "visual_m": 1.976859669685276,
+      "source": "FUSED",
+      "tof_weight": 0.8956524004683103
+    },
+    "spatial": {
+      "bunch_lat": 0.6010413026177065,
+      "bunch_lon": 101.07455816274631,
+      "bunch_height_m": 3.3754509259356564,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.947382183656501,
+      "theta_deg": 46.42615629209445,
+      "radius_m": 0.8,
+      "x_m": 0.5795892852325188,
+      "y_m": 0.551431102172935,
+      "z_m": 3.3754509259356564,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.3452742,
+      "lat": 0.6010541327730261,
+      "lon": 101.07457155350778,
+      "alt_agl_m": 3.4521137787882643,
+      "heading_deg": 226.3903511223497,
+      "pitch_deg": 0.10064451366862696,
+      "roll_deg": 0.23114058436322302,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.042354110660156374
+    }
+  },
+  {
+    "timestamp": 6.099999999999994,
+    "bbox": {
+      "x1": 680.2779994414279,
+      "y1": 448.7827865919133,
+      "x2": 949.7781638253542,
+      "y2": 785.5334900580846,
+      "confidence": 0.8352840544061374,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9510198320833085,
+      "sigma_m": 0.05800537332588279,
+      "raw_fused_m": 1.9869863138548212,
+      "tof_m": 1.98409850443474,
+      "visual_m": 2.014471791439541,
+      "source": "FUSED",
+      "tof_weight": 0.9049227230617263
+    },
+    "spatial": {
+      "bunch_lat": 0.6010466797010615,
+      "bunch_lon": 101.07455782725538,
+      "bunch_height_m": 3.466761241110613,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.576950111308863,
+      "theta_deg": 46.165587599837295,
+      "radius_m": 0.8,
+      "x_m": 0.5770755120382288,
+      "y_m": 0.5540612361515793,
+      "z_m": 3.466761241110613,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.445274,
+      "lat": 0.6010595180960219,
+      "lon": 101.0745711171268,
+      "alt_agl_m": 3.5652262818636125,
+      "heading_deg": 226.37541453543497,
+      "pitch_deg": -0.46896312401313967,
+      "roll_deg": -0.12466988702004293,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.048980167916691464
+    }
+  },
+  {
+    "timestamp": 6.199999999999994,
+    "bbox": {
+      "x1": 680.1692333832174,
+      "y1": 450.243502194548,
+      "x2": 958.774145369102,
+      "y2": 781.6896540401838,
+      "confidence": 0.940344978866121,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9197698043785847,
+      "sigma_m": 0.051919160238496534,
+      "raw_fused_m": 1.9122106662254754,
+      "tof_m": 1.9065725630362986,
+      "visual_m": 1.9953076608038074,
+      "source": "FUSED",
+      "tof_weight": 0.9364614078191597
+    },
+    "spatial": {
+      "bunch_lat": 0.6010446052820282,
+      "bunch_lon": 101.07455471584366,
+      "bunch_height_m": 3.513420031046217,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.9924813584336194,
+      "theta_deg": 46.62837935112361,
+      "radius_m": 0.8,
+      "x_m": 0.5815319242290772,
+      "y_m": 0.549382035656816,
+      "z_m": 3.513420031046217,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.5452743,
+      "lat": 0.6010571559677658,
+      "lon": 101.07456791170709,
+      "alt_agl_m": 3.561575843501009,
+      "heading_deg": 226.65068646628754,
+      "pitch_deg": 0.9017192308793139,
+      "roll_deg": 0.08788636499610804,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.08023019562141531
+    }
+  },
+  {
+    "timestamp": 6.299999999999994,
+    "bbox": {
+      "x1": 687.8268764076834,
+      "y1": 443.89043701577157,
+      "x2": 956.2400340159661,
+      "y2": 780.6813802002118,
+      "confidence": 0.8236182390096735,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9263059191275256,
+      "sigma_m": 0.04206171045244603,
+      "raw_fused_m": 1.9510014108445353,
+      "tof_m": 1.9486381414361948,
+      "visual_m": 2.0184078719909793,
+      "source": "FUSED",
+      "tof_weight": 0.9661275829855077
+    },
+    "spatial": {
+      "bunch_lat": 0.6010397094706753,
+      "bunch_lon": 101.0745529517761,
+      "bunch_height_m": 3.4702549114988464,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.485057434629765,
+      "theta_deg": 44.21802783528551,
+      "radius_m": 0.8,
+      "x_m": 0.5579125125904788,
+      "y_m": 0.5733529700760073,
+      "z_m": 3.4702549114988464,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.6452742,
+      "lat": 0.6010528375052163,
+      "lon": 101.07456565207511,
+      "alt_agl_m": 3.5458096033756896,
+      "heading_deg": 224.13412399705248,
+      "pitch_deg": -0.024559519665674576,
+      "roll_deg": -0.7112850721575267,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.07369408087247442
+    }
+  },
+  {
+    "timestamp": 6.399999999999993,
+    "bbox": {
+      "x1": 687.9873565712686,
+      "y1": 447.88997437303885,
+      "x2": 957.1728702015379,
+      "y2": 789.5151000505679,
+      "confidence": 0.7866775936933804,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.949821302059652,
+      "sigma_m": 0.03598591274720091,
+      "raw_fused_m": 1.9874288644848916,
+      "tof_m": 1.9870523694449589,
+      "visual_m": 2.001015933816515,
+      "source": "FUSED",
+      "tof_weight": 0.9730373255771576
+    },
+    "spatial": {
+      "bunch_lat": 0.6010434258405907,
+      "bunch_lon": 101.07455722034592,
+      "bunch_height_m": 3.2224489526699087,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.85869986541368,
+      "theta_deg": 47.374919685573445,
+      "radius_m": 0.8,
+      "x_m": 0.5886405799502825,
+      "y_m": 0.541758495674775,
+      "z_m": 3.2224489526699087,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.7452743,
+      "lat": 0.6010559731624868,
+      "lon": 101.07457076321269,
+      "alt_agl_m": 3.3289369018803647,
+      "heading_deg": 227.26567627086348,
+      "pitch_deg": -0.6322722041699433,
+      "roll_deg": -0.1487892895017917,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.050178697940348016
+    }
+  },
+  {
+    "timestamp": 6.499999999999993,
+    "bbox": {
+      "x1": 681.6736494765685,
+      "y1": 442.3757877676295,
+      "x2": 955.0656731636503,
+      "y2": 782.7933683973881,
+      "confidence": 0.9495554428423667,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9822384959810244,
+      "sigma_m": 0.03621502560907136,
+      "raw_fused_m": 2.049087210036181,
+      "tof_m": 2.0514640243282782,
+      "visual_m": 1.9892753346002567,
+      "source": "FUSED",
+      "tof_weight": 0.9617806018667988
+    },
+    "spatial": {
+      "bunch_lat": 0.6010456683688661,
+      "bunch_lon": 101.07455692473737,
+      "bunch_height_m": 3.415012322154798,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.7227802011834874,
+      "theta_deg": 44.994858990026955,
+      "radius_m": 0.8,
+      "x_m": 0.5656346651043652,
+      "y_m": 0.5657361802397586,
+      "z_m": 3.415012322154798,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.8452742,
+      "lat": 0.6010589786183921,
+      "lon": 101.07457014993459,
+      "alt_agl_m": 3.504638538868998,
+      "heading_deg": 225.0642853991921,
+      "pitch_deg": -0.4019642076406081,
+      "roll_deg": -0.23431452505823694,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.017761504018975582
+    }
+  },
+  {
+    "timestamp": 6.5999999999999925,
+    "bbox": {
+      "x1": 690.2226776863947,
+      "y1": 444.7497741802747,
+      "x2": 952.7971981333811,
+      "y2": 784.9719788783058,
+      "confidence": 0.8334997624108599,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9782083825003376,
+      "sigma_m": 0.03662815772364238,
+      "raw_fused_m": 1.9698591020072724,
+      "tof_m": 1.9676329257091232,
+      "visual_m": 2.0293690317247455,
+      "source": "FUSED",
+      "tof_weight": 0.9639404484373215
+    },
+    "spatial": {
+      "bunch_lat": 0.6010466748647086,
+      "bunch_lon": 101.07455542076018,
+      "bunch_height_m": 3.456309130079961,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.7871242312240447,
+      "theta_deg": 43.006208862124254,
+      "radius_m": 0.8,
+      "x_m": 0.5456620874123214,
+      "y_m": 0.5850238340109128,
+      "z_m": 3.456309130079961,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241128.945274,
+      "lat": 0.6010604180514382,
+      "lon": 101.07456816723104,
+      "alt_agl_m": 3.5075749377771652,
+      "heading_deg": 222.943162483118,
+      "pitch_deg": 0.7451286897759788,
+      "roll_deg": -0.8409979051713726,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.021791617499662408
+    }
+  },
+  {
+    "timestamp": 6.699999999999992,
+    "bbox": {
+      "x1": 685.4033502127439,
+      "y1": 452.64475163516164,
+      "x2": 955.8631258419019,
+      "y2": 788.013776993694,
+      "confidence": 0.9280485814139745,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.95812356180932,
+      "sigma_m": 0.035622640715188614,
+      "raw_fused_m": 1.9335353954080263,
+      "tof_m": 1.9309514664763066,
+      "visual_m": 2.0149972399951355,
+      "source": "FUSED",
+      "tof_weight": 0.9692556945633812
+    },
+    "spatial": {
+      "bunch_lat": 0.6010457554046411,
+      "bunch_lon": 101.07456093517186,
+      "bunch_height_m": 3.2320695187842383,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.3799951816075926,
+      "theta_deg": 47.24546922327909,
+      "radius_m": 0.8,
+      "x_m": 0.5874150637061154,
+      "y_m": 0.5430870491285357,
+      "z_m": 3.2320695187842383,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241129.0452743,
+      "lat": 0.6010583839306345,
+      "lon": 101.0745744954596,
+      "alt_agl_m": 3.3544937836897746,
+      "heading_deg": 227.22006507110592,
+      "pitch_deg": -1.007433299908887,
+      "roll_deg": 0.4191796214163513,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.04187643819067999
+    }
+  },
+  {
+    "timestamp": 6.799999999999992,
+    "bbox": {
+      "x1": 688.0749430043901,
+      "y1": 445.7971393667803,
+      "x2": 952.8570603995096,
+      "y2": 778.874783749859,
+      "confidence": 0.8516020621938829,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9720365790693677,
+      "sigma_m": 0.03471807843876629,
+      "raw_fused_m": 1.9957515394524208,
+      "tof_m": 1.9943522683912582,
+      "visual_m": 2.0434721378954923,
+      "source": "FUSED",
+      "tof_weight": 0.9715131356152722
+    },
+    "spatial": {
+      "bunch_lat": 0.6010443663794592,
+      "bunch_lon": 101.07455950854241,
+      "bunch_height_m": 3.4174257066454086,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.601079682417763,
+      "theta_deg": 45.84704615599685,
+      "radius_m": 0.8,
+      "x_m": 0.5739862522961097,
+      "y_m": 0.5572609641586846,
+      "z_m": 3.4174257066454086,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "IN_RANGE",
+    "telemetry": {
+      "timestamp": 1797241129.1452742,
+      "lat": 0.6010574196386982,
+      "lon": 101.07457286702952,
+      "alt_agl_m": 3.484726607056087,
+      "heading_deg": 225.82784260397258,
+      "pitch_deg": 0.20383683260474944,
+      "roll_deg": -0.17494400532409024,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.02796342093063231
+    }
+  },
+  {
+    "timestamp": 6.8999999999999915,
+    "bbox": {
+      "x1": 688.3289779523348,
+      "y1": 450.56709760216495,
+      "x2": 953.9868461797997,
+      "y2": 781.5957609827724,
+      "confidence": 0.965480334466757,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9847699523049975,
+      "sigma_m": 0.03435022234062195,
+      "raw_fused_m": 2.001615495550651,
+      "tof_m": 2.000287648745931,
+      "visual_m": 2.0464460766643797,
+      "source": "FUSED",
+      "tof_weight": 0.9712328416585984
+    },
+    "spatial": {
+      "bunch_lat": 0.6010413706855207,
+      "bunch_lon": 101.07454860609748,
+      "bunch_height_m": 3.3995545203289597,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.74766795007932,
+      "theta_deg": 44.00889352095527,
+      "radius_m": 0.8,
+      "x_m": 0.5558160151148165,
+      "y_m": 0.5753855727613322,
+      "z_m": 3.3995545203289597,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.2452743,
+      "lat": 0.6010549319206194,
+      "lon": 101.07456160653715,
+      "alt_agl_m": 3.499282225328467,
+      "heading_deg": 223.9600444722427,
+      "pitch_deg": -0.5386184244518905,
+      "roll_deg": 0.6613516412654684,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.015230047695002469
+    }
+  },
+  {
+    "timestamp": 6.999999999999991,
+    "bbox": {
+      "x1": 685.3798990107866,
+      "y1": 448.461906680744,
+      "x2": 955.805128302722,
+      "y2": 784.2392335876478,
+      "confidence": 0.9565666260763469,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0241649156576553,
+      "sigma_m": 0.03790714521391767,
+      "raw_fused_m": 2.1092227949096647,
+      "tof_m": 2.114525642743567,
+      "visual_m": 2.013913113579707,
+      "source": "FUSED",
+      "tof_weight": 0.947294359082598
+    },
+    "spatial": {
+      "bunch_lat": 0.6010417206158335,
+      "bunch_lon": 101.07455417194818,
+      "bunch_height_m": 3.1412160959134225,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.236689687633106,
+      "theta_deg": 44.97669473459706,
+      "radius_m": 0.8,
+      "x_m": 0.5654552835685068,
+      "y_m": 0.5659154727381639,
+      "z_m": 3.1412160959134225,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.3452742,
+      "lat": 0.6010553060182843,
+      "lon": 101.07456765690561,
+      "alt_agl_m": 3.234985087660809,
+      "heading_deg": 224.95165831946915,
+      "pitch_deg": -0.3573665221507899,
+      "roll_deg": -0.07187404790581389,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.024164915657655328
+    }
+  },
+  {
+    "timestamp": 7.099999999999991,
+    "bbox": {
+      "x1": 685.5490551715446,
+      "y1": 449.1268605810151,
+      "x2": 953.2530126316549,
+      "y2": 789.001784709068,
+      "confidence": 0.9280726473903687,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.036714081703484,
+      "sigma_m": 0.04899282885216825,
+      "raw_fused_m": 2.011695244298532,
+      "tof_m": null,
+      "visual_m": 2.011695244298532,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010335633572033,
+      "bunch_lon": 101.07455696071877,
+      "bunch_height_m": 3.317849078739526,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.7017736084468664,
+      "theta_deg": 43.22677943620397,
+      "radius_m": 0.8,
+      "x_m": 0.5479101946453193,
+      "y_m": 0.5829188782358384,
+      "z_m": 3.317849078739526,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.445274,
+      "lat": 0.601047643398613,
+      "lon": 101.0745701098539,
+      "alt_agl_m": 3.398144157862383,
+      "heading_deg": 223.2518027404946,
+      "pitch_deg": 0.11545555823360786,
+      "roll_deg": -0.11795276405221691,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.03671408170348389
+    }
+  },
+  {
+    "timestamp": 7.19999999999999,
+    "bbox": {
+      "x1": 678.6142720538429,
+      "y1": 449.8167575005391,
+      "x2": 955.4415575916568,
+      "y2": 785.02581835775,
+      "confidence": 0.8841509585988159,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0443758084549803,
+      "sigma_m": 0.04627292315173388,
+      "raw_fused_m": 2.038064219207978,
+      "tof_m": 2.040615157138111,
+      "visual_m": 1.9914900558193664,
+      "source": "FUSED",
+      "tof_weight": 0.9480726174266519
+    },
+    "spatial": {
+      "bunch_lat": 0.6010360987900094,
+      "bunch_lon": 101.0745543889301,
+      "bunch_height_m": 3.1094631776062776,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6565831013623282,
+      "theta_deg": 45.11744256719385,
+      "radius_m": 0.8,
+      "x_m": 0.5668437548323237,
+      "y_m": 0.564524718331795,
+      "z_m": 3.1094631776062776,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.0"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.5452743,
+      "lat": 0.6010497819196943,
+      "lon": 101.07456804040548,
+      "alt_agl_m": 3.1917656949606847,
+      "heading_deg": 225.24289765067036,
+      "pitch_deg": -0.00424357914830747,
+      "roll_deg": -0.03173476168849024,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.04437580845498035
+    }
+  },
+  {
+    "timestamp": 7.29999999999999,
+    "bbox": {
+      "x1": 688.4521936056067,
+      "y1": 448.79777009103503,
+      "x2": 953.5010763609598,
+      "y2": 781.7558910164156,
+      "confidence": 0.8728296468744307,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0505393470277204,
+      "sigma_m": 0.04001833936175653,
+      "raw_fused_m": 2.0456307002321377,
+      "tof_m": 2.0457231633367994,
+      "visual_m": 2.0428245374808567,
+      "source": "FUSED",
+      "tof_weight": 0.9681010557218955
+    },
+    "spatial": {
+      "bunch_lat": 0.6010445677954903,
+      "bunch_lon": 101.07455454045132,
+      "bunch_height_m": 3.3336501648401833,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.00506793728217,
+      "theta_deg": 43.797457065038486,
+      "radius_m": 0.8,
+      "x_m": 0.5536889116816545,
+      "y_m": 0.5774327571941041,
+      "z_m": 3.3336501648401833,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.6452742,
+      "lat": 0.6010586039050458,
+      "lon": 101.07456790992572,
+      "alt_agl_m": 3.420211849587435,
+      "heading_deg": 223.75624470245464,
+      "pitch_deg": -0.20397875880825414,
+      "roll_deg": -0.04439953900568897,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.05053934702772045
+    }
+  },
+  {
+    "timestamp": 7.39999999999999,
+    "bbox": {
+      "x1": 688.5497595772317,
+      "y1": 448.7982328794984,
+      "x2": 954.1940231374824,
+      "y2": 783.2131009403813,
+      "confidence": 0.9280217696209035,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0291681977764022,
+      "sigma_m": 0.03732447278748956,
+      "raw_fused_m": 1.9913385442705327,
+      "tof_m": 1.9898336746038778,
+      "visual_m": 2.0360612336110573,
+      "source": "FUSED",
+      "tof_weight": 0.9674464821639978
+    },
+    "spatial": {
+      "bunch_lat": 0.6010440313669094,
+      "bunch_lon": 101.07455675445202,
+      "bunch_height_m": 3.4958557091953772,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.8534391659470333,
+      "theta_deg": 46.35208708414018,
+      "radius_m": 0.8,
+      "x_m": 0.5788759377106429,
+      "y_m": 0.5521799061353317,
+      "z_m": 3.4958557091953772,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.7452743,
+      "lat": 0.6010573275470614,
+      "lon": 101.07457060276657,
+      "alt_agl_m": 3.540495398834427,
+      "heading_deg": 226.294154130274,
+      "pitch_deg": 0.951339840292303,
+      "roll_deg": -0.17516476217595178,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.029168197776402227
+    }
+  },
+  {
+    "timestamp": 7.499999999999989,
+    "bbox": {
+      "x1": 684.8997526068893,
+      "y1": 446.888377660395,
+      "x2": 954.8884411002241,
+      "y2": 785.0467007534165,
+      "confidence": 0.9659689286135735,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.0029859893297606,
+      "sigma_m": 0.038431552995223724,
+      "raw_fused_m": 1.9496616620565743,
+      "tof_m": 1.9468297534403463,
+      "visual_m": 2.008448113694548,
+      "source": "FUSED",
+      "tof_weight": 0.9540411558414527
+    },
+    "spatial": {
+      "bunch_lat": 0.6010349239182075,
+      "bunch_lon": 101.0745558018743,
+      "bunch_height_m": 3.4437403630734806,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.6565305606443244,
+      "theta_deg": 44.03546622160877,
+      "radius_m": 0.8,
+      "x_m": 0.5560828082931626,
+      "y_m": 0.5751277339172488,
+      "z_m": 3.4437403630734806,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.8452742,
+      "lat": 0.6010486007712197,
+      "lon": 101.07456893516198,
+      "alt_agl_m": 3.5121346829358715,
+      "heading_deg": 224.03993368076505,
+      "pitch_deg": 0.31483737414053686,
+      "roll_deg": 0.1702603940706746,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.0029859893297605744
+    }
+  },
+  {
+    "timestamp": 7.599999999999989,
+    "bbox": {
+      "x1": 681.571759052515,
+      "y1": 450.61616870621515,
+      "x2": 959.3570360649064,
+      "y2": 785.1470748383986,
+      "confidence": 0.9184831909226155,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9983367688385123,
+      "sigma_m": 0.048892335034775136,
+      "raw_fused_m": 1.9897912641648958,
+      "tof_m": null,
+      "visual_m": 1.9897912641648958,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010407714095045,
+      "bunch_lon": 101.07455288771736,
+      "bunch_height_m": 3.3084536637688085,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.41491509757282,
+      "theta_deg": 46.4210247465337,
+      "radius_m": 0.8,
+      "x_m": 0.5795398954339618,
+      "y_m": 0.5514830093487856,
+      "z_m": 3.3084536637688085,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241129.945274,
+      "lat": 0.6010538513800187,
+      "lon": 101.07456653427403,
+      "alt_agl_m": 3.411213686577046,
+      "heading_deg": 226.40196294680229,
+      "pitch_deg": -0.5458453856469137,
+      "roll_deg": 0.3943665094191321,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.0016632311614876993
+    }
+  },
+  {
+    "timestamp": 7.699999999999989,
+    "bbox": {
+      "x1": 682.5643879133755,
+      "y1": 451.1294425408121,
+      "x2": 957.4462099285378,
+      "y2": 782.8477541582631,
+      "confidence": 0.9516738499333343,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.9726042655018527,
+      "sigma_m": 0.04043777489311164,
+      "raw_fused_m": 1.9572798481206428,
+      "tof_m": 1.9556371179560799,
+      "visual_m": 2.0088456149285436,
+      "source": "FUSED",
+      "tof_weight": 0.9691265444800473
+    },
+    "spatial": {
+      "bunch_lat": 0.6010421972959249,
+      "bunch_lon": 101.07455358145776,
+      "bunch_height_m": 3.352831160603441,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.2469857446282018,
+      "theta_deg": 41.40535412889665,
+      "radius_m": 0.8,
+      "x_m": 0.529105566558919,
+      "y_m": 0.600039414902359,
+      "z_m": 3.352831160603441,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241130.0452743,
+      "lat": 0.6010562535901343,
+      "lon": 101.07456590176821,
+      "alt_agl_m": 3.428960698059604,
+      "heading_deg": 221.40478254788133,
+      "pitch_deg": 0.1466362670432487,
+      "roll_deg": -0.4774887030856789,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.02739573449814725
+    }
+  },
+  {
+    "timestamp": 7.799999999999988,
+    "bbox": {
+      "x1": 682.3089670477141,
+      "y1": 442.59365108800324,
+      "x2": 957.1090083709757,
+      "y2": 781.8753901516172,
+      "confidence": 0.8075103785217245,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 1.963811303097265,
+      "sigma_m": 0.050658842716624304,
+      "raw_fused_m": 1.9874016807902004,
+      "tof_m": null,
+      "visual_m": 1.9874016807902004,
+      "source": "VISUAL_ONLY",
+      "tof_weight": 0.0
+    },
+    "spatial": {
+      "bunch_lat": 0.6010406055602905,
+      "bunch_lon": 101.07455447529267,
+      "bunch_height_m": 3.3342717130809345,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 3.293351266481432,
+      "theta_deg": 44.52923120456319,
+      "radius_m": 0.8,
+      "x_m": 0.5610184477801822,
+      "y_m": 0.5703142127374304,
+      "z_m": 3.3342717130809345,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241130.1452742,
+      "lat": 0.6010539123409476,
+      "lon": 101.07456746988309,
+      "alt_agl_m": 3.421490444905771,
+      "heading_deg": 224.54015646407882,
+      "pitch_deg": -0.35190851844010484,
+      "roll_deg": 0.4906776724272859,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": -0.03618869690273496
+    }
+  },
+  {
+    "timestamp": 7.899999999999988,
+    "bbox": {
+      "x1": 683.1558995372999,
+      "y1": 444.6958840344542,
+      "x2": 953.7584649487555,
+      "y2": 785.7408151554706,
+      "confidence": 0.8653287770822242,
+      "class_name": "bunch_ripe",
+      "track_id": 1
+    },
+    "ranging": {
+      "distance_m": 2.026393005138308,
+      "sigma_m": 0.05003347445554623,
+      "raw_fused_m": 2.1392173545892454,
+      "tof_m": 2.1501000562471244,
+      "visual_m": 1.9976017209313737,
+      "source": "FUSED",
+      "tof_weight": 0.928637242922384
+    },
+    "spatial": {
+      "bunch_lat": 0.6010403420121616,
+      "bunch_lon": 101.07455897049243,
+      "bunch_height_m": 3.411800479520009,
+      "tree_id": "KMP-TPG-001-R02-P01",
+      "tree_lat": 0.60105571,
+      "tree_lon": 101.07457112,
+      "tree_match_dist_m": 2.968823458936796,
+      "theta_deg": 44.27937563088142,
+      "radius_m": 0.8,
+      "x_m": 0.5585260937437003,
+      "y_m": 0.572755272876124,
+      "z_m": 3.411800479520009,
+      "sector": "NE",
+      "cartesian_id": "NE-Z3.5"
+    },
+    "hover_state": "HOVER_LOCK",
+    "telemetry": {
+      "timestamp": 1797241130.2452743,
+      "lat": 0.6010541104760896,
+      "lon": 101.07457229803289,
+      "alt_agl_m": 3.5070466773388542,
+      "heading_deg": 224.34414842774163,
+      "pitch_deg": -0.44314838443222515,
+      "roll_deg": 0.6358582137573525,
+      "gps_fix": 3
+    },
+    "extras": {
+      "primary": true,
+      "correction_m": 0.026393005138308112
+    }
+  }
+]

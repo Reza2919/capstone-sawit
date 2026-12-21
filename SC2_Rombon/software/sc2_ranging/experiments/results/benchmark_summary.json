@@ -1,0 +1,53 @@
+{
+  "indoor": {
+    "fused_mae": 0.09267127933928718,
+    "fused_rmse": 0.14079390506425213,
+    "visual_mae": 0.17720718927779322,
+    "visual_rmse": 0.21785801726930468,
+    "tof_availability": 0.6458715596330276,
+    "tof_mae": 0.06254840937833649,
+    "tof_rmse": 0.12549133140775298,
+    "n_bunches": 30,
+    "lock_rate": 0.9666666666666667,
+    "tree_match_rate": 1.0,
+    "bunch_pos_err_m": 1.3664858017211519,
+    "theta_mae_deg": 1.7791795400468196,
+    "z_mae_m": 0.08616616563819718,
+    "lock_depth_mae_m": 0.058222914760937425,
+    "cid_match_rate": 0.8275862068965517
+  },
+  "shade": {
+    "fused_mae": 0.09564852759352017,
+    "fused_rmse": 0.1383844102270654,
+    "visual_mae": 0.17720718927779322,
+    "visual_rmse": 0.21785801726930468,
+    "tof_availability": 0.544954128440367,
+    "tof_mae": 0.06787159962870501,
+    "tof_rmse": 0.1156580963262479,
+    "n_bunches": 30,
+    "lock_rate": 0.9666666666666667,
+    "tree_match_rate": 1.0,
+    "bunch_pos_err_m": 1.475213296744577,
+    "theta_mae_deg": 1.9077270933360069,
+    "z_mae_m": 0.08697595050248892,
+    "lock_depth_mae_m": 0.06201430130640413,
+    "cid_match_rate": 0.8275862068965517
+  },
+  "sun": {
+    "fused_mae": 0.17718102590115367,
+    "fused_rmse": 0.21691203237666826,
+    "visual_mae": 0.17720718927779322,
+    "visual_rmse": 0.21785801726930468,
+    "tof_availability": 0.027522935779816515,
+    "tof_mae": 0.0823141460158418,
+    "tof_rmse": 0.10135205120107145,
+    "n_bunches": 30,
+    "lock_rate": 0.8,
+    "tree_match_rate": 1.0,
+    "bunch_pos_err_m": 1.2953169794713044,
+    "theta_mae_deg": 1.774169306687881,
+    "z_mae_m": 0.10059099003519051,
+    "lock_depth_mae_m": 0.14632735651178932,
+    "cid_match_rate": 0.875
+  }
+}

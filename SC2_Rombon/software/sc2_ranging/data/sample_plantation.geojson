@@ -1,0 +1,4193 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "plot_id": "KMP-TPG-001",
+    "farmer_id": "PTN-0001",
+    "commodity": "oil_palm",
+    "planting_pattern": "triangular_9m"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       101.0745,
+       0.601
+      ],
+      [
+       101.07573974,
+       0.60105426
+      ],
+      [
+       101.07581161,
+       0.60233847
+      ],
+      [
+       101.07453593,
+       0.60227516
+      ],
+      [
+       101.0745,
+       0.601
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P01",
+    "block_id": "B01",
+    "row": 2,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07457112,
+     0.60105571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P02",
+    "block_id": "B01",
+    "row": 2,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07457464,
+     0.60113703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P03",
+    "block_id": "B01",
+    "row": 2,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07457817,
+     0.60121835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P04",
+    "block_id": "B01",
+    "row": 2,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0745817,
+     0.60129966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P05",
+    "block_id": "B01",
+    "row": 2,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07458522,
+     0.60138098
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P06",
+    "block_id": "B01",
+    "row": 2,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07458875,
+     0.60146229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P07",
+    "block_id": "B01",
+    "row": 2,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07459228,
+     0.60154361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P08",
+    "block_id": "B01",
+    "row": 2,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0745958,
+     0.60162492
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P09",
+    "block_id": "B01",
+    "row": 2,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07459933,
+     0.60170624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P10",
+    "block_id": "B01",
+    "row": 2,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07460286,
+     0.60178756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P11",
+    "block_id": "B01",
+    "row": 2,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07460639,
+     0.60186887
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P12",
+    "block_id": "B01",
+    "row": 2,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07460991,
+     0.60195019
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P13",
+    "block_id": "B01",
+    "row": 2,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07461344,
+     0.6020315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P14",
+    "block_id": "B01",
+    "row": 2,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07461697,
+     0.60211282
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R02-P15",
+    "block_id": "B01",
+    "row": 2,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07462049,
+     0.60219413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P01",
+    "block_id": "B01",
+    "row": 3,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07464283,
+     0.6010933
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P02",
+    "block_id": "B01",
+    "row": 3,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07464636,
+     0.60117461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P03",
+    "block_id": "B01",
+    "row": 3,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07464989,
+     0.60125593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P04",
+    "block_id": "B01",
+    "row": 3,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07465342,
+     0.60133724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P05",
+    "block_id": "B01",
+    "row": 3,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07465694,
+     0.60141856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P06",
+    "block_id": "B01",
+    "row": 3,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07466047,
+     0.60149988
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P07",
+    "block_id": "B01",
+    "row": 3,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.074664,
+     0.60158119
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P08",
+    "block_id": "B01",
+    "row": 3,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07466752,
+     0.60166251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P09",
+    "block_id": "B01",
+    "row": 3,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07467105,
+     0.60174382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P10",
+    "block_id": "B01",
+    "row": 3,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07467458,
+     0.60182514
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P11",
+    "block_id": "B01",
+    "row": 3,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0746781,
+     0.60190645
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P12",
+    "block_id": "B01",
+    "row": 3,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07468163,
+     0.60198777
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P13",
+    "block_id": "B01",
+    "row": 3,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07468516,
+     0.60206909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P14",
+    "block_id": "B01",
+    "row": 3,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07468868,
+     0.6021504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R03-P15",
+    "block_id": "B01",
+    "row": 3,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07469221,
+     0.60223172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P01",
+    "block_id": "B01",
+    "row": 4,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07471103,
+     0.60104956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P02",
+    "block_id": "B01",
+    "row": 4,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07471455,
+     0.60113088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P03",
+    "block_id": "B01",
+    "row": 4,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07471808,
+     0.6012122
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P04",
+    "block_id": "B01",
+    "row": 4,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07472161,
+     0.60129351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P05",
+    "block_id": "B01",
+    "row": 4,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07472513,
+     0.60137483
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P06",
+    "block_id": "B01",
+    "row": 4,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07472866,
+     0.60145614
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P07",
+    "block_id": "B01",
+    "row": 4,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07473219,
+     0.60153746
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P08",
+    "block_id": "B01",
+    "row": 4,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07473571,
+     0.60161877
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P09",
+    "block_id": "B01",
+    "row": 4,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07473924,
+     0.60170009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P10",
+    "block_id": "B01",
+    "row": 4,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07474277,
+     0.60178141
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P11",
+    "block_id": "B01",
+    "row": 4,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07474629,
+     0.60186272
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P12",
+    "block_id": "B01",
+    "row": 4,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07474982,
+     0.60194404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P13",
+    "block_id": "B01",
+    "row": 4,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07475335,
+     0.60202535
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P14",
+    "block_id": "B01",
+    "row": 4,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07475687,
+     0.60210667
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R04-P15",
+    "block_id": "B01",
+    "row": 4,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0747604,
+     0.60218798
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P01",
+    "block_id": "B01",
+    "row": 5,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07478274,
+     0.60108715
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P02",
+    "block_id": "B01",
+    "row": 5,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07478627,
+     0.60116846
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P03",
+    "block_id": "B01",
+    "row": 5,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0747898,
+     0.60124978
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P04",
+    "block_id": "B01",
+    "row": 5,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07479332,
+     0.6013311
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P05",
+    "block_id": "B01",
+    "row": 5,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07479685,
+     0.60141241
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P06",
+    "block_id": "B01",
+    "row": 5,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07480038,
+     0.60149373
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P07",
+    "block_id": "B01",
+    "row": 5,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0748039,
+     0.60157504
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P08",
+    "block_id": "B01",
+    "row": 5,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07480743,
+     0.60165636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P09",
+    "block_id": "B01",
+    "row": 5,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07481096,
+     0.60173767
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P10",
+    "block_id": "B01",
+    "row": 5,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07481448,
+     0.60181899
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P11",
+    "block_id": "B01",
+    "row": 5,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07481801,
+     0.6019003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P12",
+    "block_id": "B01",
+    "row": 5,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07482154,
+     0.60198162
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P13",
+    "block_id": "B01",
+    "row": 5,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07482506,
+     0.60206294
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P14",
+    "block_id": "B01",
+    "row": 5,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07482859,
+     0.60214425
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R05-P15",
+    "block_id": "B01",
+    "row": 5,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07483212,
+     0.60222557
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P01",
+    "block_id": "B01",
+    "row": 6,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07485093,
+     0.60104342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P02",
+    "block_id": "B01",
+    "row": 6,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07485446,
+     0.60112473
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P03",
+    "block_id": "B01",
+    "row": 6,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07485799,
+     0.60120605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P04",
+    "block_id": "B01",
+    "row": 6,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07486151,
+     0.60128736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P05",
+    "block_id": "B01",
+    "row": 6,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07486504,
+     0.60136868
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P06",
+    "block_id": "B01",
+    "row": 6,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07486857,
+     0.60144999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P07",
+    "block_id": "B01",
+    "row": 6,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07487209,
+     0.60153131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P08",
+    "block_id": "B01",
+    "row": 6,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07487562,
+     0.60161263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P09",
+    "block_id": "B01",
+    "row": 6,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07487915,
+     0.60169394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P10",
+    "block_id": "B01",
+    "row": 6,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07488267,
+     0.60177526
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P11",
+    "block_id": "B01",
+    "row": 6,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0748862,
+     0.60185657
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P12",
+    "block_id": "B01",
+    "row": 6,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07488973,
+     0.60193789
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P13",
+    "block_id": "B01",
+    "row": 6,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07489325,
+     0.6020192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P14",
+    "block_id": "B01",
+    "row": 6,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07489678,
+     0.60210052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P15",
+    "block_id": "B01",
+    "row": 6,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07490031,
+     0.60218184
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R06-P16",
+    "block_id": "B01",
+    "row": 6,
+    "col": 16
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07490383,
+     0.60226315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P01",
+    "block_id": "B01",
+    "row": 7,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07492265,
+     0.601081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P02",
+    "block_id": "B01",
+    "row": 7,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07492618,
+     0.60116231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P03",
+    "block_id": "B01",
+    "row": 7,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0749297,
+     0.60124363
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P04",
+    "block_id": "B01",
+    "row": 7,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07493323,
+     0.60132495
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P05",
+    "block_id": "B01",
+    "row": 7,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07493676,
+     0.60140626
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P06",
+    "block_id": "B01",
+    "row": 7,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07494028,
+     0.60148758
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P07",
+    "block_id": "B01",
+    "row": 7,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07494381,
+     0.60156889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P08",
+    "block_id": "B01",
+    "row": 7,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07494734,
+     0.60165021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P09",
+    "block_id": "B01",
+    "row": 7,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07495086,
+     0.60173152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P10",
+    "block_id": "B01",
+    "row": 7,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07495439,
+     0.60181284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P11",
+    "block_id": "B01",
+    "row": 7,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07495792,
+     0.60189416
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P12",
+    "block_id": "B01",
+    "row": 7,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07496144,
+     0.60197547
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P13",
+    "block_id": "B01",
+    "row": 7,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07496497,
+     0.60205679
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P14",
+    "block_id": "B01",
+    "row": 7,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0749685,
+     0.6021381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R07-P15",
+    "block_id": "B01",
+    "row": 7,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07497203,
+     0.60221942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P01",
+    "block_id": "B01",
+    "row": 8,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07499437,
+     0.60111858
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P02",
+    "block_id": "B01",
+    "row": 8,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07499789,
+     0.6011999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P03",
+    "block_id": "B01",
+    "row": 8,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07500142,
+     0.60128121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P04",
+    "block_id": "B01",
+    "row": 8,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07500495,
+     0.60136253
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P05",
+    "block_id": "B01",
+    "row": 8,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07500847,
+     0.60144384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P06",
+    "block_id": "B01",
+    "row": 8,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.075012,
+     0.60152516
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P07",
+    "block_id": "B01",
+    "row": 8,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07501553,
+     0.60160648
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P08",
+    "block_id": "B01",
+    "row": 8,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07501906,
+     0.60168779
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P09",
+    "block_id": "B01",
+    "row": 8,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07502258,
+     0.60176911
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P10",
+    "block_id": "B01",
+    "row": 8,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07502611,
+     0.60185042
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P11",
+    "block_id": "B01",
+    "row": 8,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07502964,
+     0.60193174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P12",
+    "block_id": "B01",
+    "row": 8,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07503316,
+     0.60201305
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P13",
+    "block_id": "B01",
+    "row": 8,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07503669,
+     0.60209437
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P14",
+    "block_id": "B01",
+    "row": 8,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07504022,
+     0.60217569
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R08-P15",
+    "block_id": "B01",
+    "row": 8,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07504374,
+     0.602257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P01",
+    "block_id": "B01",
+    "row": 9,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07506256,
+     0.60107485
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P02",
+    "block_id": "B01",
+    "row": 9,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07506609,
+     0.60115617
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P03",
+    "block_id": "B01",
+    "row": 9,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07506961,
+     0.60123748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P04",
+    "block_id": "B01",
+    "row": 9,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07507314,
+     0.6013188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P05",
+    "block_id": "B01",
+    "row": 9,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07507667,
+     0.60140011
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P06",
+    "block_id": "B01",
+    "row": 9,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07508019,
+     0.60148143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P07",
+    "block_id": "B01",
+    "row": 9,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07508372,
+     0.60156274
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P08",
+    "block_id": "B01",
+    "row": 9,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07508725,
+     0.60164406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P09",
+    "block_id": "B01",
+    "row": 9,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07509077,
+     0.60172537
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P10",
+    "block_id": "B01",
+    "row": 9,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0750943,
+     0.60180669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P11",
+    "block_id": "B01",
+    "row": 9,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07509783,
+     0.60188801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P12",
+    "block_id": "B01",
+    "row": 9,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07510135,
+     0.60196932
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P13",
+    "block_id": "B01",
+    "row": 9,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07510488,
+     0.60205064
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P14",
+    "block_id": "B01",
+    "row": 9,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07510841,
+     0.60213195
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R09-P15",
+    "block_id": "B01",
+    "row": 9,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07511193,
+     0.60221327
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P01",
+    "block_id": "B01",
+    "row": 10,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07513428,
+     0.60111243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P02",
+    "block_id": "B01",
+    "row": 10,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0751378,
+     0.60119375
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P03",
+    "block_id": "B01",
+    "row": 10,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07514133,
+     0.60127506
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P04",
+    "block_id": "B01",
+    "row": 10,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07514486,
+     0.60135638
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P05",
+    "block_id": "B01",
+    "row": 10,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07514838,
+     0.6014377
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P06",
+    "block_id": "B01",
+    "row": 10,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07515191,
+     0.60151901
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P07",
+    "block_id": "B01",
+    "row": 10,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07515544,
+     0.60160033
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P08",
+    "block_id": "B01",
+    "row": 10,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07515896,
+     0.60168164
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P09",
+    "block_id": "B01",
+    "row": 10,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07516249,
+     0.60176296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P10",
+    "block_id": "B01",
+    "row": 10,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07516602,
+     0.60184427
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P11",
+    "block_id": "B01",
+    "row": 10,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07516954,
+     0.60192559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P12",
+    "block_id": "B01",
+    "row": 10,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07517307,
+     0.60200691
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P13",
+    "block_id": "B01",
+    "row": 10,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0751766,
+     0.60208822
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P14",
+    "block_id": "B01",
+    "row": 10,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07518012,
+     0.60216954
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R10-P15",
+    "block_id": "B01",
+    "row": 10,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07518365,
+     0.60225085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P01",
+    "block_id": "B01",
+    "row": 11,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07520247,
+     0.6010687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P02",
+    "block_id": "B01",
+    "row": 11,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07520599,
+     0.60115002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P03",
+    "block_id": "B01",
+    "row": 11,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07520952,
+     0.60123133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P04",
+    "block_id": "B01",
+    "row": 11,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07521305,
+     0.60131265
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P05",
+    "block_id": "B01",
+    "row": 11,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07521657,
+     0.60139396
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P06",
+    "block_id": "B01",
+    "row": 11,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0752201,
+     0.60147528
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P07",
+    "block_id": "B01",
+    "row": 11,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07522363,
+     0.60155659
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P08",
+    "block_id": "B01",
+    "row": 11,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07522715,
+     0.60163791
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P09",
+    "block_id": "B01",
+    "row": 11,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07523068,
+     0.60171923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P10",
+    "block_id": "B01",
+    "row": 11,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07523421,
+     0.60180054
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P11",
+    "block_id": "B01",
+    "row": 11,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07523773,
+     0.60188186
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P12",
+    "block_id": "B01",
+    "row": 11,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07524126,
+     0.60196317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P13",
+    "block_id": "B01",
+    "row": 11,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07524479,
+     0.60204449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P14",
+    "block_id": "B01",
+    "row": 11,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07524831,
+     0.6021258
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P15",
+    "block_id": "B01",
+    "row": 11,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07525184,
+     0.60220712
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R11-P16",
+    "block_id": "B01",
+    "row": 11,
+    "col": 16
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07525537,
+     0.60228844
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P01",
+    "block_id": "B01",
+    "row": 12,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07527418,
+     0.60110628
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P02",
+    "block_id": "B01",
+    "row": 12,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07527771,
+     0.6011876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P03",
+    "block_id": "B01",
+    "row": 12,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07528124,
+     0.60126891
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P04",
+    "block_id": "B01",
+    "row": 12,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07528476,
+     0.60135023
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P05",
+    "block_id": "B01",
+    "row": 12,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07528829,
+     0.60143155
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P06",
+    "block_id": "B01",
+    "row": 12,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07529182,
+     0.60151286
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P07",
+    "block_id": "B01",
+    "row": 12,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07529534,
+     0.60159418
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P08",
+    "block_id": "B01",
+    "row": 12,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07529887,
+     0.60167549
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P09",
+    "block_id": "B01",
+    "row": 12,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0753024,
+     0.60175681
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P10",
+    "block_id": "B01",
+    "row": 12,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07530592,
+     0.60183812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P11",
+    "block_id": "B01",
+    "row": 12,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07530945,
+     0.60191944
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P12",
+    "block_id": "B01",
+    "row": 12,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07531298,
+     0.60200076
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P13",
+    "block_id": "B01",
+    "row": 12,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0753165,
+     0.60208207
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P14",
+    "block_id": "B01",
+    "row": 12,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07532003,
+     0.60216339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R12-P15",
+    "block_id": "B01",
+    "row": 12,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07532356,
+     0.6022447
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P01",
+    "block_id": "B01",
+    "row": 13,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07534237,
+     0.60106255
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P02",
+    "block_id": "B01",
+    "row": 13,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0753459,
+     0.60114387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P03",
+    "block_id": "B01",
+    "row": 13,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07534943,
+     0.60122518
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P04",
+    "block_id": "B01",
+    "row": 13,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07535295,
+     0.6013065
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P05",
+    "block_id": "B01",
+    "row": 13,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07535648,
+     0.60138781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P06",
+    "block_id": "B01",
+    "row": 13,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07536001,
+     0.60146913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P07",
+    "block_id": "B01",
+    "row": 13,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07536353,
+     0.60155044
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P08",
+    "block_id": "B01",
+    "row": 13,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07536706,
+     0.60163176
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P09",
+    "block_id": "B01",
+    "row": 13,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07537059,
+     0.60171308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P10",
+    "block_id": "B01",
+    "row": 13,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07537411,
+     0.60179439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P11",
+    "block_id": "B01",
+    "row": 13,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07537764,
+     0.60187571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P12",
+    "block_id": "B01",
+    "row": 13,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07538117,
+     0.60195702
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P13",
+    "block_id": "B01",
+    "row": 13,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0753847,
+     0.60203834
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P14",
+    "block_id": "B01",
+    "row": 13,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07538822,
+     0.60211965
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P15",
+    "block_id": "B01",
+    "row": 13,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07539175,
+     0.60220097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R13-P16",
+    "block_id": "B01",
+    "row": 13,
+    "col": 16
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07539528,
+     0.60228229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P01",
+    "block_id": "B01",
+    "row": 14,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07541409,
+     0.60110013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P02",
+    "block_id": "B01",
+    "row": 14,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07541762,
+     0.60118145
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P03",
+    "block_id": "B01",
+    "row": 14,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07542114,
+     0.60126277
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P04",
+    "block_id": "B01",
+    "row": 14,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07542467,
+     0.60134408
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P05",
+    "block_id": "B01",
+    "row": 14,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0754282,
+     0.6014254
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P06",
+    "block_id": "B01",
+    "row": 14,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07543173,
+     0.60150671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P07",
+    "block_id": "B01",
+    "row": 14,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07543525,
+     0.60158803
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P08",
+    "block_id": "B01",
+    "row": 14,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07543878,
+     0.60166934
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P09",
+    "block_id": "B01",
+    "row": 14,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07544231,
+     0.60175066
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P10",
+    "block_id": "B01",
+    "row": 14,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07544583,
+     0.60183198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P11",
+    "block_id": "B01",
+    "row": 14,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07544936,
+     0.60191329
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P12",
+    "block_id": "B01",
+    "row": 14,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07545289,
+     0.60199461
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P13",
+    "block_id": "B01",
+    "row": 14,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07545641,
+     0.60207592
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P14",
+    "block_id": "B01",
+    "row": 14,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07545994,
+     0.60215724
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R14-P15",
+    "block_id": "B01",
+    "row": 14,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07546347,
+     0.60223855
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P01",
+    "block_id": "B01",
+    "row": 15,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07548581,
+     0.60113772
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P02",
+    "block_id": "B01",
+    "row": 15,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07548934,
+     0.60121903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P03",
+    "block_id": "B01",
+    "row": 15,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07549286,
+     0.60130035
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P04",
+    "block_id": "B01",
+    "row": 15,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07549639,
+     0.60138166
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P05",
+    "block_id": "B01",
+    "row": 15,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07549992,
+     0.60146298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P06",
+    "block_id": "B01",
+    "row": 15,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07550344,
+     0.6015443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P07",
+    "block_id": "B01",
+    "row": 15,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07550697,
+     0.60162561
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P08",
+    "block_id": "B01",
+    "row": 15,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0755105,
+     0.60170693
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P09",
+    "block_id": "B01",
+    "row": 15,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07551402,
+     0.60178824
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P10",
+    "block_id": "B01",
+    "row": 15,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07551755,
+     0.60186956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P11",
+    "block_id": "B01",
+    "row": 15,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07552108,
+     0.60195087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P12",
+    "block_id": "B01",
+    "row": 15,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0755246,
+     0.60203219
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P13",
+    "block_id": "B01",
+    "row": 15,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07552813,
+     0.60211351
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P14",
+    "block_id": "B01",
+    "row": 15,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07553166,
+     0.60219482
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R15-P15",
+    "block_id": "B01",
+    "row": 15,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07553518,
+     0.60227614
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P01",
+    "block_id": "B01",
+    "row": 16,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.075554,
+     0.60109398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P02",
+    "block_id": "B01",
+    "row": 16,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07555753,
+     0.6011753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P03",
+    "block_id": "B01",
+    "row": 16,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07556105,
+     0.60125662
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P04",
+    "block_id": "B01",
+    "row": 16,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07556458,
+     0.60133793
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P05",
+    "block_id": "B01",
+    "row": 16,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07556811,
+     0.60141925
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P06",
+    "block_id": "B01",
+    "row": 16,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07557163,
+     0.60150056
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P07",
+    "block_id": "B01",
+    "row": 16,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07557516,
+     0.60158188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P08",
+    "block_id": "B01",
+    "row": 16,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07557869,
+     0.60166319
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P09",
+    "block_id": "B01",
+    "row": 16,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07558221,
+     0.60174451
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P10",
+    "block_id": "B01",
+    "row": 16,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07558574,
+     0.60182583
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P11",
+    "block_id": "B01",
+    "row": 16,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07558927,
+     0.60190714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P12",
+    "block_id": "B01",
+    "row": 16,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07559279,
+     0.60198846
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P13",
+    "block_id": "B01",
+    "row": 16,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07559632,
+     0.60206977
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P14",
+    "block_id": "B01",
+    "row": 16,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07559985,
+     0.60215109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R16-P15",
+    "block_id": "B01",
+    "row": 16,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07560337,
+     0.6022324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P01",
+    "block_id": "B01",
+    "row": 17,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07562572,
+     0.60113157
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P02",
+    "block_id": "B01",
+    "row": 17,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07562924,
+     0.60121288
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P03",
+    "block_id": "B01",
+    "row": 17,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07563277,
+     0.6012942
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P04",
+    "block_id": "B01",
+    "row": 17,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0756363,
+     0.60137551
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P05",
+    "block_id": "B01",
+    "row": 17,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07563982,
+     0.60145683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P06",
+    "block_id": "B01",
+    "row": 17,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07564335,
+     0.60153815
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P07",
+    "block_id": "B01",
+    "row": 17,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07564688,
+     0.60161946
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P08",
+    "block_id": "B01",
+    "row": 17,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0756504,
+     0.60170078
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P09",
+    "block_id": "B01",
+    "row": 17,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07565393,
+     0.60178209
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P10",
+    "block_id": "B01",
+    "row": 17,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07565746,
+     0.60186341
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P11",
+    "block_id": "B01",
+    "row": 17,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07566098,
+     0.60194472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P12",
+    "block_id": "B01",
+    "row": 17,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07566451,
+     0.60202604
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P13",
+    "block_id": "B01",
+    "row": 17,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07566804,
+     0.60210736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P14",
+    "block_id": "B01",
+    "row": 17,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07567156,
+     0.60218867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R17-P15",
+    "block_id": "B01",
+    "row": 17,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07567509,
+     0.60226999
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P01",
+    "block_id": "B01",
+    "row": 18,
+    "col": 1
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07569391,
+     0.60108784
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P02",
+    "block_id": "B01",
+    "row": 18,
+    "col": 2
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07569743,
+     0.60116915
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P03",
+    "block_id": "B01",
+    "row": 18,
+    "col": 3
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07570096,
+     0.60125047
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P04",
+    "block_id": "B01",
+    "row": 18,
+    "col": 4
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07570449,
+     0.60133178
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P05",
+    "block_id": "B01",
+    "row": 18,
+    "col": 5
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07570801,
+     0.6014131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P06",
+    "block_id": "B01",
+    "row": 18,
+    "col": 6
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07571154,
+     0.60149441
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P07",
+    "block_id": "B01",
+    "row": 18,
+    "col": 7
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07571507,
+     0.60157573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P08",
+    "block_id": "B01",
+    "row": 18,
+    "col": 8
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07571859,
+     0.60165705
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P09",
+    "block_id": "B01",
+    "row": 18,
+    "col": 9
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07572212,
+     0.60173836
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P10",
+    "block_id": "B01",
+    "row": 18,
+    "col": 10
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07572565,
+     0.60181968
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P11",
+    "block_id": "B01",
+    "row": 18,
+    "col": 11
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07572917,
+     0.60190099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P12",
+    "block_id": "B01",
+    "row": 18,
+    "col": 12
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.0757327,
+     0.60198231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P13",
+    "block_id": "B01",
+    "row": 18,
+    "col": 13
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07573623,
+     0.60206362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P14",
+    "block_id": "B01",
+    "row": 18,
+    "col": 14
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07573975,
+     0.60214494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P15",
+    "block_id": "B01",
+    "row": 18,
+    "col": 15
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07574328,
+     0.60222625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "tree_id": "KMP-TPG-001-R18-P16",
+    "block_id": "B01",
+    "row": 18,
+    "col": 16
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     101.07574681,
+     0.60230757
+    ]
+   }
+  }
+ ],
+ "metadata": {
+  "crs": "EPSG:4326",
+  "utm_epsg": 32647,
+  "area_ha": 1.977,
+  "tree_count": 259,
+  "density_per_ha": 131.0,
+  "note": "CONTOH: sekitar Desa Tanjung Sawit, Kec. Tapung, Kab. Kampar, Riau. Bukan batas bidang hasil survei."
+ }
+}

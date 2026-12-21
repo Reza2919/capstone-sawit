@@ -1,0 +1,107 @@
+# =====================================================================
+# PalmTag SC 2 — Dual Ranging & Spatial Positioning
+# Konfigurasi utama. Ganti `mode` ke "hardware" saat dijalankan di Raspberry Pi.
+# =====================================================================
+
+mode: sim              # sim | hardware
+
+# ---------------------------------------------------------------------
+# Model kamera (Raspberry Pi Camera V2, sensor Sony IMX219)
+#   f = 3.04 mm, ukuran piksel 1.12 um. Pada mode binning 2x2 (1640x1232)
+#   piksel efektif = 2.24 um  ->  fx = 3.04 / 0.00224 ~= 1357 px
+#   HFOV = 2*atan(820/1357) ~= 62.2 deg (sesuai datasheet).
+# NILAI INI TEORETIS. Ganti dengan hasil kalibrasi (Fase 7).
+# ---------------------------------------------------------------------
+camera:
+  width: 1640
+  height: 1232
+  fx: 1357.0
+  fy: 1357.0
+  cx: 820.0
+  cy: 616.0
+  mount_pitch_deg: 0.0      # kamera menghadap lurus ke depan
+  # Posisi lensa relatif terhadap antena GPS (meter, frame badan drone)
+  mount_offset_forward_m: 0.10
+  mount_offset_up_m: -0.08
+
+# ---------------------------------------------------------------------
+# Prior ukuran fisik tandan buah segar (TBS) untuk estimasi pinhole.
+# TBS matang tanaman menghasilkan: panjang ~ 40-60 cm, lebar ~ 30-50 cm.
+# ---------------------------------------------------------------------
+bunch_prior:
+  width_m: 0.40
+  height_m: 0.50
+  relative_std: 0.15        # variasi ukuran antar tandan (~15%)
+  pixel_std: 4.0            # ketidakpastian tepi bbox YOLO (px)
+
+# ---------------------------------------------------------------------
+# Sensor ToF VL53L1X
+# ---------------------------------------------------------------------
+tof:
+  i2c_bus: 1
+  i2c_address: 0x29
+  distance_mode: long        # short | medium | long
+  timing_budget_ms: 50
+  roi_fov_deg: 15.0          # ROI SPAD dipersempit (default penuh 27 deg)
+  min_range_m: 0.04
+  max_range_m: 4.0
+  base_std_m: 0.015          # noise dasar
+  std_per_m: 0.010           # noise bertambah sesuai jarak
+  stability_window: 5        # jumlah bacaan untuk menilai stabilitas
+
+# ---------------------------------------------------------------------
+# Fusion & Kalman
+# ---------------------------------------------------------------------
+fusion:
+  kalman_process_std_m: 0.05   # perkiraan drift drone saat hover per frame
+  reset_jump_m: 0.8            # reset filter jika jarak melompat > nilai ini
+  reset_timeout_s: 0.5         # reset filter jika target hilang > nilai ini
+
+# ---------------------------------------------------------------------
+# Logika jarak aman / hover (lihat TASK_DIVISION.md langkah 3)
+# ---------------------------------------------------------------------
+hover:
+  min_safe_m: 1.5
+  max_safe_m: 2.5
+  lock_duration_s: 1.0
+  max_sigma_for_lock_m: 0.15
+
+# ---------------------------------------------------------------------
+# Pemetaan spasial
+# ---------------------------------------------------------------------
+spatial:
+  bunch_radius_m: 0.8          # jarak tandan ke sumbu batang (asumsi awal)
+  tree_match_radius_m: 4.5     # setengah jarak tanam 9 m
+  z_band_m: 0.5                # pembulatan ketinggian untuk cartesian_id
+  sectors: 8                   # N, NE, E, SE, S, SW, W, NW
+
+# ---------------------------------------------------------------------
+# Data kebun. Ganti path ini dengan GeoJSON kebun asli Anda.
+# ---------------------------------------------------------------------
+plantation:
+  geojson: data/sample_plantation.geojson
+
+# ---------------------------------------------------------------------
+# Hardware MAVLink (dipakai jika mode: hardware)
+# ---------------------------------------------------------------------
+mavlink:
+  connection: /dev/serial0
+  baud: 57600
+
+# ---------------------------------------------------------------------
+# Parameter simulator (dipakai jika mode: sim)
+# ---------------------------------------------------------------------
+sim:
+  seed: 42
+  fps: 10
+  ambient: shade               # indoor | shade | sun
+  gps_bias_std_m: 1.2          # bias lambat GPS M8N (random walk)
+  gps_noise_std_m: 0.3
+  heading_std_deg: 2.0
+  alt_std_m: 0.10
+  bbox_pixel_std: 3.0
+  detection_dropout: 0.05
+  ambient_profiles:
+    indoor: {max_range_m: 4.0, dropout: 0.01, std_scale: 1.0}
+    shade:  {max_range_m: 3.0, dropout: 0.10, std_scale: 1.5}
+    sun:    {max_range_m: 1.8, dropout: 0.35, std_scale: 3.0}
