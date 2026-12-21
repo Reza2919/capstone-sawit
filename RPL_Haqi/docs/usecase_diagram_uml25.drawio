@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" modified="2026-12-18T02:00:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="uc-uml25" name="Use Case Diagram (OMG UML 2.5)">
+    <mxGraphModel dx="1420" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer Package / Diagram Header -->
+        <mxCell id="pkg-uc" value="uc [Package] AgroSawit — Virtual RFID Traceability &amp;amp; Mill Verification" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=430;height=28;fillColor=#ffffff;strokeColor=#94a3b8;fontColor=#0f172a;fontStyle=1;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1240" height="860" as="geometry" />
+        </mxCell>
+
+        <!-- System Subject Boundary (OMG UML 2.5 Clause 18.1) -->
+        <mxCell id="sys-boundary" value="&lt;b&gt;«system»&lt;br&gt;AgroSawit — Virtual RFID Sawit Traceability System&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;verticalAlign=top;spacingTop=10;fillColor=#f8fafc;strokeColor=#0f172a;strokeWidth=2;fontColor=#0f172a;fontSize=13;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="270" y="45" width="700" height="790" as="geometry" />
+        </mxCell>
+
+        <!-- Actors (Strictly Outside Subject Boundary, Stickman Notation) -->
+        <mxCell id="actor-mandor" value="Mandor TPH /&#xa;Pengawas Lapangan" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#e2e8f0;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="90" y="130" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-admin" value="Admin /&#xa;Operator Kebun" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#e2e8f0;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="90" y="400" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-pks" value="Petugas Sortasi&#xa;Pabrik (PKS)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#e2e8f0;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="90" y="655" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-edge" value="«system»&#xa;Subsistem Edge-AI&#xa;Lapangan (SC1 + RD1)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dcfce7;strokeColor=#059669;fontColor=#065f46;fontStyle=1;fontSize=12;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="1085" y="130" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Use Cases (Ellipses inside Subject Boundary) -->
+        <mxCell id="uc-ingest" value="Kirim Data &amp;amp; Citra TBS&#xa;(POST /api/ingest/tbs)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="105" width="215" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-decode-img" value="Simpan &amp;amp; Pulihkan Citra&#xa;Base64 (/uploads/{bio_uid}.jpg)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#059669;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="105" width="225" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-merge-tree" value="Gabung Profil Pohon&#xa;(Tree-Centric R01–R10)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="220" width="225" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-map2d" value="Pantau Peta 2D Lahan &amp;amp;&#xa;Profil Pohon Sawit" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="245" width="215" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-notif" value="Terima Notifikasi Real-Time&#xa;Tandan MATANG (Toast &amp;amp; Radar)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="325" width="230" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-timeline" value="Lihat Timeline Log Update&#xa;&amp;amp; Galeri Foto Tandan" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="365" width="215" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-filter" value="Cari &amp;amp; Filter Kematangan&#xa;(Matang / Belum / Terlalu Matang)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="465" width="225" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-export" value="Ekspor Peta Sebaran&#xa;GeoJSON (Kepatuhan EUDR)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="465" width="225" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-mill-scan" value="Scan Verifikasi Biometrik Pabrik&#xa;(OpenCV RootSIFT + RANSAC)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#0f172a;fontSize=12;fontStyle=1;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="610" width="230" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-visual-proof" value="Tampilkan Bukti Visual&#xa;Match-Pair &amp;amp; Heatmap Keypoints" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="575" width="230" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-manual-review" value="Review Manual / Override&#xa;Status (TERVERIFIKASI_PABRIK)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#dc2626;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="695" y="685" width="230" height="65" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc-mill-history" value="Pantau Riwayat Scan &amp;amp;&#xa;Sinkronisasi Log Pohon" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;strokeWidth=1.5;fontColor=#0f172a;fontSize=11;" vertex="1" parent="pkg-uc">
+          <mxGeometry x="340" y="725" width="230" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Actor Associations (Solid Lines, NO Arrowheads per UML 2.5 Clause 18.1) -->
+        <mxCell id="assoc-edge-ingest" style="endArrow=none;html=1;strokeColor=#059669;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-edge" target="uc-ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="assoc-mandor-map" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-mandor" target="uc-map2d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-mandor-timeline" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-mandor" target="uc-timeline">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="assoc-admin-map" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-admin" target="uc-map2d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-admin-timeline" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-admin" target="uc-timeline">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-admin-filter" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-admin" target="uc-filter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-admin-export" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-admin" target="uc-export">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="assoc-pks-scan" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-pks" target="uc-mill-scan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-pks-history" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-pks" target="uc-mill-history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="assoc-pks-review" style="endArrow=none;html=1;strokeColor=#0f172a;strokeWidth=1.5;" edge="1" parent="pkg-uc" source="actor-pks" target="uc-manual-review">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="810" />
+              <mxPoint x="650" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- «include» Relationships (Base -> Included, dashed open arrow) -->
+        <mxCell id="inc-ingest-img" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#475569;fontColor=#334155;fontSize=11;fontStyle=2;" edge="1" parent="pkg-uc" source="uc-ingest" target="uc-decode-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="inc-map-merge" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#475569;fontColor=#334155;fontSize=11;fontStyle=2;" edge="1" parent="pkg-uc" source="uc-map2d" target="uc-merge-tree">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="inc-scan-proof" value="«include»" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#475569;fontColor=#334155;fontSize=11;fontStyle=2;" edge="1" parent="pkg-uc" source="uc-mill-scan" target="uc-visual-proof">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- «extend» Relationships (Extending -> Base, dashed open arrow per UML 2.5 Clause 18.1) -->
+        <mxCell id="ext-notif-map" value="«extend»&#xa;[ripeness == MATANG]" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#d97706;fontColor=#b45309;fontSize=10;fontStyle=2;" edge="1" parent="pkg-uc" source="uc-notif" target="uc-map2d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ext-review-scan" value="«extend»&#xa;[status == PERLU_CEK_MANUAL]" style="dashed=1;endArrow=open;endFill=0;html=1;strokeColor=#dc2626;fontColor=#b91c1c;fontSize=10;fontStyle=2;" edge="1" parent="pkg-uc" source="uc-manual-review" target="uc-mill-scan">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

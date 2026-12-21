@@ -1,0 +1,16 @@
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+.env
+backend/uploads/
+backend/tbs_cache.json
+backend/tbs_log_cache.json
+backend/mill_scans_history.json
+backend/sift_features_cache.json
+scanning_sawit_repo/

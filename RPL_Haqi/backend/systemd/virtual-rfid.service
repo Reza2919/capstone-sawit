@@ -1,0 +1,26 @@
+[Unit]
+Description=Virtual RFID Palm Oil Edge-AI & Telemetry Service (BPDPKS 2026)
+After=network.target local-fs.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/virtual-rfid-sawit/backend
+Environment="PYTHONUNBUFFERED=1"
+Environment="PORT=8000"
+Environment="MAVLINK_PORT=/dev/ttyAMA0"
+ExecStart=/usr/bin/python3 -m uvicorn main:app --host 0.0.0.0 --port 8000 --workers 1
+
+# Kebijakan restart otomatis jika crash
+Restart=always
+RestartSec=3
+
+# Optimasi konsumsi CPU & memori Raspberry Pi
+CPUSchedulingPolicy=rr
+CPUSchedulingPriority=20
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,208 @@
+<mxfile host="app.diagrams.net" modified="2026-12-18T02:00:00.000Z" agent="Antigravity" version="24.7.17" type="device">
+  <diagram id="act-uml25" name="Activity Diagram (OMG UML 2.5)">
+    <mxGraphModel dx="1420" dy="1050" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1360" pageHeight="1160" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Outer Frame (OMG UML 2.5 Clause 15: act) -->
+        <mxCell id="act-frame" value="act Alur Traceability Lapangan, Pemetaan Pohon, &amp;amp; Verifikasi Biometrik Pabrik" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=500;height=28;fillColor=#ffffff;strokeColor=#94a3b8;fontColor=#0f172a;fontStyle=1;fontSize=12;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1320" height="1120" as="geometry" />
+        </mxCell>
+
+        <!-- Swimlane 1: Subsistem Lapangan (SC1 + RD1) -->
+        <mxCell id="lane-field" value="Subsistem Lapangan (SC1 + RD1)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#f8fafc;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="act-frame">
+          <mxGeometry x="20" y="40" width="380" height="1060" as="geometry" />
+        </mxCell>
+
+        <!-- Swimlane 2: Backend REST API & Worker Bridge (RPL + SC2) -->
+        <mxCell id="lane-backend" value="Backend API &amp;amp; Worker Bridge (RPL + SC2)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#ffffff;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="act-frame">
+          <mxGeometry x="400" y="40" width="480" height="1060" as="geometry" />
+        </mxCell>
+
+        <!-- Swimlane 3: Frontend PWA & Operator Pabrik (RPL) -->
+        <mxCell id="lane-pwa" value="Frontend PWA Dashboard &amp;amp; PKS (RPL)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#f8fafc;strokeColor=#0f172a;fontColor=#0f172a;fontStyle=1;fontSize=12;" vertex="1" parent="act-frame">
+          <mxGeometry x="880" y="40" width="420" height="1060" as="geometry" />
+        </mxCell>
+
+        <!-- Initial Node -->
+        <mxCell id="init-node" value="" style="ellipse;fillColor=#0f172a;strokeColor=#0f172a;aspect=fixed;" vertex="1" parent="lane-field">
+          <mxGeometry x="175" y="55" width="24" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Actions in Lane 1 -->
+        <mxCell id="act-yolo" value="Deteksi TBS dengan YOLO26 &amp;amp;&#xa;Ekstrak Feature Embedding (Bio-UID)" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="lane-field">
+          <mxGeometry x="65" y="105" width="245" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-post-ingest" value="Kirim Payload JSON + image_base64&#xa;via POST /api/ingest/tbs" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#ecfdf5;strokeColor=#059669;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-field">
+          <mxGeometry x="65" y="185" width="245" height="52" as="geometry" />
+        </mxCell>
+
+        <!-- Actions & Decisions in Lane 2 -->
+        <mxCell id="act-validate" value="Validasi Schema &amp;amp; Cek Keberadaan&#xa;image_base64" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-backend">
+          <mxGeometry x="120" y="185" width="240" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec-img" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;" vertex="1" parent="lane-backend">
+          <mxGeometry x="220" y="255" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-save-img" value="Decode Base64 &amp;amp; Simpan ke&#xa;/uploads/{bio_uid}.jpg" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-backend">
+          <mxGeometry x="25" y="325" width="195" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-recover-img" value="Pulihkan image_url dari Disk /&#xa;Cache jika File Sudah Ada" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-backend">
+          <mxGeometry x="260" y="325" width="195" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="merge-img" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;" vertex="1" parent="lane-backend">
+          <mxGeometry x="220" y="395" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-persist-db" value="Upsert tbs_ingested &amp;amp; Catat&#xa;Riwayat ke tbs_stream_log" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="lane-backend">
+          <mxGeometry x="120" y="455" width="240" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Lane 3: Live Sync & Fork/Join -->
+        <mxCell id="act-poll" value="Live Sync GET /api/tbs &amp;amp; /api/ingest/log&#xa;+ Gabung Pohon (buildMergedTrees)" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="75" y="455" width="270" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="fork-pwa" value="" style="rect;fillColor=#0f172a;strokeColor=#0f172a;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="60" y="530" width="300" height="6" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-render-map" value="Render Peta 2D Canvas&#xa;&amp;amp; Radar Pulse MATANG" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="20" y="560" width="175" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-toast-matang" value="Tampilkan Kartu Pohon &amp;amp;&#xa;Toast Notifikasi Siap Panen" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#fffbeb;strokeColor=#d97706;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="225" y="560" width="175" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="join-pwa" value="" style="rect;fillColor=#0f172a;strokeColor=#0f172a;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="60" y="635" width="300" height="6" as="geometry" />
+        </mxCell>
+
+        <!-- Mill SIFT Verification Flow -->
+        <mxCell id="act-pks-capture" value="Petugas PKS Scan Tandan di Tab Pabrik&#xa;(Webcam / Upload Foto / Uji Cepat)" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="75" y="670" width="270" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-sift-worker" value="Ekstrak RootSIFT + Matching FLANN +&#xa;Uji Geometri RANSAC (mill_worker.py)" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;fontStyle=1;" vertex="1" parent="lane-backend">
+          <mxGeometry x="105" y="670" width="270" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="dec-sift" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;" vertex="1" parent="lane-backend">
+          <mxGeometry x="220" y="750" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-auto-verify" value="Auto-Verifikasi: Update Status&#xa;TERVERIFIKASI_PABRIK di Log Pohon" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-backend">
+          <mxGeometry x="20" y="830" width="205" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-need-review" value="Tandai PERLU_CEK_MANUAL &amp;amp;&#xa;Kirim Match-Pair + Heatmap ke PKS" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#dc2626;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-backend">
+          <mxGeometry x="255" y="830" width="210" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-manual-override" value="Petugas PKS Review Bukti Visual &amp;amp;&#xa;Pilih Terima / Tolak (/api/mill/review)" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#dc2626;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="75" y="830" width="270" height="52" as="geometry" />
+        </mxCell>
+
+        <mxCell id="merge-sift" value="" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fefce8;strokeColor=#ca8a04;strokeWidth=1.5;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="190" y="925" width="40" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act-sync-history" value="Perbarui Tabel Riwayat Scan Pabrik &amp;amp;&#xa;Timeline Ketelusuran Pohon" style="rounded=1;arcSize=35;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#0284c7;fontColor=#0f172a;fontSize=11;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="75" y="985" width="270" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="final-node" value="" style="shape=endState;fillColor=#0f172a;strokeColor=#0f172a;" vertex="1" parent="lane-pwa">
+          <mxGeometry x="370" y="998" width="26" height="26" as="geometry" />
+        </mxCell>
+
+        <!-- Control Flows (Open Arrowheads per OMG UML 2.5 Clause 15.2) -->
+        <mxCell id="f1" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-field" source="init-node" target="act-yolo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-field" source="act-yolo" target="act-post-ingest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="act-frame" source="act-post-ingest" target="act-validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-backend" source="act-validate" target="dec-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="[ada image_base64]" style="endArrow=open;endFill=0;html=1;strokeColor=#16a34a;fontColor=#15803d;fontSize=10;fontStyle=2;" edge="1" parent="lane-backend" source="dec-img" target="act-save-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" value="[kosong / null]" style="endArrow=open;endFill=0;html=1;strokeColor=#ea580c;fontColor=#c2410c;fontSize=10;fontStyle=2;" edge="1" parent="lane-backend" source="dec-img" target="act-recover-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-backend" source="act-save-img" target="merge-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f8" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-backend" source="act-recover-img" target="merge-img">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-backend" source="merge-img" target="act-persist-db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f10" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="act-frame" source="act-persist-db" target="act-poll">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f11" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="act-poll" target="fork-pwa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f12" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="fork-pwa" target="act-render-map">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f13" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="fork-pwa" target="act-toast-matang">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f14" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="act-render-map" target="join-pwa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f15" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="act-toast-matang" target="join-pwa">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f16" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="join-pwa" target="act-pks-capture">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f17" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="act-frame" source="act-pks-capture" target="act-sift-worker">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f18" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-backend" source="act-sift-worker" target="dec-sift">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f19" value="[skor &amp;gt;= ambang TERVERIFIKASI]" style="endArrow=open;endFill=0;html=1;strokeColor=#16a34a;fontColor=#15803d;fontSize=10;fontStyle=2;" edge="1" parent="lane-backend" source="dec-sift" target="act-auto-verify">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f20" value="[meragukan / PERLU_CEK_MANUAL]" style="endArrow=open;endFill=0;html=1;strokeColor=#dc2626;fontColor=#b91c1c;fontSize=10;fontStyle=2;" edge="1" parent="lane-backend" source="dec-sift" target="act-need-review">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f21" style="endArrow=open;endFill=0;html=1;strokeColor=#dc2626;strokeWidth=1.3;" edge="1" parent="act-frame" source="act-need-review" target="act-manual-override">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f22" style="endArrow=open;endFill=0;html=1;strokeColor=#16a34a;strokeWidth=1.3;" edge="1" parent="act-frame" source="act-auto-verify" target="merge-sift">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="522" y="985" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f23" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="act-manual-override" target="merge-sift">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f24" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="merge-sift" target="act-sync-history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f25" style="endArrow=open;endFill=0;html=1;strokeColor=#0f172a;strokeWidth=1.3;" edge="1" parent="lane-pwa" source="act-sync-history" target="final-node">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
